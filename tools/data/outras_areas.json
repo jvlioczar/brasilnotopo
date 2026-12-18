@@ -1,0 +1,440 @@
+{
+  "modalidades": [
+    {
+      "id": "premio-pritzker",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "areas",
+      "esporte": "Prêmio Pritzker",
+      "competicao": "Arquitetura: Prêmio Pritzker de Arquitetura (Fundação Hyatt)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🏛️",
+      "porque": "Criado em 1979 pela família Pritzker e mantido pela Fundação Hyatt, nos Estados Unidos, o Prêmio Pritzker é o maior prêmio da arquitetura no mundo. É dado a cada ano a um ou mais arquitetos vivos pelo conjunto da obra.",
+      "nota": "Até a edição de 2026, vencida pelo chileno Smiljan Radić, o Brasil tem dois laureados.",
+      "fontes": [
+        {
+          "titulo": "The Pritzker Architecture Prize",
+          "url": "https://www.pritzkerprize.com/laureates"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1988,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Oscar Niemeyer",
+          "local": "Chicago, Estados Unidos",
+          "detalhe": "Prêmio da décima edição, dividido em partes iguais com o americano Gordon Bunshaft. Entregue em 23 de maio de 1988, no Art Institute of Chicago. Carioca, autor do Congresso Nacional e da Catedral de Brasília.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Oscar Niemeyer | The Pritzker Architecture Prize",
+              "url": "https://pritzkerprize.com/laureates/1988-niemeyer"
+            },
+            {
+              "titulo": "The Pritzker Architecture Prize Celebrates its Tenth Anniversary Honoring Two Laureates for 1988",
+              "url": "https://pritzkerprize.com/announcement-oscar-niemeyer"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Paulo Mendes da Rocha",
+          "local": "Istambul, Turquia",
+          "detalhe": "Entregue em 30 de maio de 2006, no Palácio Dolmabahçe. Nome da arquitetura brutalista paulista, autor do Museu Brasileiro da Escultura e da reforma da Pinacoteca do Estado de São Paulo; tinha 77 anos quando o prêmio foi anunciado.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Paulo Mendes da Rocha | The Pritzker Architecture Prize",
+              "url": "https://www.pritzkerprize.com/laureates/2006"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "medalha-fields",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "areas",
+      "esporte": "Medalha Fields",
+      "competicao": "Matemática: União Matemática Internacional (IMU)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "📐",
+      "porque": "Criada em 1936, a Medalha Fields é entregue a cada quatro anos pela União Matemática Internacional, na abertura do Congresso Internacional de Matemáticos, a dois a quatro matemáticos de até 40 anos. É a maior distinção da matemática, ao lado do Prêmio Abel, que nenhum brasileiro venceu.",
+      "nota": "Até a edição de 2026, na Filadélfia, Artur Avila é o único brasileiro e o único sul-americano premiado.",
+      "fontes": [
+        {
+          "titulo": "Fields Medal – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fields_Medal"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Artur Avila",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "Entregue em 13 de agosto de 2014, na abertura do Congresso Internacional de Matemáticos, por suas contribuições à teoria dos sistemas dinâmicos. Carioca, pesquisador do IMPA e do CNRS francês, tinha 35 anos.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Fields Medals 2014 - Awardees and Contributions",
+              "url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2014"
+            },
+            {
+              "titulo": "Artur Avila – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Artur_Avila"
+            }
+          ],
+          "nota": "Avila é brasileiro e naturalizado francês."
+        }
+      ]
+    },
+    {
+      "id": "premio-hasselblad",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "areas",
+      "esporte": "Prêmio Hasselblad",
+      "competicao": "Fotografia: Fundação Hasselblad",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "📷",
+      "porque": "Dado desde 1980 pela Fundação Hasselblad, de Gotemburgo, na Suécia, pelo conjunto da obra, é o maior prêmio internacional de fotografia. Conta aqui no lugar dos concursos anuais de imagens, como o World Press Photo e o Sony World Photography Awards, que nenhum brasileiro venceu na categoria principal.",
+      "nota": "Até a edição de 2026, vencida por Zanele Muholi, da África do Sul, o Brasil tem um laureado. Não houve prêmio em 1983 nem em 2021.",
+      "fontes": [
+        {
+          "titulo": "The Hasselblad Foundation International Award in Photography — The Hasselblad Award",
+          "url": "https://www.hasselbladfoundation.org/en/award-winners/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1989,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sebastião Salgado",
+          "local": "Gotemburgo, Suécia",
+          "detalhe": "Entregue em 30 de setembro de 1989, no saguão da sala de concertos de Gotemburgo, pela princesa Lilian da Suécia. Fotógrafo documental nascido em Aimorés (MG), radicado em Paris, morreu em 2025.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Sebastião Salgado - Hasselblad Foundation",
+              "url": "https://www.hasselbladfoundation.org/en/sebastiao-salgado-2/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "premio-vautrin-lud",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "areas",
+      "esporte": "Prêmio Vautrin Lud",
+      "competicao": "Geografia: Festival Internacional de Geografia de Saint-Dié-des-Vosges",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🗺️",
+      "porque": "Criado em 1991 e entregue a cada outono no Festival Internacional de Geografia de Saint-Dié-des-Vosges, na França, por um júri internacional de cinco pessoas, é o maior prêmio da geografia, chamado de “Nobel da geografia”.",
+      "nota": "Até a edição de 2026, vencida pela americana Karen Seto, Milton Santos é o único brasileiro e o único latino-americano premiado.",
+      "fontes": [
+        {
+          "titulo": "Vautrin Lud Prize – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vautrin_Lud_Prize"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1994,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Milton Santos",
+          "local": "Saint-Dié-des-Vosges, França",
+          "detalhe": "Geógrafo baiano, nascido em Brotas de Macaúbas; venceu a quarta edição do prêmio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Milton Santos – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Milton_Santos"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "world-food-prize",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "areas",
+      "esporte": "World Food Prize",
+      "competicao": "Alimentação e agricultura: Fundação World Food Prize",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🌾",
+      "porque": "Idealizado por Norman Borlaug, Nobel da Paz de 1970, e criado em 1986, o World Food Prize é o maior prêmio internacional dedicado à alimentação e à agricultura, apresentado como o “Nobel” da área. É entregue todo mês de outubro em Des Moines, Iowa, nos Estados Unidos.",
+      "nota": "Até a edição de 2026, vencida pelo holandês Huub Lelieveld, o Brasil tem três prêmios e quatro laureados.",
+      "fontes": [
+        {
+          "titulo": "World Food Prize – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/World_Food_Prize"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Edson Lobato e Alysson Paolinelli",
+          "local": "Des Moines, Estados Unidos",
+          "detalhe": "Dividido com o americano A. Colin McClung, pela abertura do Cerrado à agricultura. Lobato liderou as pesquisas de fertilidade do solo na Embrapa Cerrados; Paolinelli, ministro da Agricultura de 1974 a 1979, ajudou a criar a Embrapa. Entregue em 19 de outubro de 2006; primeiros brasileiros premiados.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2006 World Food Prize recipients to be recognized at soils congress",
+              "url": "https://eurekalert.org/news-releases/803102"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Lula (Luiz Inácio Lula da Silva)",
+          "local": "Des Moines, Estados Unidos",
+          "detalhe": "Dividido com John Kufuor, ex-presidente de Gana, pelas políticas de combate à fome e à pobreza nos dois países. Anunciado em 21 de junho de 2011, em Washington; foi a primeira vez que o prêmio homenageou chefes de governo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "UN official commends former leaders of Ghana, Brazil on winning World Food Prize",
+              "url": "https://news.un.org/en/node/379212"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Mariangela Hungria",
+          "local": "Des Moines, Estados Unidos",
+          "detalhe": "Microbiologista da Embrapa, premiada por quatro décadas de pesquisa em fixação biológica de nitrogênio, que reduziu o uso de adubo nitrogenado em lavouras como a soja. Anunciada em 13 de maio e premiada em outubro de 2025; o prêmio era de 500 mil dólares.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Food grown with fewer chemicals? A Brazilian scientist wins $500,000 for showing the way",
+              "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/05/13/food-grown-with-fewer-chemicals-a-brazilian-scientist-wins-500000-for-showing-the-way"
+            },
+            {
+              "titulo": "World Food Prize Presented in Des Moines",
+              "url": "https://www.rrfn.com/2025/10/24/world-food-prize-presented-in-des-moines/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "campeonato-mundial-de-baristas",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "areas",
+      "esporte": "Campeonato Mundial de Baristas",
+      "competicao": "Café: World Barista Championship (World Coffee Events)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "☕",
+      "porque": "Disputado desde 2000 entre os campeões nacionais de cada país e organizado pela World Coffee Events, ligada à Specialty Coffee Association, o World Barista Championship é o principal campeonato mundial de café.",
+      "nota": "Até a edição de 2026, na Cidade do Panamá, vencida pelo chinês Pan Wei, o Brasil tem um título. Não houve campeonato em 2020.",
+      "fontes": [
+        {
+          "titulo": "World Barista Championship – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/World_Barista_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Boram Um",
+          "local": "Atenas, Grécia",
+          "detalhe": "Final em junho, durante a feira World of Coffee; à frente do italiano Daniele Ricci e do australiano Jack Simpson. Primeiro brasileiro campeão mundial de baristas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "The Winners of the 2023 World Coffee Championships in Athens",
+              "url": "https://dailycoffeenews.com/2023/06/26/the-winners-of-the-2023-world-coffee-championships-in-athens"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "premio-pulitzer",
+      "secao": "premios",
+      "familia": "areas",
+      "categoria": "premios",
+      "esporte": "Prêmio Pulitzer",
+      "competicao": "Jornalismo: Prêmio Pulitzer (Universidade Columbia)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "emoji": "📰",
+      "porque": "Entregue desde 1917 pela Universidade Columbia, em Nova York, o Pulitzer é o prêmio mais importante do jornalismo. Só concorrem trabalhos publicados em veículos dos Estados Unidos, por isso os brasileiros premiados venceram como parte das equipes de agências e jornais americanos.",
+      "nota": "Os três brasileiros premiados até agora são fotógrafos, todos na categoria de fotografia de notícia. Finalistas, como Rafael Vilela em 2023, não contam. As equipes de fotografia das agências são grandes e nem sempre têm todos os nomes divulgados, então pode faltar algum brasileiro.",
+      "fontes": [
+        {
+          "titulo": "Pulitzer Prize for Breaking News Photography",
+          "url": "https://en.wikipedia.org/wiki/Pulitzer_Prize_for_Breaking_News_Photography"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Fotografia de notícia",
+          "campeao": "Mauricio Lima",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "Com Sergey Ponomarev, Tyler Hicks e Daniel Etter, do The New York Times, pelas fotos da crise dos refugiados a caminho da Europa. O prêmio foi dividido com a equipe de fotografia da Reuters.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Mauricio Lima, Sergey Ponomarev, Tyler Hicks and Daniel Etter of The New York Times",
+              "url": "https://www.pulitzer.org/winners/mauricio-lima-sergey-ponomarev-tyler-hicks-and-daniel-etter"
+            },
+            {
+              "titulo": "Fotógrafo brasileiro recebe Pulitzer",
+              "url": "https://www.meioemensagem.com.br/midia/fotografo-brasileiro-recebe-pulitzer"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Fotografia de notícia",
+          "campeao": "Ueslei Marcelino",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "Com a equipe de fotografia da Reuters, pelas fotos das caravanas de imigrantes da América Central a caminho dos Estados Unidos. Uma das fotos premiadas, dele, mostra um pai hondurenho protegendo o filho na fronteira entre Guatemala e México.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Photography Staff of Reuters",
+              "url": "https://www.pulitzer.org/winners/photography-staff-reuters-1"
+            },
+            {
+              "titulo": "Reuters wins Pulitzer Prizes for International Reporting and Breaking News Photography",
+              "url": "https://www.thomsonreuters.com/en/press-releases/2019/april/reuters-wins-pulitzer-prizes-for-international-reporting-and-breaking-news-photography"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Fotografia de notícia",
+          "campeao": "Felipe Dana",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "Com a equipe de fotografia da Associated Press, pelas fotos das primeiras semanas da invasão russa da Ucrânia.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Photography Staff of Associated Press",
+              "url": "https://www.pulitzer.org/winners/photography-staff-associated-press-0"
+            },
+            {
+              "titulo": "Felipe Dana",
+              "url": "https://en.wikipedia.org/wiki/Felipe_Dana"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Prêmio Nobel",
+      "motivo": "Nenhum brasileiro venceu em nenhuma área (física, química, medicina, literatura, paz e economia). Peter Medawar, Nobel de Medicina de 1960, nasceu em Petrópolis (RJ), mas era britânico e renunciou à cidadania brasileira aos 18 anos. Carlos Chagas foi indicado ao Nobel de Medicina em 1913."
+    },
+    {
+      "nome": "Prêmio Abel",
+      "motivo": "Maior prêmio da matemática ao lado da Medalha Fields, dado desde 2003 pela Academia Norueguesa de Ciências e Letras; nenhum brasileiro venceu."
+    },
+    {
+      "nome": "Prêmio Turing",
+      "motivo": "Maior prêmio da computação, dado desde 1966 pela Association for Computing Machinery (ACM); nenhum brasileiro venceu."
+    },
+    {
+      "nome": "Prêmio Wolf",
+      "motivo": "Prêmio israelense dado desde 1978 em agricultura, química, matemática, medicina, física e artes; nenhum brasileiro venceu."
+    },
+    {
+      "nome": "Arquitetura: outros prêmios",
+      "motivo": "Ficam abaixo do Pritzker. Oscar Niemeyer recebeu a Medalha de Ouro do RIBA (1998) e o Praemium Imperiale (2004); Paulo Mendes da Rocha, o Leão de Ouro pelo conjunto da obra na Bienal de Arquitetura de Veneza e o Praemium Imperiale (2016), a Medalha de Ouro do RIBA (2017) e a Medalha de Ouro da UIA (2021). Lina Bo Bardi, italiana naturalizada brasileira, recebeu um Leão de Ouro especial póstumo em Veneza em 2021."
+    },
+    {
+      "nome": "Prêmio Sir Geoffrey Jellicoe (paisagismo)",
+      "motivo": "Maior honra da Federação Internacional de Arquitetos Paisagistas (IFLA), dada desde 2005; nenhum brasileiro venceu. Roberto Burle Marx, o paisagista brasileiro mais conhecido, morreu em 1994."
+    },
+    {
+      "nome": "World Press Photo",
+      "motivo": "Nenhum brasileiro venceu a Foto do Ano (desde 1955) nem a Reportagem do Ano (2019 a 2024). Lalo de Almeida venceu o prêmio global de Projeto de Longo Prazo em 2022, com “Distopia Amazônica”, para a Folha de S.Paulo e a Panos Pictures. Vitórias regionais e por categoria também ficam fora."
+    },
+    {
+      "nome": "Sony World Photography Awards",
+      "motivo": "Nenhum brasileiro foi eleito Fotógrafo do Ano (desde 2008). Sebastião Salgado recebeu em 2024 o prêmio de Contribuição Notável à Fotografia, uma homenagem, não uma disputa. Vitórias por categoria e prêmios nacionais ficam fora."
+    },
+    {
+      "nome": "Concurso Melhor Sommelier do Mundo (ASI)",
+      "motivo": "Nenhum brasileiro venceu desde a primeira edição, em 1969; o Rio de Janeiro sediou a edição de 1992."
+    },
+    {
+      "nome": "Outros campeonatos mundiais de café",
+      "motivo": "Dionatan Almeida venceu o Campeonato Mundial de Prova de Cafés (World Cup Tasters) em 2024, em Chicago, primeiro título brasileiro nessa disputa. É um dos campeonatos da World Coffee Events, mas o principal é o de baristas."
+    },
+    {
+      "nome": "International Booker Prize",
+      "motivo": "Principal prêmio para livros traduzidos ao inglês, no formato atual desde 2016; nenhum brasileiro venceu."
+    },
+    {
+      "nome": "Prêmio Neustadt",
+      "motivo": "Prêmio internacional de literatura da Universidade de Oklahoma, dado a cada dois anos desde 1970. João Cabral de Melo Neto venceu em 1992. Fica abaixo do Nobel, o topo da literatura."
+    },
+    {
+      "nome": "Prêmio Kluge",
+      "motivo": "Prêmio de 1 milhão de dólares da Biblioteca do Congresso dos Estados Unidos para humanidades e ciências sociais. Fernando Henrique Cardoso venceu em 2012. Fica fora porque as humanidades não têm um prêmio único de maior nível."
+    },
+    {
+      "nome": "Meio ambiente",
+      "motivo": "Não há um prêmio único de maior nível. José Goldemberg dividiu o Blue Planet Prize de 2008 com o francês Claude Lorius, e Eduardo Brondízio, nascido em São Paulo e professor da Universidade de Indiana, nos Estados Unidos, dividiu o Prêmio Tyler de 2025 com a argentina Sandra Díaz."
+    },
+    {
+      "nome": "Design",
+      "motivo": "Não há um prêmio mundial único de maior nível; concursos como o Red Dot e o iF Design Award dão centenas de prêmios por ano."
+    },
+    {
+      "nome": "Gastronomia: The World's 50 Best Restaurants e Bocuse d'Or",
+      "motivo": "Ficam fora, como os esportes com animais: os prêmios de gastronomia premiam restaurantes e pratos com carne. Na lista The World's 50 Best, brasileiros ganharam prêmios especiais (Alex Atala, escolha dos chefs, em 2014; Helena Rizzo, em 2014, e Janaína Torres, em 2024, como melhor chef mulher; o Tuju, pela hospitalidade, em 2026), mas nenhum restaurante brasileiro foi o 1º da lista; o melhor resultado é o 4º lugar do D.O.M., em 2012. No Bocuse d'Or, o Brasil nunca subiu ao pódio."
+    }
+  ]
+}

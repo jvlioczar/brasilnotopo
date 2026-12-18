@@ -1,0 +1,3612 @@
+{
+  "modalidades": [
+    {
+      "id": "natacao-paralimpica",
+      "secao": "modalidades",
+      "esporte": "Natação paralímpica",
+      "competicao": "Campeonato Mundial de Natação Paralímpica (World Para Swimming, IPC)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "parcial",
+      "porque": "O Campeonato Mundial de Natação Paralímpica (World Para Swimming Championships, chamado de IPC Swimming World Championships até 2015) é organizado pelo Comitê Paralímpico Internacional, que é a federação internacional da natação paralímpica, e é a competição de maior nível da modalidade fora dos Jogos Paralímpicos. Existe desde 1990 (Assen); era quadrienal e passou a ser disputado a cada um ou dois anos a partir de 2013. Conta só a piscina longa (50 m).",
+      "nota": "Ouros do Brasil por edição, conferidos com o quadro de medalhas de cada uma: 2006, 12 listados (o quadro oficial dá 13); 2010, 14; 2013, 11; 2015, 11; 2017, 18; 2019, 5; 2022, 19; 2023, 16; 2025, 13. Faltam 1990 (Assen), 1994 (Valletta) e 1998 (Christchurch), e 2002 (Mar del Plata) tem só o ouro de Edênia Garcia. Em Durban 2006 o quadro de medalhas oficial dá 13 ouros ao Brasil, mas os resultados completos da mesma publicação mostram 12 vitórias brasileiras; o 13º não foi identificado (a mesma diferença de um ouro aparece para a Grã-Bretanha). Em 2013 e 2017 as listas oficiais de medalhistas não trazem tempos; em 2019, 2022 e 2023 os tempos vêm das finais registradas na Wikipédia, quando existem. Nos revezamentos, o campeão é a equipe; os nomes são os da lista oficial de medalhistas.",
+      "fontes": [
+        {
+          "titulo": "World Para Swimming Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Para_Swimming_Championships"
+        },
+        {
+          "titulo": "Results | World Para Swimming",
+          "url": "https://www.paralympic.org/swimming/results"
+        },
+        {
+          "titulo": "IPC Swimming World Championships 2006 – Durban (resultados completos e quadro de medalhas)",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Schwimmen_2006_Durban_RSA.pdf"
+        },
+        {
+          "titulo": "2010 IPC Swimming World Championships (quadro de medalhas)",
+          "url": "https://www.paralympic.org/swimming/eindhoven-2010"
+        },
+        {
+          "titulo": "2010 IPC Swimming World Championships",
+          "url": "https://en.wikipedia.org/wiki/2010_IPC_Swimming_World_Championships"
+        },
+        {
+          "titulo": "Montreal 2013 – Medallists by Event",
+          "url": "https://www.paralympic.org/static/info/montreal/resIPC/pdf/MO2013/SW/MO2013_SW_C93_SW0000000.pdf"
+        },
+        {
+          "titulo": "2013 IPC Swimming World Championships",
+          "url": "https://en.wikipedia.org/wiki/2013_IPC_Swimming_World_Championships"
+        },
+        {
+          "titulo": "Glasgow 2015 – Medallists by Event",
+          "url": "https://www.paralympic.org/static/info/glasgow-2015/resIPC/pdf/GL2015/SW/GL2015_SW_C93_SW0000000.pdf"
+        },
+        {
+          "titulo": "2015 IPC Swimming World Championships",
+          "url": "https://en.wikipedia.org/wiki/2015_IPC_Swimming_World_Championships"
+        },
+        {
+          "titulo": "Mexico City 2017 – Medallists by Event",
+          "url": "https://www.paralympic.org/static/info/resSWMX17/pdf/SWMX17/SW/SWMX17_SW_C93_SW0000000.pdf"
+        },
+        {
+          "titulo": "2017 World Para Swimming Championships",
+          "url": "https://en.wikipedia.org/wiki/2017_World_Para_Swimming_Championships"
+        },
+        {
+          "titulo": "London 2019 – Medallists by Event",
+          "url": "https://www.paralympic.org/static/info/resSWLO19/pdf/SWLO19/SW/SWLO19_SW_C93_SW0000000.pdf"
+        },
+        {
+          "titulo": "2019 World Para Swimming Championships",
+          "url": "https://en.wikipedia.org/wiki/2019_World_Para_Swimming_Championships"
+        },
+        {
+          "titulo": "Madeira 2022 – Medallists by Event",
+          "url": "https://www.paralympic.org/static/info/resSWCH22/pdf/SWCH22/SW/SWCH22_SW_C93_SW0000000.pdf"
+        },
+        {
+          "titulo": "2022 World Para Swimming Championships",
+          "url": "https://en.wikipedia.org/wiki/2022_World_Para_Swimming_Championships"
+        },
+        {
+          "titulo": "Manchester 2023 – Medallists by Event",
+          "url": "https://www.paralympic.org/static/info/resSW7G23/pdf/SW7G23/SW/SW7G23_SW_C93_SW0000000.pdf"
+        },
+        {
+          "titulo": "2023 World Para Swimming Championships",
+          "url": "https://en.wikipedia.org/wiki/2023_World_Para_Swimming_Championships"
+        },
+        {
+          "titulo": "2025 World Para Swimming Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Para_Swimming_Championships"
+        },
+        {
+          "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+          "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+        },
+        {
+          "titulo": "Coluna: Mundial confirma potencial plural da natação paralímpica",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2022-06/coluna-mundial-confirma-potencial-plural-da-natacao-paralimpica"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "50 m costas S4",
+          "campeao": "Edênia Garcia",
+          "local": "Mar del Plata, Argentina",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Edênia é prata e completa 15 anos de medalhas consecutivas em Mundiais",
+              "url": "https://www.lance.com.br/mais-esportes/edenia-prata-completa-anos-medalhas-consecutivas-mundiais.html"
+            }
+          ],
+          "nota": "A reportagem registra que Edênia foi campeã mundial da prova em Mar del Plata 2002, Durban 2006 e Eindhoven 2010, sempre na classe S4."
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "100 m borboleta S10",
+          "campeao": "André Brasil",
+          "local": "Durban, África do Sul",
+          "detalhe": "58s00 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Nos resultados oficiais aparece como Andre Esteves (André Brasil Esteves)."
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "100 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Durban, África do Sul",
+          "detalhe": "52s61 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Nos resultados oficiais aparece como Andre Esteves (André Brasil Esteves)."
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "100 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Durban, África do Sul",
+          "detalhe": "1min16s33",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "150 m medley SM4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Durban, África do Sul",
+          "detalhe": "2min32s97 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "200 m medley SM5",
+          "campeao": "Daniel Dias",
+          "local": "Durban, África do Sul",
+          "detalhe": "3min02s88 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "400 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Durban, África do Sul",
+          "detalhe": "4min08s46",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Nos resultados oficiais aparece como Andre Esteves (André Brasil Esteves)."
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "50 m costas S4",
+          "campeao": "Edênia Garcia",
+          "local": "Durban, África do Sul",
+          "detalhe": "51s81",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "50 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Durban, África do Sul",
+          "detalhe": "24s36 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Nos resultados oficiais aparece como Andre Esteves (André Brasil Esteves)."
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "50 m livre S11",
+          "campeao": "Fabiana Sugimori",
+          "local": "Durban, África do Sul",
+          "detalhe": "32s91",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "50 m livre S4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Durban, África do Sul",
+          "detalhe": "35s15 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "50 m livre S4",
+          "campeao": "Edênia Garcia",
+          "local": "Durban, África do Sul",
+          "detalhe": "53s04",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Revezamento 4x50 m medley 20 pontos",
+          "campeao": "Daniel Dias, Ivanildo Vasconcelos, Luiz Silva e Clodoaldo Silva",
+          "local": "Durban, África do Sul",
+          "detalhe": "2min36s32 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "100 m borboleta S10",
+          "campeao": "André Brasil",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "55s99",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "100 m costas S10",
+          "campeao": "André Brasil",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "1min00s55",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "100 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "50s87",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "100 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "1min10s24",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "100 m peito SB4",
+          "campeao": "Daniel Dias",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "1min36s93",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "200 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "2min26s51",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "200 m medley SM5",
+          "campeao": "Daniel Dias",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "2min49s22",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "400 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "50 m borboleta S5",
+          "campeao": "Daniel Dias",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "34s33",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "50 m costas S4",
+          "campeao": "Edênia Garcia",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "52s87",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Daniel Dias",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "35s67",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "50 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "23s53",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "50 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "32s27",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Revezamento 4x50 m medley 20 pontos",
+          "campeao": "Daniel Dias, Jeferson Amaro, Clodoaldo Silva e Ivanildo Vasconcelos",
+          "local": "Eindhoven, Países Baixos",
+          "detalhe": "2min37s32",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "100 m borboleta S10",
+          "campeao": "André Brasil",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "100 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "100 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "100 m peito SB5",
+          "campeao": "Roberto Rodriguez",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "100 m peito SB6",
+          "campeao": "Susana Schnarndorf",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Na lista oficial aparece como Susana Ribeiro."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "200 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "200 m medley SM5",
+          "campeao": "Daniel Dias",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Daniel Dias",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "50 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "50 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Revezamento 4x50 m livre 20 pontos",
+          "campeao": "Ronystony Cordeiro, Adriano de Lima, Clodoaldo Silva e Daniel Dias",
+          "local": "Montreal, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "100 m costas S10",
+          "campeao": "André Brasil",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "59s95",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "100 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "51s15",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "100 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "1min08s85",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "100 m peito SB4",
+          "campeao": "Daniel Dias",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "1min36s54",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "200 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "2min27s28",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "50 m borboleta S5",
+          "campeao": "Daniel Dias",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "35s51",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Daniel Dias",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "35s34",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "50 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "23s20",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "50 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "32s71",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "50 m livre S5",
+          "campeao": "Joana Neves",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "38s39",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Na lista oficial aparece como Joana Maria Silva."
+        },
+        {
+          "ano": 2015,
+          "genero": "X",
+          "prova": "Revezamento 4x50 m livre 20 pontos (misto)",
+          "campeao": "Clodoaldo Silva, Joana Neves, Esthefany Rodrigues e Daniel Dias",
+          "local": "Glasgow, Reino Unido",
+          "detalhe": "2min29s80 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "A lista oficial de medalhistas inclui também Ronystony Cordeiro e Susana Schnarndorf, das eliminatórias."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m borboleta S10",
+          "campeao": "André Brasil",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m borboleta S12",
+          "campeao": "Thomaz Matera",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m costas S10",
+          "campeao": "André Brasil",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m costas S6",
+          "campeao": "Talisson Glock",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m costas S7",
+          "campeao": "Ítalo Pereira",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m livre S12",
+          "campeao": "Thomaz Matera",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m livre S1–S5",
+          "campeao": "Daniel Dias",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Prova com as classes S1 a S5 reunidas; Daniel Dias é da classe S5."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m peito SB9",
+          "campeao": "Ruan Felipe",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "200 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "200 m medley SM10",
+          "campeao": "André Brasil",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "400 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Daniel Dias",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "50 m livre S10",
+          "campeao": "Phelipe Rodrigues",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "50 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "50 m livre S8",
+          "campeao": "Cecília Araújo",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Revezamento 4x100 m livre 34 pontos",
+          "campeao": "Ruiter Silva, Daniel Dias, Phelipe Rodrigues e André Brasil",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Revezamento 4x100 m medley 34 pontos",
+          "campeao": "Daniel Dias, Ruan Felipe, André Brasil e Phelipe Rodrigues",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "100 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Londres, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "50 m costas S3",
+          "campeao": "Edênia Garcia",
+          "local": "Londres, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "50 m livre S11",
+          "campeao": "Wendell Belarmino",
+          "local": "Londres, Reino Unido",
+          "detalhe": "26s20",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2019 World Para Swimming Championships – Men's 50 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/2019_World_Para_Swimming_Championships_–_Men's_50_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "50 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Londres, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "50 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Londres, Reino Unido",
+          "detalhe": "31s83",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2019 World Para Swimming Championships – Men's 50 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/2019_World_Para_Swimming_Championships_–_Men's_50_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "100 m borboleta S12",
+          "campeao": "Carol Santiago",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "100 m borboleta S14",
+          "campeao": "Gabriel Bandeira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "100 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "100 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "100 m livre S9",
+          "campeao": "Mariana Gesteira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "100 m peito SB12",
+          "campeao": "Carol Santiago",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "1min14s91",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 World Para Swimming Championships – Women's 100 metre breaststroke",
+              "url": "https://en.wikipedia.org/wiki/2022_World_Para_Swimming_Championships_–_Women's_100_metre_breaststroke"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "200 m livre S14",
+          "campeao": "Gabriel Bandeira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "1min52s42",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 World Para Swimming Championships – Men's 200 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/2022_World_Para_Swimming_Championships_–_Men's_200_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "200 m livre S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "200 m medley SM14",
+          "campeao": "Gabriel Bandeira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "50 m borboleta S5",
+          "campeao": "Samuel Oliveira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "33s23",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 World Para Swimming Championships – Men's 50 metre butterfly",
+              "url": "https://en.wikipedia.org/wiki/2022_World_Para_Swimming_Championships_–_Men's_50_metre_butterfly"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "50 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Samuel Oliveira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "36s58",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 World Para Swimming Championships – Men's 50 metre backstroke",
+              "url": "https://en.wikipedia.org/wiki/2022_World_Para_Swimming_Championships_–_Men's_50_metre_backstroke"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "50 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "50 m livre S8",
+          "campeao": "Gabriel Cristiano",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "27s19",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 World Para Swimming Championships – Men's 50 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/2022_World_Para_Swimming_Championships_–_Men's_50_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "50 m livre S8",
+          "campeao": "Cecília Araújo",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "50 m livre S9",
+          "campeao": "Mariana Gesteira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "X",
+          "prova": "Revezamento 4x100 m livre 49 pontos (misto)",
+          "campeao": "Matheus Rheine, Douglas Matera, Lucilene Sousa e Carol Santiago",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "X",
+          "prova": "Revezamento 4x100 m medley 49 pontos (misto)",
+          "campeao": "Carol Santiago, Guilherme Batista, José Luiz Perdigão e Lucilene Sousa",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "X",
+          "prova": "Revezamento 4x50 m livre 20 pontos (misto)",
+          "campeao": "Lídia Cruz, Daniel Mendes, Joana Neves, Samuel Oliveira e Patrícia Pereira",
+          "local": "Funchal (Ilha da Madeira), Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "A lista oficial de medalhistas reúne os nadadores da eliminatória e da final."
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "100 m borboleta S12",
+          "campeao": "Carol Santiago",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "100 m borboleta S12",
+          "campeao": "Douglas Matera",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "58s28",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 World Para Swimming Championships – Men's 100 metre butterfly",
+              "url": "https://en.wikipedia.org/wiki/2023_World_Para_Swimming_Championships_–_Men's_100_metre_butterfly"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "100 m borboleta S14",
+          "campeao": "Gabriel Bandeira",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "54s64",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 World Para Swimming Championships – Men's 100 metre butterfly",
+              "url": "https://en.wikipedia.org/wiki/2023_World_Para_Swimming_Championships_–_Men's_100_metre_butterfly"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "100 m costas S12",
+          "campeao": "Carol Santiago",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "1min08s89",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 World Para Swimming Championships – Women's 100 metre backstroke",
+              "url": "https://en.wikipedia.org/wiki/2023_World_Para_Swimming_Championships_–_Women's_100_metre_backstroke"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "100 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "100 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "100 m livre S8",
+          "campeao": "Cecília Araújo",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "100 m peito SB14",
+          "campeao": "Débora Carneiro",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "200 m livre S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "4min01s51",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 World Para Swimming Championships – Men's 200 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/2023_World_Para_Swimming_Championships_–_Men's_200_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "400 m livre S6",
+          "campeao": "Talisson Glock",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "4min52s42",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 World Para Swimming Championships – Men's 400 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/2023_World_Para_Swimming_Championships_–_Men's_400_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "50 m borboleta S5",
+          "campeao": "Samuel Oliveira",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "31s21",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 World Para Swimming Championships – Men's 50 metre butterfly",
+              "url": "https://en.wikipedia.org/wiki/2023_World_Para_Swimming_Championships_–_Men's_50_metre_butterfly"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "50 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "50 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "50 m livre S8",
+          "campeao": "Cecília Araújo",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "50 m livre S9",
+          "campeao": "Mariana Gesteira",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "X",
+          "prova": "Revezamento 4x100 m livre 49 pontos (misto)",
+          "campeao": "Matheus Rheine, Douglas Matera, Lucilene Sousa e Carol Santiago",
+          "local": "Manchester, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "100 m costas S12",
+          "campeao": "Carol Santiago",
+          "local": "Singapura, Singapura",
+          "detalhe": "1min09s42",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "100 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Singapura, Singapura",
+          "detalhe": "1min54s58",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "100 m costas S9",
+          "campeao": "Mariana Gesteira",
+          "local": "Singapura, Singapura",
+          "detalhe": "1min08s79",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "100 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Singapura, Singapura",
+          "detalhe": "1min00s51",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "100 m peito SB14",
+          "campeao": "Beatriz Flausino",
+          "local": "Singapura, Singapura",
+          "detalhe": "1min12s61",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "100 m peito SB4",
+          "campeao": "Alessandra Oliveira",
+          "local": "Singapura, Singapura",
+          "detalhe": "1min43s21",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": "A Agência Gov escreve \"50m peito SB4\" na lista, mas o tempo e a Wikipédia indicam os 100 m."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "200 m livre S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Singapura, Singapura",
+          "detalhe": "3min58s45",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "200 m medley SM14",
+          "campeao": "Gabriel Bandeira",
+          "local": "Singapura, Singapura",
+          "detalhe": "2min05s40",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "50 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Singapura, Singapura",
+          "detalhe": "53s06",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "50 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Singapura, Singapura",
+          "detalhe": "27s29",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "50 m livre S9",
+          "campeao": "Mariana Gesteira",
+          "local": "Singapura, Singapura",
+          "detalhe": "27s60",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "X",
+          "prova": "Revezamento 4x100 m medley 49 pontos (misto)",
+          "campeao": "Carol Santiago, Guilherme Batista, Thomaz Matera e Lucilene Sousa",
+          "local": "Singapura, Singapura",
+          "detalhe": "4min23s48",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "X",
+          "prova": "Revezamento 4x50 m medley 20 pontos (misto)",
+          "campeao": "Samuel Oliveira, Alessandra Oliveira, Tiago Oliveira e Mayara Petzold",
+          "local": "Singapura, Singapura",
+          "detalhe": "2min30s94",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil fecha Mundial de Natação Paralímpica com 39 pódios e 96% de Bolsa Atleta",
+              "url": "https://agenciagov.ebc.com.br/noticias/202509/brasil-fecha-mundial-de-natacao-paralimpica-com-39-podios-e-96-de-bolsa-atleta"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "judo-paralimpico",
+      "secao": "modalidades",
+      "esporte": "Judô paralímpico",
+      "competicao": "Campeonato Mundial de Judô da IBSA",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Judô da IBSA (Federação Internacional de Esportes para Cegos) é a competição de maior nível do judô para cegos e deficientes visuais abaixo dos Jogos Paralímpicos. Tem edições desde os anos 1990; de 2006 a 2022 foi disputado de quatro em quatro anos e passou a ser anual em 2025 (Astana) e 2026 (Tbilisi). Os Jogos Mundiais da IBSA (2007, 2011, 2015 e 2023) são um evento multiesportivo à parte e não entram, mesmo quando o nome oficial falava em 'Championships and Games'.",
+      "nota": "As classes J1 (cegos) e J2 (baixa visão) existem desde 2022; antes, todos lutavam juntos por peso. As categorias de peso mudaram em 2025. Provas por equipe entram (o Brasil venceu a masculina em 2014). Conferido edição por edição: nenhum ouro brasileiro antes de 2006 (a NSC Total registra o de Tenório como o primeiro da história), nem em 2010 (súmula oficial da IBSA), 2018 por equipes, 2022 por equipes, 2025 por equipes (prata masculina, bronze feminino) e 2026 por equipes (bronze nas duas). Nos Jogos Mundiais de 2007 e 2015 o Brasil não ganhou ouro no judô. Em 2025 a imprensa tratou Rosi Andrade como a quarta brasileira campeã mundial, depois de Antônio Tenório, Alana Maldonado e Wilians Araújo, o que confirma que os Jogos Mundiais não contam como Mundial.",
+      "fontes": [
+        {
+          "titulo": "Brasil ganha medalhas no Mundial de Judô na França",
+          "url": "https://www.nsctotal.com.br/?p=6264522"
+        },
+        {
+          "titulo": "2010 IBSA Judo World Championships results",
+          "url": "https://ibsajudo.sport/wp-content/uploads/2021/02/2010-IBSA-Judo-World-Championships-results.pdf"
+        },
+        {
+          "titulo": "Potiguar Rosi Andrade é campeã mundial de judô paralímpico",
+          "url": "https://agorarn.com.br/?p=930409"
+        },
+        {
+          "titulo": "IBSA World Games Sao Paulo - Event",
+          "url": "https://judoinside.com/event/11964/2007_IBSA_World_Games_Sao_Paulo/medal-table"
+        },
+        {
+          "titulo": "IBSA World Games Seoul - Event",
+          "url": "https://judoinside.com/event/10632/2015_IBSA_World_Games_Seoul/medal-table"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Até 100 kg",
+          "campeao": "Antônio Tenório",
+          "local": "Brommat, França",
+          "detalhe": "Final contra Mykola Lyivytskyi (Ucrânia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IBSA World Championships Brommat - Event",
+              "url": "https://judoinside.com/event/15144/2020_IBSA_World_Championships_Brommat/medal-table"
+            },
+            {
+              "titulo": "Brasil ganha medalhas no Mundial de Judô na França",
+              "url": "https://www.nsctotal.com.br/?p=6264522"
+            }
+          ],
+          "nota": "Primeiro ouro do Brasil em Mundiais da IBSA. A Lance! chamou de inédito o ouro de Alana em 2018, mas o quadro de medalhas de Brommat e a NSC Total (2006) registram o título de Tenório."
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Equipes masculinas",
+          "campeao": "Equipe masculina do Brasil",
+          "local": "Colorado Springs, Estados Unidos",
+          "detalhe": "3 a 2 na final contra a Rússia, com vitórias de Rayfran Pontes, Halyson Boto e Antônio Tenório",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil Wins Six Medals at the Paralympic World Judo Championships",
+              "url": "https://cbj.com.br/en/news/brazil-wins-six-medals-at-the-paralympic-world-judo-championships/"
+            },
+            {
+              "titulo": "Crockett wins judo world title on home soil",
+              "url": "https://www.paralympic.org/news/crockett-wins-judo-world-title-home-soil"
+            }
+          ],
+          "nota": "A equipe feminina do Brasil foi prata, também perdendo para a Rússia."
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Até 70 kg",
+          "campeao": "Alana Maldonado",
+          "local": "Odivelas, Portugal",
+          "detalhe": "Final contra Vasila Aliboeva (Uzbequistão)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Odivelas 2018: Record-breaking numbers",
+              "url": "https://www.paralympic.org/news/odivelas-2018-record-breaking-numbers"
+            },
+            {
+              "titulo": "Ouro inédito para o Brasil! Alana Maldonado é campeã no Mundial",
+              "url": "https://www.lance.com.br/mais-esportes/ouro-inedito-para-brasil-alana-maldonado-campea-mundial.html"
+            }
+          ],
+          "nota": "Único ouro do Brasil na edição; as provas por equipe ficaram com a Coreia do Sul."
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Acima de 90 kg J1",
+          "campeao": "Wilians Araújo",
+          "local": "Baku, Azerbaijão",
+          "detalhe": "Ippon sobre Ilham Zakiyev (Azerbaijão) na final",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Day 2: Brazil Makes a Dash For the Lead",
+              "url": "https://www.ijf.org/news/show/day-2-brazil-makes-a-dash-for-the-lead"
+            },
+            {
+              "titulo": "Brazil has golden day at Paralympic Judo Championships in Azerbaijan",
+              "url": "https://agenciabrasil.ebc.com.br/en/esportes/noticia/2022-11/brazil-has-golden-day-baku-paralympic-judo-world-cup"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Até 70 kg J2",
+          "campeao": "Alana Maldonado",
+          "local": "Baku, Azerbaijão",
+          "detalhe": "Final contra Raziye Ulucam (Turquia), no golden score",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Day 2: Brazil Makes a Dash For the Lead",
+              "url": "https://www.ijf.org/news/show/day-2-brazil-makes-a-dash-for-the-lead"
+            },
+            {
+              "titulo": "Brazil has golden day at Paralympic Judo Championships in Azerbaijan",
+              "url": "https://agenciabrasil.ebc.com.br/en/esportes/noticia/2022-11/brazil-has-golden-day-baku-paralympic-judo-world-cup"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Acima de 70 kg J2",
+          "campeao": "Rebeca Silva",
+          "local": "Astana, Cazaquistão",
+          "detalhe": "Final brasileira contra Meg Emmerich",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Day Two at the IBSA World Championships",
+              "url": "https://www.ijf.org/news/show/day-two-at-the-ibsa-world-championships"
+            },
+            {
+              "titulo": "Alana Maldonado e Rebeca Silva brilham e conquistam medalhas de ouro no Mundial de Judô",
+              "url": "https://www.palmeiras.com.br/?p=272103"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Acima de 95 kg J1",
+          "campeao": "Wilians Araújo",
+          "local": "Astana, Cazaquistão",
+          "detalhe": "Final contra Ion Basoc (Moldávia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Day Two at the IBSA World Championships",
+              "url": "https://www.ijf.org/news/show/day-two-at-the-ibsa-world-championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Até 52 kg J1",
+          "campeao": "Rosi Andrade",
+          "local": "Astana, Cazaquistão",
+          "detalhe": "Final contra Ecem Tasin Cavdar (Turquia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IBSA Crowns New World Champions",
+              "url": "https://www.ijf.org/news/show/ibsa-crowns-new-world-champions"
+            },
+            {
+              "titulo": "Potiguar Rosi Andrade é campeã mundial de judô paralímpico",
+              "url": "https://agorarn.com.br/?p=930409"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Até 70 kg J1",
+          "campeao": "Brenda Freitas",
+          "local": "Astana, Cazaquistão",
+          "detalhe": "Final contra Theodora Paschalidou (Grécia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Day Two at the IBSA World Championships",
+              "url": "https://www.ijf.org/news/show/day-two-at-the-ibsa-world-championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Até 70 kg J2",
+          "campeao": "Alana Maldonado",
+          "local": "Astana, Cazaquistão",
+          "detalhe": "Final contra Ayala Mereke (Cazaquistão)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Day Two at the IBSA World Championships",
+              "url": "https://www.ijf.org/news/show/day-two-at-the-ibsa-world-championships"
+            },
+            {
+              "titulo": "Alana Maldonado e Rebeca Silva brilham e conquistam medalhas de ouro no Mundial de Judô",
+              "url": "https://www.palmeiras.com.br/?p=272103"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Até 70 kg J1",
+          "campeao": "Brenda Freitas",
+          "local": "Tbilisi, Geórgia",
+          "detalhe": "Ippon sobre Wang Wenjing (China) na final",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Historic gold for Moldova at IBSA Judo World Championships",
+              "url": "https://www.paralympic.org/news/historic-gold-moldova-ibsa-judo-world-championships-2026"
+            },
+            {
+              "titulo": "Brasil conquista três ouros no Mundial Paralímpico de Judô",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/brasil-conquista-tres-ouros-no-mundial-paralimpico-de-judo"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Até 70 kg J2",
+          "campeao": "Alana Maldonado",
+          "local": "Tbilisi, Geórgia",
+          "detalhe": "Final contra Ayala Mereke (Cazaquistão), no golden score",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Historic gold for Moldova at IBSA Judo World Championships",
+              "url": "https://www.paralympic.org/news/historic-gold-moldova-ibsa-judo-world-championships-2026"
+            },
+            {
+              "titulo": "Brasil conquista três ouros no Mundial Paralímpico de Judô",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/brasil-conquista-tres-ouros-no-mundial-paralimpico-de-judo"
+            }
+          ],
+          "nota": "Quarto título mundial de Alana (2018, 2022, 2025 e 2026)."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Até 95 kg J1",
+          "campeao": "Arthur Silva",
+          "local": "Tbilisi, Geórgia",
+          "detalhe": "Final contra Dan Powell (Grã-Bretanha), revanche da final de Paris 2024",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Historic gold for Moldova at IBSA Judo World Championships",
+              "url": "https://www.paralympic.org/news/historic-gold-moldova-ibsa-judo-world-championships-2026"
+            },
+            {
+              "titulo": "Brasil conquista três ouros no Mundial Paralímpico de Judô",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/brasil-conquista-tres-ouros-no-mundial-paralimpico-de-judo"
+            }
+          ],
+          "nota": "A Agência Brasil diz que foi o bicampeonato de Arthur, mas em Astana 2025 ele foi prata (a IJF registra Dan Powell campeão e o IPC chama Powell de atual campeão em 2026). Aqui conta só o título de 2026."
+        }
+      ]
+    },
+    {
+      "id": "halterofilismo-paralimpico",
+      "secao": "modalidades",
+      "esporte": "Halterofilismo paralímpico",
+      "competicao": "Campeonato Mundial de Halterofilismo Paralímpico (World Para Powerlifting, IPC)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Halterofilismo Paralímpico, organizado pelo Comitê Paralímpico Internacional (IPC), é a competição de maior nível do supino paralímpico abaixo dos Jogos Paralímpicos. Existe desde 1994 (Uppsala), foi quadrienal até 2014 e é bienal desde 2017; chamava-se IPC Powerlifting World Championships até 2016.",
+      "nota": "Desde 2023 o IPC dá medalhas separadas para o melhor levantamento (o formato dos Jogos Paralímpicos) e para o total das três tentativas. Aqui conta o melhor levantamento, como faz o CPB nos balanços; ouros só no total vão para a lista 'fora'. As provas por equipe existem desde 2019 e entram. Até 2021 o Brasil não tinha ouro adulto em Mundiais: o de Mariana D'Andrea em 2023 foi o primeiro da história, segundo a Agência Gov.",
+      "fontes": [
+        {
+          "titulo": "World Para Powerlifting Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Para_Powerlifting_Championships"
+        },
+        {
+          "titulo": "Fenômeno no halterofilismo, atleta Mariana D'Andrea conquista bi do Parapan",
+          "url": "https://agenciagov.ebc.com.br/noticias/202311/ouro-lagrimas-e-recorde-fenomeno-no-halterofilismo-mariana-d2019andrea-conquista-bi-do-parapan"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Até 79 kg",
+          "campeao": "Mariana D'Andrea",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "151 kg, recorde mundial; prata para Bose Omolayo (Nigéria), 150 kg; também ouro no total (438 kg)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 World Para Powerlifting Championships",
+              "url": "https://en.wikipedia.org/wiki/2023_World_Para_Powerlifting_Championships"
+            },
+            {
+              "titulo": "Dubai 2023: Records tumble as D'Andrea wins first Worlds title",
+              "url": "https://www.paralympic.org/news/dubai-2023-records-tumble-d-andrea-wins-first-worlds-title"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Equipes femininas",
+          "campeao": "Mariana D'Andrea, Lara Lima e Tayana Medeiros",
+          "local": "Cairo, Egito",
+          "detalhe": "312,94 a 214,03 pontos sobre o Uzbequistão na final",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 World Para Powerlifting Championships",
+              "url": "https://en.wikipedia.org/wiki/2025_World_Para_Powerlifting_Championships"
+            },
+            {
+              "titulo": "Equipe feminina de Halterofilismo do Brasil conquista ouro e garante melhor campanha histórica em mundiais",
+              "url": "https://oimparcial.com.br/noticias/2025/10/equipe-feminina-de-halterofilismo-do-brasil-conquista-ouro-e-garante-melhor-campanha-historica-em-mundiais/"
+            }
+          ],
+          "nota": "Único ouro do Brasil na edição pelo critério de melhor levantamento."
+        }
+      ]
+    },
+    {
+      "id": "tenis-de-mesa-paralimpico",
+      "secao": "modalidades",
+      "esporte": "Tênis de mesa paralímpico",
+      "competicao": "Campeonato Mundial de Tênis de Mesa Paralímpico (ITTF)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Tênis de Mesa Paralímpico, organizado pela Federação Internacional de Tênis de Mesa (ITTF), é a competição de maior nível da modalidade abaixo dos Jogos Paralímpicos. Existe desde 1990 (Assen) e é quadrienal; em 2017 as provas por equipe tiveram um Mundial por Equipes próprio (Bratislava), que conta como o mundial de equipes daquele ciclo.",
+      "nota": "Conferido no banco de resultados oficial da ITTF (para-stats), edição por edição: o Brasil não tem ouro de 1990 a 2014 nem em 2018 (uma prata) e tem um ouro em cada uma das edições de 2017 (equipes), 2022 e 2026. As classes de 1 a 5 são de cadeirantes e de 6 a 10 de andantes; nas duplas, o número indica o limite da soma das classes dos dois atletas.",
+      "fontes": [
+        {
+          "titulo": "World Para Table Tennis Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Para_Table_Tennis_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Equipes classe 9-10",
+          "campeao": "Bruna Alexandre, Danielle Rauen e Jennyfer Parinos",
+          "local": "Bratislava, Eslováquia",
+          "detalhe": "2 a 0 na final contra a Turquia",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Team Championships 2017 – Medals of BRAZIL",
+              "url": "https://para-stats.ittf.com/en/tournaments/385/medal_summaries/5365"
+            },
+            {
+              "titulo": "Brazil win first Para table tennis world title",
+              "url": "https://www.paralympic.org/index%2Ephp/es/node/64345"
+            }
+          ],
+          "nota": "Primeiro título mundial do Brasil no tênis de mesa paralímpico, no Mundial por Equipes da ITTF."
+        },
+        {
+          "ano": 2022,
+          "genero": "X",
+          "prova": "Duplas mistas XD17",
+          "campeao": "Paulo Salmin e Bruna Alexandre",
+          "local": "Granada, Espanha",
+          "detalhe": "3 a 0 na final contra Peter Rosenmeier e Thea Amalie Nielsen",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 ITTF World Para Championships – Medals of BRAZIL",
+              "url": "https://para-stats.ittf.com/en/tournaments/5360/medal_summaries/8386"
+            },
+            {
+              "titulo": "2022 ITTF World Para Championships – SALMIN Paulo",
+              "url": "https://para-stats.ittf.com/en/tournaments/5360/player_results/3733"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "X",
+          "prova": "Duplas mistas XD10",
+          "campeao": "Lucas Arabian e Joyce Oliveira",
+          "local": "Pattaya, Tailândia",
+          "detalhe": "3 a 0 (11-9, 11-7, 11-4) na final contra Peng Zhengyang e Zhang Bian (China)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "ITTF World Para Championships Pattaya 2026 – Medals of BRAZIL",
+              "url": "https://para-stats.ittf.com/en/tournaments/3258/medal_summaries/14466"
+            },
+            {
+              "titulo": "ITTF World Para Championships Pattaya 2026 – DE OLIVEIRA Joyce",
+              "url": "https://para-stats.ittf.com/en/tournaments/3258/player_results/2990"
+            },
+            {
+              "titulo": "Dupla brasileira é campeã mundial de tênis de mesa paralímpico",
+              "url": "https://www.acessa.com/esporte/2026/11/344306-dupla-brasileira-e-campea-mundial-de-tenis-de-mesa-paralimpico.html"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "taekwondo-paralimpico",
+      "secao": "modalidades",
+      "esporte": "Parataekwondo",
+      "competicao": "Campeonato Mundial de Parataekwondo (World Taekwondo)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Parataekwondo da World Taekwondo (kyorugi, o combate disputado nos Jogos Paralímpicos) é a competição de maior nível da modalidade abaixo das Paralimpíadas. A primeira edição foi em Baku, em 2009; a 11ª, em Muju (Coreia do Sul), em 2026.",
+      "nota": "O primeiro título mundial do Brasil foi o de Débora Menezes em 2019, segundo o IPC; em 2017 o país não ganhou medalha. O quadro histórico da Wikipédia dá 4 ouros ao Brasil, os mesmos listados aqui. Em Muju 2026 o Brasil ficou com prata (Silvana Fernandes) e bronze (Joel Gomes). O Mundial de parataekwondo de poomsae (desde 2024) é outra disciplina e não está nesta lista.",
+      "fontes": [
+        {
+          "titulo": "Para taekwondo",
+          "url": "https://en.wikipedia.org/wiki/Para_taekwondo"
+        },
+        {
+          "titulo": "Coluna - Ano paralímpico termina com brilho no Mundial de taekwondo",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2021-12/coluna-ano-paralimpico-termina-com-brilho-no-mundial-de-taekwondo"
+        },
+        {
+          "titulo": "Brasil encerra Mundial de taekwondo paralímpico com prata e bronze",
+          "url": "https://acritica.net/noticias/brasil-encerra-mundial-de-taekwondo-paralimpico-com-prata-e-bronze/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "K44 +58 kg",
+          "campeao": "Débora Menezes",
+          "local": "Antália, Turquia",
+          "detalhe": "7 a 3 na final contra Guljonoy Naimova (Uzbequistão)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Antalya 2019: History made on final day",
+              "url": "https://www.paralympic.org/news/antalya-2019-history-made-final-day"
+            },
+            {
+              "titulo": "Coluna - Ano paralímpico termina com brilho no Mundial de taekwondo",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2021-12/coluna-ano-paralimpico-termina-com-brilho-no-mundial-de-taekwondo"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "K44 −57 kg",
+          "campeao": "Silvana Fernandes",
+          "local": "Istambul, Turquia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World crown for Naimova, Iranian Hurricane Pourrahanama bags fifth title",
+              "url": "https://www.paralympic.org/news/world-crown-naimova-iranian-hurricane-pourrahanama-bags-fifth-title"
+            },
+            {
+              "titulo": "Coluna - Ano paralímpico termina com brilho no Mundial de taekwondo",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2021-12/coluna-ano-paralimpico-termina-com-brilho-no-mundial-de-taekwondo"
+            }
+          ],
+          "nota": "A Agência Brasil fala em 'até 58 kg'; o IPC e a World Taekwondo registram a categoria −57 kg, adotada depois de Tóquio."
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "K44 −57 kg",
+          "campeao": "Silvana Fernandes",
+          "local": "Veracruz, México",
+          "detalhe": "Final contra Gamze Gurdal (Turquia), que abandonou com lesão no dedo",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Khalilov on a dream run in Veracruz; Brazil take two gold",
+              "url": "https://www.worldtaekwondo.org/wtnews/view.html?nid=140504"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "K44 −65 kg",
+          "campeao": "Carol Moura (Ana Carolina Moura)",
+          "local": "Veracruz, México",
+          "detalhe": "Final contra Beth Munro (Grã-Bretanha), primeira do ranking",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Khalilov on a dream run in Veracruz; Brazil take two gold",
+              "url": "https://www.worldtaekwondo.org/wtnews/view.html?nid=140504"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "canoagem-paralimpica",
+      "secao": "modalidades",
+      "esporte": "Paracanoagem",
+      "competicao": "Campeonato Mundial de Paracanoagem (ICF)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "A paracanoagem entrou como prova oficial no Campeonato Mundial de Canoagem Velocidade da Federação Internacional de Canoagem (ICF) em 2010, depois de ser exibição em 2009. Nos anos paralímpicos (2012, 2016 e 2024) a ICF faz um Mundial só de paracanoagem; em 2020 a edição foi cancelada.",
+      "nota": "Todas as edições de 2010 a 2026 conferidas; o Brasil não venceu em 2026 (Poznań). Até 2014 as classes se chamavam A, TA e LTA; a lista usa a classe atual (KL/VL) com o nome da época entre parênteses. O total até 2024 (21 ouros) bate com o quadro de medalhas da paracanoagem na Wikipédia.",
+      "fontes": [
+        {
+          "titulo": "List of ICF Canoe Sprint World Championships medalists in paracanoe",
+          "url": "https://en.wikipedia.org/wiki/List_of_ICF_Canoe_Sprint_World_Championships_medalists_in_paracanoe"
+        },
+        {
+          "titulo": "ICF Canoe Sprint World Championships",
+          "url": "https://en.wikipedia.org/wiki/ICF_Canoe_Sprint_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "KL1 200 m (então K-1 A)",
+          "campeao": "Fernando Fernandes",
+          "local": "Poznań, Polônia",
+          "detalhe": "56s151",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2010 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2010_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "KL2 200 m (então K-1 TA)",
+          "campeao": "Marta Santos Ferreira",
+          "local": "Poznań, Polônia",
+          "detalhe": "1min02s942",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2010 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2010_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "KL1 200 m (então K-1 A)",
+          "campeao": "Fernando Fernandes",
+          "local": "Szeged, Hungria",
+          "detalhe": "54s340",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2011_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "KL2 200 m (então K-1 TA)",
+          "campeao": "Marta Santos Ferreira",
+          "local": "Szeged, Hungria",
+          "detalhe": "1min04s139",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2011_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "KL1 200 m (então K-1 A)",
+          "campeao": "Fernando Fernandes",
+          "local": "Poznań, Polônia",
+          "detalhe": "53s550",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2012 ICF Paracanoe World Championships",
+              "url": "https://en.wikipedia.org/wiki/2012_ICF_Paracanoe_World_Championships"
+            }
+          ],
+          "nota": "Mundial só de paracanoagem, separado porque o Mundial de velocidade não é disputado em ano olímpico."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "KL1 200 m (então K-1 A)",
+          "campeao": "Fernando Fernandes",
+          "local": "Duisburg, Alemanha",
+          "detalhe": "51s330",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2013 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2013_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "VL3 200 m (então V-1 LTA)",
+          "campeao": "Caio Ribeiro",
+          "local": "Duisburg, Alemanha",
+          "detalhe": "50s613",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2013 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2013_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "VL1 200 m (então V-1 A)",
+          "campeao": "Luis Carlos Cardoso",
+          "local": "Moscou, Rússia",
+          "detalhe": "54s944",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2014 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2014_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "KL1 200 m",
+          "campeao": "Luis Carlos Cardoso",
+          "local": "Milão, Itália",
+          "detalhe": "50s863",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2015_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "VL1 200 m",
+          "campeao": "Luis Carlos Cardoso",
+          "local": "Milão, Itália",
+          "detalhe": "57s912",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2015_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "VL3 200 m",
+          "campeao": "Caio Ribeiro",
+          "local": "Milão, Itália",
+          "detalhe": "50s656",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2015_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "VL1 200 m",
+          "campeao": "Luis Carlos Cardoso",
+          "local": "Duisburg, Alemanha",
+          "detalhe": "56s539",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016 ICF Paracanoe World Championships",
+              "url": "https://en.wikipedia.org/wiki/2016_ICF_Paracanoe_World_Championships"
+            }
+          ],
+          "nota": "Mundial só de paracanoagem (ano paralímpico)."
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "VL3 200 m",
+          "campeao": "Aline Souza Lopes",
+          "local": "Duisburg, Alemanha",
+          "detalhe": "1min01s279",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016 ICF Paracanoe World Championships",
+              "url": "https://en.wikipedia.org/wiki/2016_ICF_Paracanoe_World_Championships"
+            }
+          ],
+          "nota": "Mundial só de paracanoagem (ano paralímpico)."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "VL1 200 m",
+          "campeao": "Luis Carlos Cardoso",
+          "local": "Račice, República Tcheca",
+          "detalhe": "55s356",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2017 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2017_ICF_Canoe_Sprint_World_Championships"
+            },
+            {
+              "titulo": "Brasileiro conquista medalha de ouro no Mundial de Paracanoagem",
+              "url": "https://www.gazetaesportiva.com/mais-esportes/brasileiro-conquista-medalha-de-ouro-no-mundial-de-paracanoagem/"
+            }
+          ],
+          "nota": "A Wikipédia registra a prova fora do quadro de medalhas por falta de participantes, mas o ouro foi disputado e entregue no Mundial."
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "VL2 200 m",
+          "campeao": "Igor Tofalini",
+          "local": "Montemor-o-Velho, Portugal",
+          "detalhe": "54s316",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2018 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2018_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "VL2 200 m",
+          "campeao": "Luis Carlos Cardoso",
+          "local": "Szeged, Hungria",
+          "detalhe": "51s68",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2019 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2019_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "VL2 200 m",
+          "campeao": "Fernando Rufino",
+          "local": "Copenhague, Dinamarca",
+          "detalhe": "53s93",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2021 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2021_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "VL2 200 m",
+          "campeao": "Igor Tofalini",
+          "local": "Dartmouth, Canadá",
+          "detalhe": "51s67",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2022_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "VL2 200 m",
+          "campeao": "Fernando Rufino",
+          "local": "Duisburg, Alemanha",
+          "detalhe": "50s344",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2023_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "KL1 200 m",
+          "campeao": "Luis Carlos Cardoso",
+          "local": "Szeged, Hungria",
+          "detalhe": "46s17",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2024 ICF Paracanoe World Championships",
+              "url": "https://en.wikipedia.org/wiki/2024_ICF_Paracanoe_World_Championships"
+            }
+          ],
+          "nota": "Mundial só de paracanoagem (ano paralímpico)."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "VL2 200 m",
+          "campeao": "Fernando Rufino",
+          "local": "Szeged, Hungria",
+          "detalhe": "50s59",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2024 ICF Paracanoe World Championships",
+              "url": "https://en.wikipedia.org/wiki/2024_ICF_Paracanoe_World_Championships"
+            }
+          ],
+          "nota": "Mundial só de paracanoagem (ano paralímpico)."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "VL2 200 m",
+          "campeao": "Fernando Rufino",
+          "local": "Milão, Itália",
+          "detalhe": "51s80",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 ICF Canoe Sprint World Championships",
+              "url": "https://en.wikipedia.org/wiki/2025_ICF_Canoe_Sprint_World_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "ciclismo-paralimpico-estrada",
+      "secao": "modalidades",
+      "esporte": "Paraciclismo (estrada)",
+      "competicao": "Campeonato Mundial de Paraciclismo de Estrada (UCI)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "parcial",
+      "porque": "A União Ciclística Internacional (UCI) organiza o Mundial de Paraciclismo de Estrada como evento próprio desde 2009; antes, os mundiais do Comitê Paralímpico Internacional (1994, 1998, 2002) e os de 2006 e 2007 juntavam pista e estrada. Estrada e pista ficam em entradas separadas porque são dois campeonatos mundiais distintos, com sedes e datas próprias.",
+      "nota": "Conferidas todas as edições de 2009 a 2026 (livros oficiais de resultados de 2009 a 2014 e Wikipédia de 2015 em diante); o total de 6 ouros bate com o quadro de medalhas da Wikipédia. Faltam conferir os mundiais combinados de pista e estrada de 1994, 1998, 2002, 2006 e 2007.",
+      "fontes": [
+        {
+          "titulo": "UCI Para-cycling Road World Championships",
+          "url": "https://en.wikipedia.org/wiki/UCI_Para-cycling_Road_World_Championships"
+        },
+        {
+          "titulo": "Lauro Chaman leva tricampeonato Mundial de Paraciclismo na Bélgica | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-08/lauro-chaman-leva-o-tricampeonato-mundial-de-paraciclismo-na-belgica"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Prova de estrada LC1 (atual C5)",
+          "campeao": "Soelito Gohr",
+          "local": "Bogogno, Itália",
+          "detalhe": "1h55min33s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Official Book – 2009 UCI Para-cycling Road World Championships, Bogogno",
+              "url": "https://www.rsstiming.com/Resultats/UCIPara/RoadWCh/2009-Bogogno-RoadWChamp-OfficialBook.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Prova de estrada C5",
+          "campeao": "Soelito Gohr",
+          "local": "Baie-Comeau, Canadá",
+          "detalhe": "2h04min48s; pódio todo brasileiro",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Official Book – 2010 UCI Para-cycling Road World Championships, Baie-Comeau",
+              "url": "https://www.rsstiming.com/Resultats/UCIPara/RoadWCh/2010-Baie-Comeau-RoadWChamp-OfficialBook.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Prova de estrada C5",
+          "campeao": "Lauro Chaman",
+          "local": "Pietermaritzburg, África do Sul",
+          "detalhe": "2h04min04s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2017 UCI Para-cycling Road World Championships",
+              "url": "https://en.wikipedia.org/wiki/2017_UCI_Para-cycling_Road_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Prova de estrada C5",
+          "campeao": "Lauro Chaman",
+          "local": "Cascais, Portugal",
+          "detalhe": "2h05min47s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2021 UCI Para-cycling Road World Championships",
+              "url": "https://en.wikipedia.org/wiki/2021_UCI_Para-cycling_Road_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Prova de estrada H3",
+          "campeao": "Jady Malavazzi",
+          "local": "Zurique, Suíça",
+          "detalhe": "1h10min11s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2024 UCI Para-cycling Road World Championships",
+              "url": "https://en.wikipedia.org/wiki/2024_UCI_Para-cycling_Road_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Prova de estrada C5",
+          "campeao": "Lauro Chaman",
+          "local": "Ronse, Bélgica",
+          "detalhe": "2h11min29s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 UCI Para-cycling Road World Championships",
+              "url": "https://en.wikipedia.org/wiki/2025_UCI_Para-cycling_Road_World_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "ciclismo-paralimpico-pista",
+      "secao": "modalidades",
+      "esporte": "Paraciclismo (pista)",
+      "competicao": "Campeonato Mundial de Paraciclismo de Pista (UCI)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "parcial",
+      "porque": "A União Ciclística Internacional (UCI) organiza o Mundial de Paraciclismo de Pista em separado desde 2009; antes houve mundiais combinados de pista e estrada (Comitê Paralímpico Internacional em 1994, 1998 e 2002; IPC/UCI em 2006 e UCI em 2007). Fica em entrada separada da estrada porque são dois campeonatos mundiais distintos.",
+      "nota": "Conferidas as edições de 2009 a 2026 (livros oficiais de resultados de 2009 a 2018 e Wikipédia); o total de 3 ouros bate com o quadro de medalhas da Wikipédia desde 2006. Faltam conferir edição a edição os mundiais combinados de 1994 a 2007.",
+      "fontes": [
+        {
+          "titulo": "UCI Para-cycling Track World Championships",
+          "url": "https://en.wikipedia.org/wiki/UCI_Para-cycling_Track_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Scratch C1–C5 (10 km)",
+          "campeao": "Soelito Gohr",
+          "local": "Aguascalientes, México",
+          "detalhe": "18min42s234",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Official Results Book – 2014 UCI Para-cycling Track World Championships, Aguascalientes",
+              "url": "https://www.rsstiming.com/Resultats/UCIPara/TrackWCh/2014ParaTrackWorlds-OfficialBook.pdf"
+            }
+          ],
+          "nota": "Prova reunindo as classes C1 a C5; Gohr é da classe C5."
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Scratch C4–C5 (15 km)",
+          "campeao": "Lauro Chaman",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "venceu Alistair Donohoe (Austrália) no photofinish",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Rio rocked by Lauro Chaman on final day of Track Worlds",
+              "url": "https://www.paralympic.org/news/rio-rocked-lauro-chaman-final-day-track-worlds"
+            },
+            {
+              "titulo": "Lauro Chaman é ouro no Mundial de Paraciclismo Rio 2018",
+              "url": "https://www.lance.com.br/mais-esportes/lauro-chaman-ouro-mundial-paraciclismo-rio-2018.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Contrarrelógio 1 km C2",
+          "campeao": "Sabrina Custódia",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "1min20s020 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 UCI Para-cycling Track World Championships",
+              "url": "https://en.wikipedia.org/wiki/2025_UCI_Para-cycling_Track_World_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "triatlo-paralimpico",
+      "secao": "modalidades",
+      "esporte": "Paratriatlo",
+      "competicao": "Campeonato Mundial de Paratriatlo (World Triathlon)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "parcial",
+      "porque": "A World Triathlon (antiga ITU) disputa o Mundial de Paratriatlo todo ano, em prova única por classe; é a competição de maior nível da modalidade fora dos Jogos Paralímpicos.",
+      "nota": "Conferidos os campeões de 2009 a 2026 (Wikipédia em francês de 2009 a 2021; Wikipédia em inglês de 2022 a 2026, sem ouro brasileiro). Faltam as edições de 1995 a 2008. Ronan Cordeiro e Jéssica Messali têm só pratas e bronzes em Mundiais.",
+      "fontes": [
+        {
+          "titulo": "Championnats du monde de paratriathlon",
+          "url": "https://fr.wikipedia.org/wiki/Championnats_du_monde_de_paratriathlon"
+        },
+        {
+          "titulo": "2022 World Triathlon Championship Series",
+          "url": "https://en.wikipedia.org/wiki/2022_World_Triathlon_Championship_Series"
+        },
+        {
+          "titulo": "2023 World Triathlon Championship Series",
+          "url": "https://en.wikipedia.org/wiki/2023_World_Triathlon_Championship_Series"
+        },
+        {
+          "titulo": "2024 World Triathlon Championship Series",
+          "url": "https://en.wikipedia.org/wiki/2024_World_Triathlon_Championship_Series"
+        },
+        {
+          "titulo": "2025 World Triathlon Championship Series",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Triathlon_Championship_Series"
+        },
+        {
+          "titulo": "2026 World Triathlon Championship Series",
+          "url": "https://en.wikipedia.org/wiki/2026_World_Triathlon_Championship_Series"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "TRI-6 (deficiência visual)",
+          "campeao": "Rodrigo Feola",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Confirmado só pela Wikipédia em francês (quadro de campeões e contagem de 1 título do Brasil); falta abrir o resultado oficial da World Triathlon."
+        }
+      ]
+    },
+    {
+      "id": "remo-paralimpico",
+      "secao": "modalidades",
+      "esporte": "Remo paralímpico",
+      "competicao": "Campeonato Mundial de Remo (World Rowing), provas paralímpicas",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "As provas de remo adaptado entraram no Campeonato Mundial de Remo da World Rowing (antiga FISA) em 2002 e são disputadas nele desde então; é a competição de maior nível da modalidade fora dos Jogos Paralímpicos.",
+      "nota": "Conferidas todas as edições com provas paralímpicas de 2002 a 2026. As classes AS, TA e LTA viraram PR1, PR2 e PR3 em 2017; a lista usa o nome da época com a classe atual entre parênteses.",
+      "fontes": [
+        {
+          "titulo": "2007 World Rowing Championships",
+          "url": "https://en.wikipedia.org/wiki/2007_World_Rowing_Championships"
+        },
+        {
+          "titulo": "2017 World Rowing Championships",
+          "url": "https://en.wikipedia.org/wiki/2017_World_Rowing_Championships"
+        },
+        {
+          "titulo": "2018 World Rowing Championships",
+          "url": "https://en.wikipedia.org/wiki/2018_World_Rowing_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "AW1x skiff simples (atual PR1)",
+          "campeao": "Cláudia Santos",
+          "local": "Munique, Alemanha",
+          "detalhe": "5min57s58",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2007 World Rowing Championships",
+              "url": "https://en.wikipedia.org/wiki/2007_World_Rowing_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "X",
+          "prova": "TA2x skiff duplo misto (atual PR2)",
+          "campeao": "Josiane Lima e Lucas Pagani",
+          "local": "Munique, Alemanha",
+          "detalhe": "4min10s69",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2007 World Rowing Championships",
+              "url": "https://en.wikipedia.org/wiki/2007_World_Rowing_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "X",
+          "prova": "PR3 skiff duplo misto",
+          "campeao": "Diana Barcelos e Jairo Klug",
+          "local": "Sarasota, Estados Unidos",
+          "detalhe": "7min28s95",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2017 World Rowing Championships",
+              "url": "https://en.wikipedia.org/wiki/2017_World_Rowing_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "X",
+          "prova": "PR3 skiff duplo misto",
+          "campeao": "Diana Barcelos e Jairo Klug",
+          "local": "Plovdiv, Bulgária",
+          "detalhe": "7min30s82",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2018 World Rowing Championships",
+              "url": "https://en.wikipedia.org/wiki/2018_World_Rowing_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "bocha",
+      "secao": "modalidades",
+      "esporte": "Bocha paralímpica",
+      "competicao": "Campeonato Mundial de Bocha (World Boccia, ex-BISFed; CP-ISRA até 2010)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O Campeonato Mundial é a principal competição da bocha fora dos Jogos Paralímpicos e reúne as provas individuais, de pares e de equipes de todas as classes (BC1 a BC4). É disputado a cada quatro anos, no meio do ciclo paralímpico (Lisboa 2010, Pequim 2014, Liverpool 2018, Rio de Janeiro 2022, Seul 2026), organizado pela World Boccia (antiga BISFed), que assumiu a modalidade da CP-ISRA em 2013.",
+      "nota": "O CPB registra que as primeiras medalhas do Brasil em Mundiais vieram em Lisboa 2010 e que o país não subiu ao pódio em Liverpool 2018; em Pequim 2014 foram três pratas e um bronze, sem ouro. Em 2010 as provas eram mistas; nas edições de 2022 e 2026 as provas individuais foram separadas por sexo.",
+      "fontes": [
+        {
+          "titulo": "Brasil tem sete medalhas na história dos Mundiais de bocha; competição no Rio de Janeiro começa no próximo dia 5",
+          "url": "https://cpb.org.br/noticias/brasil-tem-sete-medalhas-na-historia-dos-mundiais-de-bocha-competicao-no-rio-de-janeiro-comeca-no-proximo-dia-5/"
+        },
+        {
+          "titulo": "Brasil se vinga da Croácia no Mundial de bocha e fatura ouro",
+          "url": "https://cpb.org.br/noticias/brasil-se-vinga-da-croacia-no-mundial-de-bocha-e-fatura-ouro/"
+        },
+        {
+          "titulo": "Indonesia's breakthrough leads a changing boccia world at Seoul 2026",
+          "url": "https://www.paralympic.org/news/indonesia-breakthrough-boccia-seoul-2026"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2010,
+          "genero": "M",
+          "aberta": true,
+          "prova": "BC4 individual",
+          "campeao": "Dirceu Pinto",
+          "local": "Lisboa, Portugal",
+          "detalhe": "Final contra Stephen McGuire (Grã-Bretanha)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Pinto and Jeong Win Boccia World Championships",
+              "url": "https://www.paralympic.org/news/pinto-and-jeong-win-boccia-world-championships"
+            }
+          ],
+          "nota": "Eliseu dos Santos ficou com o bronze na mesma prova."
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "aberta": true,
+          "prova": "BC4 pares",
+          "campeao": "Dirceu Pinto, Eliseu dos Santos e Adriano Andrade Silva",
+          "local": "Lisboa, Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil tem sete medalhas na história dos Mundiais de bocha; competição no Rio de Janeiro começa no próximo dia 5",
+              "url": "https://cpb.org.br/noticias/brasil-tem-sete-medalhas-na-historia-dos-mundiais-de-bocha-competicao-no-rio-de-janeiro-comeca-no-proximo-dia-5/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "BC1 individual feminino",
+          "campeao": "Andreza Vitória",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra Dora Basic (Croácia), 3 a 1",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil se vinga da Croácia no Mundial de bocha e fatura ouro",
+              "url": "https://cpb.org.br/noticias/brasil-se-vinga-da-croacia-no-mundial-de-bocha-e-fatura-ouro/"
+            },
+            {
+              "titulo": "Paralympic boccia worlds in Rio come to an end",
+              "url": "https://agenciabrasil.ebc.com.br/en/esportes/noticia/2022-12/paralympic-boccia-world-cup-comes-end-rio-de-janeiro"
+            },
+            {
+              "titulo": "Aos 19 anos, José Antônio Santos é campeão mundial de bocha em Seul",
+              "url": "https://www.acessa.com/esporte/2026/08/338421-aos-19-anos-jose-antonio-santos-e-campeao-mundial-de-bocha-em-seul.html"
+            }
+          ],
+          "nota": "Único ouro do Brasil no Mundial do Rio, disputado em dezembro de 2022; não confundir com a Copa do Mundo do Rio, de abril e maio do mesmo ano."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "BC4 individual masculino",
+          "campeao": "José Antônio Santos",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "Final contra Yuk Wing Leung (Hong Kong), 6 a 1",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Aos 19 anos, José Antônio Santos é campeão mundial de bocha em Seul",
+              "url": "https://www.acessa.com/esporte/2026/08/338421-aos-19-anos-jose-antonio-santos-e-campeao-mundial-de-bocha-em-seul.html"
+            },
+            {
+              "titulo": "Indonesia's breakthrough leads a changing boccia world at Seoul 2026",
+              "url": "https://www.paralympic.org/news/indonesia-breakthrough-boccia-seoul-2026"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "escalada-paralimpica",
+      "secao": "modalidades",
+      "esporte": "Paraescalada",
+      "competicao": "Campeonato Mundial de Paraescalada (World Climbing, ex-IFSC)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O Mundial de Paraescalada é o campeonato de maior nível da escalada para atletas com deficiência. É organizado pela federação internacional (IFSC, hoje World Climbing) desde 2011, em geral a cada dois anos e junto com o Mundial de escalada, com provas de dificuldade (lead) por classe funcional.",
+      "nota": "O ouro de 2023 foi o primeiro do Brasil na história do Mundial, segundo a Agência Brasil. A edição de 2025 é a mais recente.",
+      "fontes": [
+        {
+          "titulo": "Paraclimbing World Climbing Championship",
+          "url": "https://en.wikipedia.org/wiki/Paraclimbing_World_Climbing_Championship"
+        },
+        {
+          "titulo": "Marina Dias leva ouro inédito para o Brasil no Mundial de Paraescalada",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2023-08/marina-dias-leva-ouro-inedito-para-o-brasil-no-mundial-de-paraescalada"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "RP3 feminino",
+          "campeao": "Marina Dias",
+          "local": "Berna, Suíça",
+          "detalhe": "Desempate pela classificatória após as quatro finalistas chegarem à agarra 42+; prata para Christiane Luttikhuizen (Países Baixos)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Paraclimbing World Champions Crowned at Bern 2023",
+              "url": "https://www.worldclimbing.com/news/paraclimbing-world-champions-crowned-at-bern-2023"
+            },
+            {
+              "titulo": "Marina Dias leva ouro inédito para o Brasil no Mundial de Paraescalada",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2023-08/marina-dias-leva-ouro-inedito-para-o-brasil-no-mundial-de-paraescalada"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "RP3 feminino",
+          "campeao": "Marina Dias",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "Agarra 45 na final, contra 41 de Nat Vorel (EUA)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Para Climbing comes to a close with new champions crowned",
+              "url": "https://www.worldclimbing.com/events/ifsc-para-climbing-world-championships-seoul-2025/news/para-climbing-comes-to-a-close-with-new-champions-crowned"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "surfe-adaptado",
+      "secao": "modalidades",
+      "esporte": "Surfe adaptado (parasurfe)",
+      "competicao": "Campeonato Mundial de Para Surfe da ISA (ISA World Para Surfing Championship)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "No surfe convencional o topo é a WSL, mas a WSL não tem circuito para atletas com deficiência. O Mundial de Para Surfe da ISA (chamado de Mundial de Surfe Adaptado até 2018) é disputado todo ano desde 2015, por seleções e com títulos por classe funcional, e é o único campeonato mundial de seleções da modalidade; reúne a maior parte da elite (mais de 180 atletas de 28 países em 2022), e a ISA é a entidade que pede a inclusão do parasurfe nos Jogos Paralímpicos. Por isso, aqui ele vale como o topo do surfe adaptado.",
+      "nota": "As classes mudaram: de 2015 a 2018 eram AS-1 a AS-5 e AS-VI (em 2015 e 2016 não havia divisões femininas separadas); desde 2020 são Stand 1 a 3, Kneel, Sit, Prone 1 e 2 e VI 1 e 2, com títulos masculinos e femininos. O título por equipes (soma de pontos por país) existe desde 2016. Não houve edição em 2019 (a de 2020 foi em março). Alcino Pirata Neto passou a competir pelo Havaí em 2026. O circuito profissional AASP World Tour, criado em 2022, ficou fora (ver lista de critérios).",
+      "fontes": [
+        {
+          "titulo": "Para surfing",
+          "url": "https://en.wikipedia.org/wiki/Para_surfing"
+        },
+        {
+          "titulo": "10 Things to Know About the 2022 Pismo Beach ISA World Para Surfing Championship Hosted by AmpSurf",
+          "url": "https://isasurf.org/10-things-to-know-about-the-2022-pismo-beach-isa-world-para-surfing-championship-hosted-by-ampsurf/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Upright",
+          "campeao": "Fellipe Kizu Lima",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "First-Ever ISA World Adaptive Surfing Championship Held in California",
+              "url": "https://livingwithamplitude.com/news_2015-10-01_28/?amp=1"
+            }
+          ],
+          "nota": "Primeira edição."
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "AS-3 (Upright)",
+          "campeao": "Fellipe Kizu Lima",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://isaworlds.com/adaptive/2016/en/?p=24003"
+            },
+            {
+              "titulo": "Team Brazil Crowned World Champion At 2016 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://jamaicans.com/?p=103185"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "AS-5 (com assistência)",
+          "campeao": "Davi Teixeira",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://isaworlds.com/adaptive/2016/en/?p=24003"
+            },
+            {
+              "titulo": "Team Brazil Crowned World Champion At 2016 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://jamaicans.com/?p=103185"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "X",
+          "prova": "Equipes (por países)",
+          "campeao": "Seleção Brasileira",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "5.598 pontos, contra 5.109 dos EUA",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://isaworlds.com/adaptive/2016/en/?p=24003"
+            },
+            {
+              "titulo": "Team Brazil Crowned World Champion At 2016 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://jamaicans.com/?p=103185"
+            }
+          ],
+          "nota": "Primeiro título por equipes da história do Mundial."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "AS-2",
+          "campeao": "Alcino Pirata Neto",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil Crowned World Champion for Second Consecutive Year at 2017 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://isaworlds.com/adaptive/2017/en/brazil-crowned-world-champion-second-consecutive-year-2017-stance-isa-world-adaptive-surfing-championship/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "X",
+          "prova": "Equipes (por países)",
+          "campeao": "Seleção Brasileira",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "498 pontos à frente da Austrália",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil Crowned World Champion for Second Consecutive Year at 2017 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://isaworlds.com/adaptive/2017/en/brazil-crowned-world-champion-second-consecutive-year-2017-stance-isa-world-adaptive-surfing-championship/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "AS-2",
+          "campeao": "Henrique Saraiva",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Team USA Wins Historic First Gold Medal at 2018 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://isaworlds.com/adaptive/2018/en/team-usa-wins-historic-first-gold-medal-2018-stance-isa-world-adaptive-surfing-championship/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "AS-3",
+          "campeao": "Fellipe Kizu Lima",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Team USA Wins Historic First Gold Medal at 2018 Stance ISA World Adaptive Surfing Championship",
+              "url": "https://isaworlds.com/adaptive/2018/en/team-usa-wins-historic-first-gold-medal-2018-stance-isa-world-adaptive-surfing-championship/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "M",
+          "prova": "Kneel masculino",
+          "campeao": "Alcino Pirata Neto",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Team Spain Rides Pair of Visually Impaired Gold Medals to Historic Team Title",
+              "url": "https://isaworlds.com/adaptive/2020/en/team-spain-rides-pair-of-visually-impaired-gold-medals-to-historic-team-title/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "M",
+          "prova": "Stand 1 masculino",
+          "campeao": "Mike Vaz",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Team Spain Rides Pair of Visually Impaired Gold Medals to Historic Team Title",
+              "url": "https://isaworlds.com/adaptive/2020/en/team-spain-rides-pair-of-visually-impaired-gold-medals-to-historic-team-title/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "F",
+          "prova": "Stand 2 feminino",
+          "campeao": "Malu Mendes",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Team Spain Rides Pair of Visually Impaired Gold Medals to Historic Team Title",
+              "url": "https://isaworlds.com/adaptive/2020/en/team-spain-rides-pair-of-visually-impaired-gold-medals-to-historic-team-title/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "M",
+          "prova": "Stand 2 masculino",
+          "campeao": "Roberto Pino",
+          "local": "La Jolla, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Team Spain Rides Pair of Visually Impaired Gold Medals to Historic Team Title",
+              "url": "https://isaworlds.com/adaptive/2020/en/team-spain-rides-pair-of-visually-impaired-gold-medals-to-historic-team-title/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Sit (aberto)",
+          "campeao": "Fellipe Kizu Lima",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "Nota 9,83 e total de 18,76 na final",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Buoyed by Defending Champions, USA Reclaims Team Gold on Dramatic Day of Finals in Pismo Beach",
+              "url": "https://isasurf.org/buoyed-by-defending-champions-usa-reclaims-team-gold-on-dramatic-day-of-finals-in-pismo-beach/"
+            },
+            {
+              "titulo": "2021 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/2021_WPSC_final_day_Results_and_heat_sheets.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Stand 1 masculino",
+          "campeao": "Mike Vaz",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "Final contra Jonathan Borba (Brasil)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Buoyed by Defending Champions, USA Reclaims Team Gold on Dramatic Day of Finals in Pismo Beach",
+              "url": "https://isasurf.org/buoyed-by-defending-champions-usa-reclaims-team-gold-on-dramatic-day-of-finals-in-pismo-beach/"
+            },
+            {
+              "titulo": "2021 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/2021_WPSC_final_day_Results_and_heat_sheets.pdf"
+            }
+          ],
+          "nota": "Listado pela ISA como Mike Richards Vaz."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Stand 3 masculino",
+          "campeao": "Alcino Pirata Neto",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Buoyed by Defending Champions, USA Reclaims Team Gold on Dramatic Day of Finals in Pismo Beach",
+              "url": "https://isasurf.org/buoyed-by-defending-champions-usa-reclaims-team-gold-on-dramatic-day-of-finals-in-pismo-beach/"
+            },
+            {
+              "titulo": "2021 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/2021_WPSC_final_day_Results_and_heat_sheets.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "VI 1 masculino",
+          "campeao": "Elias Figue Diel",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Buoyed by Defending Champions, USA Reclaims Team Gold on Dramatic Day of Finals in Pismo Beach",
+              "url": "https://isasurf.org/buoyed-by-defending-champions-usa-reclaims-team-gold-on-dramatic-day-of-finals-in-pismo-beach/"
+            },
+            {
+              "titulo": "2021 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/2021_WPSC_final_day_Results_and_heat_sheets.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Prone 2 masculino",
+          "campeao": "Davi Teixeira",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2022-HEATS-Final_Day.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Sit (aberto)",
+          "campeao": "Fellipe Kizu Lima",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2022-HEATS-Final_Day.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Stand 2 masculino",
+          "campeao": "Rafael Lueders",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2022-HEATS-Final_Day.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Stand 3 masculino",
+          "campeao": "Alcino Pirata Neto",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2022-HEATS-Final_Day.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "VI 1 masculino",
+          "campeao": "Elias Figue Diel",
+          "local": "Pismo Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2022-HEATS-Final_Day.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Prone 2 masculino",
+          "campeao": "Davi Teixeira",
+          "local": "Huntington Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC-2023_final_scores_heats.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Sit masculino",
+          "campeao": "Fellipe Kizu Lima",
+          "local": "Huntington Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC-2023_final_scores_heats.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Stand 1 masculino",
+          "campeao": "Roberto Pino",
+          "local": "Huntington Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC-2023_final_scores_heats.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Stand 2 masculino",
+          "campeao": "Rafael Lueders",
+          "local": "Huntington Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC-2023_final_scores_heats.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Stand 3 masculino",
+          "campeao": "Dijackson dos Santos",
+          "local": "Huntington Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC-2023_final_scores_heats.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Stand 3 masculino",
+          "campeao": "Luciano Nem Silveira",
+          "local": "Huntington Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Defending Champion France Win Back-to-Back Team World Championships at the 2024 ISA World Para Surfing Championship",
+              "url": "https://isasurf.org/defending-champion-france-win-back-to-back-team-world-championships-at-the-2024-isa-world-para-surfing-championship/"
+            },
+            {
+              "titulo": "2024 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2024_Final_Results.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "VI 1 masculino",
+          "campeao": "Elias Figue Diel",
+          "local": "Huntington Beach, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Defending Champion France Win Back-to-Back Team World Championships at the 2024 ISA World Para Surfing Championship",
+              "url": "https://isasurf.org/defending-champion-france-win-back-to-back-team-world-championships-at-the-2024-isa-world-para-surfing-championship/"
+            },
+            {
+              "titulo": "2024 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2024_Final_Results.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Prone 2 masculino",
+          "campeao": "Davi Teixeira",
+          "local": "Oceanside, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "France Claims Third Consecutive Team World Championship at the 2025 ISA World Para Surfing Championship",
+              "url": "https://www.boardriding.com/news/france-claims-third-team-world-championship-at-2025-isa-world-para-surfing-championship"
+            },
+            {
+              "titulo": "2025 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/2025_WPSC_final_results.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Stand 1 masculino",
+          "campeao": "Davi Lima",
+          "local": "Oceanside, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "France Claims Third Consecutive Team World Championship at the 2025 ISA World Para Surfing Championship",
+              "url": "https://www.boardriding.com/news/france-claims-third-team-world-championship-at-2025-isa-world-para-surfing-championship"
+            },
+            {
+              "titulo": "2025 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/2025_WPSC_final_results.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Stand 3 masculino",
+          "campeao": "Luciano Nem Silveira",
+          "local": "Oceanside, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "France Claims Third Consecutive Team World Championship at the 2025 ISA World Para Surfing Championship",
+              "url": "https://www.boardriding.com/news/france-claims-third-team-world-championship-at-2025-isa-world-para-surfing-championship"
+            },
+            {
+              "titulo": "2025 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/2025_WPSC_final_results.pdf"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Kneel masculino",
+          "campeao": "Dijackson dos Santos",
+          "local": "Palm Desert, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "France Claims Fourth Consecutive Team World Title at the 2026 ISA World Para Surfing Championship",
+              "url": "https://www.boardriding.com/news/france-claims-fourth-consecutive-team-world-title-at-2026-isa-world-para-surfing-championship"
+            },
+            {
+              "titulo": "2026 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2026_final_results.pdf"
+            }
+          ],
+          "nota": "Disputado em piscina de ondas (DSRT Surf)."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Sit masculino",
+          "campeao": "Fellipe Kizu Lima",
+          "local": "Palm Desert, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "France Claims Fourth Consecutive Team World Title at the 2026 ISA World Para Surfing Championship",
+              "url": "https://www.boardriding.com/news/france-claims-fourth-consecutive-team-world-title-at-2026-isa-world-para-surfing-championship"
+            },
+            {
+              "titulo": "2026 ISA World Para Surfing Championship – resultados finais (PDF)",
+              "url": "https://isasurf.org/pdfs/WPSC_2026_final_results.pdf"
+            }
+          ],
+          "nota": ""
+        }
+      ],
+      "adaptado": true
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Jogos Mundiais da IBSA de 2011 (judô, Antália)",
+      "motivo": "Evento multiesportivo da IBSA (nome oficial 'World Championships and Games'), um ano depois do Mundial de Judô de 2010, também em Antália. Daniele Bernardes foi ouro até 63 kg, mas a imprensa brasileira não conta como título mundial: em 2025 Rosi Andrade foi tratada como a quarta brasileira campeã mundial, depois de Tenório, Alana e Wilians."
+    },
+    {
+      "nome": "Jogos Mundiais da IBSA de 2023 (judô, Birmingham)",
+      "motivo": "Evento multiesportivo, não é o Campeonato Mundial de Judô da IBSA. Wilians Araújo foi ouro acima de 90 kg J1."
+    },
+    {
+      "nome": "Ouro no total do halterofilismo paralímpico (Cairo 2025)",
+      "motivo": "Desde 2023 o IPC também premia o total das três tentativas, além do melhor levantamento, que é o formato dos Jogos Paralímpicos e o que o CPB conta. Em Cairo, Marco de Oliveira Cruz (até 49 kg) e Gustavo Melo de Souza (acima de 107 kg) foram ouro só no total; no melhor levantamento ficaram com bronze e prata."
+    },
+    {
+      "nome": "Esgrima em cadeira de rodas (Mundial da IWAS / World Para Fencing)",
+      "motivo": "O Brasil nunca foi campeão mundial. Jovane Guissone ganhou o ouro paralímpico em Londres 2012 (o ouro paralímpico está na seção dos Jogos), mas nos Mundiais seu melhor resultado foi 5º na espada (Roma 2017); nenhum brasileiro subiu ao pódio nos Mundiais de 2017 a 2025."
+    },
+    {
+      "nome": "Nathan Torquato (parataekwondo)",
+      "motivo": "Campeão paralímpico em Tóquio 2020 (o ouro paralímpico está na seção dos Jogos), nunca venceu o Mundial: foi bronze em 2021 e 2023."
+    },
+    {
+      "nome": "Copa do Mundo de Bocha (World Boccia Cup) e Challengers",
+      "motivo": "Etapas do circuito da World Boccia, abaixo do Campeonato Mundial; o Brasil já venceu várias, como Andreza Vitória na Copa do Mundo de Fortaleza 2023 (BC1). Em 2022 o Rio sediou uma Copa do Mundo (abril e maio) e, separadamente, o Mundial (dezembro)."
+    },
+    {
+      "nome": "Mundial de Jovens de Bocha",
+      "motivo": "Categoria de base. José Antônio Santos venceu a edição de Curitiba antes do título adulto de 2026."
+    },
+    {
+      "nome": "AASP World Tour (surfe adaptado profissional)",
+      "motivo": "Circuito profissional criado em 2022, com poucas etapas (Havaí, Califórnia e Austrália) e sem seleções nacionais. O site considera o Mundial de Para Surfe da ISA o topo do surfe adaptado, porque a WSL não tem circuito adaptado e a ISA reúne a maior parte da elite."
+    },
+    {
+      "nome": "Mundial de Natação Paralímpica em piscina curta (Rio de Janeiro, 2009)",
+      "motivo": "Única edição em piscina de 25 m, abaixo do Mundial principal em piscina longa; o Brasil, anfitrião, ganhou 18 ouros."
+    },
+    {
+      "nome": "Tênis em cadeira de rodas",
+      "motivo": "Não há campeonato mundial individual comparável aos das outras modalidades; a ITF organiza a World Team Cup (por equipes) e um circuito profissional com ranking."
+    }
+  ]
+}

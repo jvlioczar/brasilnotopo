@@ -1,0 +1,1225 @@
+{
+  "modalidades": [
+    {
+      "id": "judo",
+      "secao": "modalidades",
+      "esporte": "Judô",
+      "competicao": "Campeonato Mundial de Judô (IJF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da Federação Internacional de Judô (IJF) é a principal competição da modalidade fora das Olimpíadas. É disputado desde 1956 (feminino desde 1980), com prova por equipes mistas desde 2017.",
+      "nota": "O Brasil nunca venceu a prova por equipes mistas. Conferido até o Mundial de Baku, em 2026.",
+      "fontes": [
+        {
+          "titulo": "Brazil at the World Judo Championships",
+          "url": "https://en.wikipedia.org/wiki/Brazil_at_the_World_Judo_Championships"
+        },
+        {
+          "titulo": "2023 World Judo Championships",
+          "url": "https://en.wikipedia.org/wiki/2023_World_Judo_Championships"
+        },
+        {
+          "titulo": "2024 World Judo Championships",
+          "url": "https://en.wikipedia.org/wiki/2024_World_Judo_Championships"
+        },
+        {
+          "titulo": "2025 World Judo Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Judo_Championships"
+        },
+        {
+          "titulo": "2026 World Judo Championships",
+          "url": "https://en.wikipedia.org/wiki/2026_World_Judo_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "João Derly",
+          "local": "Cairo, Egito",
+          "detalhe": "Primeiro título mundial do judô brasileiro",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Até 100 kg",
+          "campeao": "Luciano Corrêa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "João Derly",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Bicampeão mundial em edições seguidas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Até 81 kg",
+          "campeao": "Tiago Camilo",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Até 57 kg",
+          "campeao": "Rafaela Silva",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Primeira brasileira campeã mundial de judô",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Até 78 kg",
+          "campeao": "Mayra Aguiar",
+          "local": "Chelyabinsk, Rússia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Até 78 kg",
+          "campeao": "Mayra Aguiar",
+          "local": "Budapeste, Hungria",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Até 57 kg",
+          "campeao": "Rafaela Silva",
+          "local": "Tashkent, Uzbequistão",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Até 78 kg",
+          "campeao": "Mayra Aguiar",
+          "local": "Tashkent, Uzbequistão",
+          "detalhe": "Tricampeã mundial",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "natacao",
+      "secao": "modalidades",
+      "esporte": "Natação",
+      "competicao": "Campeonato Mundial de Esportes Aquáticos (World Aquatics, ex-FINA), piscina longa",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial de Esportes Aquáticos da World Aquatics (chamada FINA até 2022) é disputado desde 1973 em piscina de 50 m e é a principal competição de natação fora das Olimpíadas. O Mundial de piscina curta (25 m) fica abaixo dele.",
+      "nota": "O Brasil não tem títulos mundiais em saltos ornamentais, nado artístico nem saltos de grande altura. Conferido até o Mundial de Singapura, em 2025, em que o Brasil não ganhou medalha.",
+      "fontes": [
+        {
+          "titulo": "Brazil at the World Aquatics Championships",
+          "url": "https://en.wikipedia.org/wiki/Brazil_at_the_World_Aquatics_Championships"
+        },
+        {
+          "titulo": "2025 World Aquatics Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Aquatics_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1982,
+          "genero": "M",
+          "prova": "400 m medley",
+          "campeao": "Ricardo Prado",
+          "local": "Guayaquil, Equador",
+          "detalhe": "4min19s78, recorde mundial; primeiro ouro do Brasil em Mundiais de natação",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ricardo Prado",
+              "url": "https://en.wikipedia.org/wiki/Ricardo_Prado"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "100 m livre",
+          "campeao": "César Cielo",
+          "local": "Roma, Itália",
+          "detalhe": "46s91, recorde mundial",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2009 World Aquatics Championships – Men's 100 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2009_World_Aquatics_Championships_–_Men's_100_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "50 m livre",
+          "campeao": "César Cielo",
+          "local": "Roma, Itália",
+          "detalhe": "21s08, recorde do campeonato",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2009 World Aquatics Championships – Men's 50 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2009_World_Aquatics_Championships_–_Men's_50_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "50 m borboleta",
+          "campeao": "César Cielo",
+          "local": "Xangai, China",
+          "detalhe": "23s10",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2011 World Aquatics Championships – Men's 50 metre butterfly",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2011_World_Aquatics_Championships_–_Men's_50_metre_butterfly"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "50 m livre",
+          "campeao": "César Cielo",
+          "local": "Xangai, China",
+          "detalhe": "21s52",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2011 World Aquatics Championships – Men's 50 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2011_World_Aquatics_Championships_–_Men's_50_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "50 m peito",
+          "campeao": "Felipe França",
+          "local": "Xangai, China",
+          "detalhe": "27s01",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2011 World Aquatics Championships – Men's 50 metre breaststroke",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2011_World_Aquatics_Championships_–_Men's_50_metre_breaststroke"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "50 m borboleta",
+          "campeao": "César Cielo",
+          "local": "Barcelona, Espanha",
+          "detalhe": "23s01",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2013 World Aquatics Championships – Men's 50 metre butterfly",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2013_World_Aquatics_Championships_–_Men's_50_metre_butterfly"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "50 m livre",
+          "campeao": "César Cielo",
+          "local": "Barcelona, Espanha",
+          "detalhe": "21s32; tricampeão mundial da prova",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2013 World Aquatics Championships – Men's 50 metre freestyle",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2013_World_Aquatics_Championships_–_Men's_50_metre_freestyle"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "50 m costas",
+          "campeao": "Etiene Medeiros",
+          "local": "Budapeste, Hungria",
+          "detalhe": "27s14, um centésimo à frente de Fu Yuanhui (China)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Swimming at the 2017 World Aquatics Championships – Women's 50 metre backstroke",
+              "url": "https://en.wikipedia.org/wiki/Swimming_at_the_2017_World_Aquatics_Championships_–_Women's_50_metre_backstroke"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "aguas-abertas",
+      "secao": "modalidades",
+      "esporte": "Maratona aquática",
+      "competicao": "Campeonato Mundial de Esportes Aquáticos (World Aquatics, ex-FINA), águas abertas",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "As provas de águas abertas fazem parte do Mundial de Esportes Aquáticos da World Aquatics (ex-FINA), a principal competição da modalidade fora das Olimpíadas.",
+      "nota": "Conferido até 2025. Em 2023 e 2024 Ana Marcela Cunha levou bronze nos 5 km.",
+      "fontes": [
+        {
+          "titulo": "Brazil at the World Aquatics Championships",
+          "url": "https://en.wikipedia.org/wiki/Brazil_at_the_World_Aquatics_Championships"
+        },
+        {
+          "titulo": "Open water swimming at the 2022 World Aquatics Championships",
+          "url": "https://en.wikipedia.org/wiki/Open_water_swimming_at_the_2022_World_Aquatics_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "25 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Xangai, China",
+          "detalhe": "Primeiro ouro de uma brasileira em Mundiais de esportes aquáticos",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "10 km",
+          "campeao": "Poliana Okimoto",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "25 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Kazan, Rússia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "25 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Budapeste, Hungria",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "25 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Gwangju, Coreia do Sul",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "5 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Gwangju, Coreia do Sul",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "25 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Budapeste, Hungria",
+          "detalhe": "Prata para Lea Boy (Alemanha)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "5 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Budapeste, Hungria",
+          "detalhe": "Prata para Aurélie Muller (França)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "atletismo",
+      "secao": "modalidades",
+      "esporte": "Atletismo",
+      "competicao": "Campeonato Mundial de Atletismo (World Athletics)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da World Athletics (chamada IAAF até 2019), ao ar livre, é disputado desde 1983 e é a principal competição do atletismo fora das Olimpíadas. O Mundial indoor e o novo Campeonato Ultimate ficam abaixo dele.",
+      "nota": "Inclui marcha atlética e maratona, que fazem parte do programa do Mundial; nenhum brasileiro venceu a maratona. Conferido até o Mundial de Tóquio, em 2025.",
+      "fontes": [
+        {
+          "titulo": "Brazil at the World Athletics Championships",
+          "url": "https://en.wikipedia.org/wiki/Brazil_at_the_World_Athletics_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Salto com vara",
+          "campeao": "Fabiana Murer",
+          "local": "Daegu, Coreia do Sul",
+          "detalhe": "4,85 m; primeiro título mundial do Brasil no atletismo",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 World Championships in Athletics – Women's pole vault",
+              "url": "https://en.wikipedia.org/wiki/2011_World_Championships_in_Athletics_–_Women's_pole_vault"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "400 m com barreiras",
+          "campeao": "Alison dos Santos",
+          "local": "Eugene, Estados Unidos",
+          "detalhe": "46s29; prata para Rai Benjamin (EUA)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 World Athletics Championships – Men's 400 metres hurdles",
+              "url": "https://en.wikipedia.org/wiki/2022_World_Athletics_Championships_–_Men's_400_metres_hurdles"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "20 km marcha atlética",
+          "campeao": "Caio Bonfim",
+          "local": "Tóquio, Japão",
+          "detalhe": "1h18min35s; prata para Wang Zhaozhao (China)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 World Athletics Championships – Men's 20 kilometres walk",
+              "url": "https://en.wikipedia.org/wiki/2025_World_Athletics_Championships_–_Men's_20_kilometres_walk"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "ginastica-artistica",
+      "secao": "modalidades",
+      "esporte": "Ginástica artística",
+      "competicao": "Campeonato Mundial de Ginástica Artística (FIG)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da Federação Internacional de Ginástica (FIG) é disputado desde 1903 (provas femininas desde 1934) e é a principal competição da ginástica artística fora das Olimpíadas. Valem as finais por aparelho, o individual geral e a prova por equipes.",
+      "nota": "Conferido até o Mundial de Roterdã, em 2026. Em Jacarta 2025 o Brasil não ganhou medalha.",
+      "fontes": [
+        {
+          "titulo": "Brazil at the World Artistic Gymnastics Championships",
+          "url": "https://en.wikipedia.org/wiki/Brazil_at_the_World_Artistic_Gymnastics_Championships"
+        },
+        {
+          "titulo": "2025 World Artistic Gymnastics Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Artistic_Gymnastics_Championships"
+        },
+        {
+          "titulo": "2026 World Artistic Gymnastics Championships",
+          "url": "https://en.wikipedia.org/wiki/2026_World_Artistic_Gymnastics_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "Solo",
+          "campeao": "Daiane dos Santos",
+          "local": "Anaheim, Estados Unidos",
+          "detalhe": "Primeiro ouro do Brasil em Mundiais de ginástica artística",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Solo",
+          "campeao": "Diego Hypólito",
+          "local": "Melbourne, Austrália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Solo",
+          "campeao": "Diego Hypólito",
+          "local": "Stuttgart, Alemanha",
+          "detalhe": "Bicampeão mundial no solo",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Argolas",
+          "campeao": "Arthur Zanetti",
+          "local": "Antuérpia, Bélgica",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Barra fixa",
+          "campeao": "Arthur Nory",
+          "local": "Stuttgart, Alemanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece como Arthur Mariano nas fontes internacionais."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Salto",
+          "campeao": "Rebeca Andrade",
+          "local": "Kitakyushu, Japão",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Individual geral",
+          "campeao": "Rebeca Andrade",
+          "local": "Liverpool, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Salto",
+          "campeao": "Rebeca Andrade",
+          "local": "Antuérpia, Bélgica",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Salto",
+          "campeao": "Rebeca Andrade",
+          "local": "Roterdã, Países Baixos",
+          "detalhe": "Tricampeã mundial no salto; prata para Claire Pease (EUA)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Artistic Gymnastics Championships",
+              "url": "https://en.wikipedia.org/wiki/2026_World_Artistic_Gymnastics_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "ginastica-ritmica",
+      "secao": "modalidades",
+      "esporte": "Ginástica rítmica",
+      "competicao": "Campeonato Mundial de Ginástica Rítmica (FIG)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da FIG é a principal competição da ginástica rítmica fora das Olimpíadas, disputado desde 1963 (conjuntos desde 1967). Valem as provas individuais e as de conjunto, inclusive as finais por aparelho.",
+      "nota": "Antes de 2026, o melhor resultado do Brasil eram as duas pratas do conjunto no Mundial do Rio de Janeiro, em 2025. Técnica do conjunto em 2026: Camila Ferezin.",
+      "fontes": [
+        {
+          "titulo": "2026 Rhythmic Gymnastics World Championships",
+          "url": "https://en.wikipedia.org/wiki/2026_Rhythmic_Gymnastics_World_Championships"
+        },
+        {
+          "titulo": "Brasil faz história e leva dois ouros no Mundial de ginástica rítmica",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-08/brasil-faz-historia-e-leva-dois-ouros-no-mundial-de-ginastica-ritmica"
+        },
+        {
+          "titulo": "2025 Rhythmic Gymnastics World Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_Rhythmic_Gymnastics_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Conjunto, 3 arcos e 2 maças",
+          "campeao": "Conjunto do Brasil: Duda Arakaki (capitã), Maria Paula Caminha, Mariana Gonçalves, Nicole Pírcio, Sofia Madeira e Julia Kurunczi",
+          "local": "Frankfurt, Alemanha",
+          "detalhe": "29,450; prata para a Espanha (29,050)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "O conjunto tem seis ginastas e cinco se apresentam em cada série; as fontes não dizem quem foi a reserva em cada final."
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Conjunto, 5 bolas",
+          "campeao": "Conjunto do Brasil: Duda Arakaki (capitã), Maria Paula Caminha, Mariana Gonçalves, Nicole Pírcio, Sofia Madeira e Julia Kurunczi",
+          "local": "Frankfurt, Alemanha",
+          "detalhe": "29,450, maior nota do ano; prata para a China (28,900); primeiro título mundial do Brasil na ginástica rítmica",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "O conjunto tem seis ginastas e cinco se apresentam em cada série; as fontes não dizem quem foi a reserva em cada final."
+        }
+      ]
+    },
+    {
+      "id": "ginastica-aerobica",
+      "secao": "modalidades",
+      "esporte": "Ginástica aeróbica",
+      "competicao": "Campeonato Mundial de Ginástica Aeróbica (FIG)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da FIG, disputado desde 1995, é a competição de maior nível da ginástica aeróbica, que não está nas Olimpíadas.",
+      "nota": "A tabela histórica de medalhas, atualizada após o Mundial de Pamplona 2026, dá ao Brasil 9 ouros, 4 pratas e 5 bronzes; os 9 ouros estão abaixo. Provas de trio são abertas a qualquer combinação de gênero.",
+      "fontes": [
+        {
+          "titulo": "Aerobic Gymnastics World Championships",
+          "url": "https://en.wikipedia.org/wiki/Aerobic_Gymnastics_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1995,
+          "genero": "X",
+          "prova": "Dupla mista",
+          "campeao": "Pedro Faccio e Erica Faccio",
+          "local": "Paris, França",
+          "detalhe": "35,100",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1995 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/1995_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1995,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Mário Luis Américo",
+          "local": "Paris, França",
+          "detalhe": "33,800; primeiro Mundial da modalidade",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1995 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/1995_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1995,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Trio",
+          "campeao": "Ruy Faria Amadei, Gilberto Faria Lopes e Ary Marques",
+          "local": "Paris, França",
+          "detalhe": "33,650",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1995 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/1995_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "F",
+          "prova": "Individual",
+          "campeao": "Isamara Secati",
+          "local": "Haia, Países Baixos",
+          "detalhe": "37,400",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1996 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/1996_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Trio",
+          "campeao": "Rodrigo Martins, Ibsen Nogueira e Admilson Vitório",
+          "local": "Hannover, Alemanha",
+          "detalhe": "16,25, mesma nota da França, que ficou com a prata",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1999 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/1999_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "aberta": true,
+          "prova": "Trio",
+          "campeao": "Marina Lopez, Marcela Lopez e Cibele Rosito Oliani",
+          "local": "Sófia, Bulgária",
+          "detalhe": "20,624",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2004 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/2004_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Individual",
+          "campeao": "Marcela Lopez",
+          "local": "Nanquim, China",
+          "detalhe": "21,600",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2006 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/2006_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Individual",
+          "campeao": "Marcela Lopez",
+          "local": "Ulm, Alemanha",
+          "detalhe": "22,050",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2008 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/2008_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Individual",
+          "campeao": "Marcela Lopez",
+          "local": "Rodez, França",
+          "detalhe": "21,800; tricampeã mundial individual",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2010 Aerobic Gymnastics World Championships",
+              "url": "https://en.wikipedia.org/wiki/2010_Aerobic_Gymnastics_World_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "ginastica-trampolim",
+      "secao": "modalidades",
+      "esporte": "Ginástica de trampolim",
+      "competicao": "Campeonato Mundial de Trampolim (FIT até 1998, FIG desde 1999)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial de Trampolim, disputado desde 1964, é a principal competição da modalidade fora das Olimpíadas e reúne trampolim individual e sincronizado, duplo minitrampolim e tumbling. Foi organizado pela Federação Internacional de Trampolim até 1998 e pela FIG desde então.",
+      "nota": "A tabela histórica de medalhas dá ao Brasil 2 ouros, 1 prata (equipe de duplo minitrampolim em 2011) e 2 bronzes (Rodolfo Rangel em 1999 e 2001), todos no masculino.",
+      "fontes": [
+        {
+          "titulo": "Double mini trampoline",
+          "url": "https://en.wikipedia.org/wiki/Double_mini_trampoline"
+        },
+        {
+          "titulo": "Trampoline Gymnastics World Championships",
+          "url": "https://en.wikipedia.org/wiki/Trampoline_Gymnastics_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Duplo minitrampolim",
+          "campeao": "Rodolfo Rangel",
+          "local": "Sydney, Austrália",
+          "detalhe": "24,800; prata para João Marques (Portugal)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Duplo minitrampolim",
+          "campeao": "Bruno Martini",
+          "local": "Birmingham, Reino Unido",
+          "detalhe": "Prata para Austin White (EUA)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 Trampoline World Championships",
+              "url": "https://en.wikipedia.org/wiki/2011_Trampoline_World_Championships"
+            },
+            {
+              "titulo": "Bruno Martini (gymnast)",
+              "url": "https://en.wikipedia.org/wiki/Bruno_Martini_(gymnast)"
+            }
+          ],
+          "nota": "As duas páginas da Wikipédia trazem notas diferentes para a final (73,300 e 70,200), por isso a nota não aparece aqui."
+        }
+      ]
+    },
+    {
+      "id": "boxe-olimpico",
+      "secao": "modalidades",
+      "esporte": "Boxe olímpico",
+      "competicao": "Campeonato Mundial de Boxe (AIBA/IBA até 2023; World Boxing desde 2025)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da AIBA (masculino desde 1974, feminino desde 2001) foi o topo do boxe olímpico até a entidade, rebatizada IBA, perder o reconhecimento do COI em 2023. A World Boxing, reconhecida pelo COI em 2025 e responsável pelo boxe olímpico, fez seu primeiro Mundial em Liverpool, em 2025, e é a que vale daí em diante; os Mundiais que a IBA continuou organizando não contam.",
+      "nota": "Contamos AIBA/IBA até a edição de 2023 (a última antes da perda de reconhecimento) e World Boxing a partir de 2025. A World Boxing não fez Mundial adulto em 2026; o próximo é em Astana, em 2027.",
+      "fontes": [
+        {
+          "titulo": "List of medalists at the IBA World Boxing Championships",
+          "url": "https://en.wikipedia.org/wiki/List_of_medalists_at_the_IBA_World_Boxing_Championships"
+        },
+        {
+          "titulo": "List of medalists at the IBA Women's World Boxing Championships",
+          "url": "https://en.wikipedia.org/wiki/List_of_medalists_at_the_IBA_Women's_World_Boxing_Championships"
+        },
+        {
+          "titulo": "IBA Men's World Boxing Championships",
+          "url": "https://en.wikipedia.org/wiki/IBA_Men's_World_Boxing_Championships"
+        },
+        {
+          "titulo": "IBA Women's World Boxing Championships",
+          "url": "https://en.wikipedia.org/wiki/IBA_Women's_World_Boxing_Championships"
+        },
+        {
+          "titulo": "2025 World Boxing Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Boxing_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Até 81 kg (meio-pesado)",
+          "campeao": "Roseli Feitosa",
+          "local": "Bridgetown, Barbados",
+          "detalhe": "Prata para Marina Volnova (Cazaquistão); primeiro título mundial do boxe olímpico brasileiro",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2010 AIBA Women's World Boxing Championships",
+              "url": "https://en.wikipedia.org/wiki/2010_AIBA_Women's_World_Boxing_Championships"
+            }
+          ],
+          "nota": "Mundial da AIBA."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Até 64 kg (meio-médio-ligeiro)",
+          "campeao": "Everton Lopes",
+          "local": "Baku, Azerbaijão",
+          "detalhe": "Venceu Denys Berinchyk (Ucrânia) por 26 a 23 na final; único título mundial masculino do Brasil",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Everton Lopes",
+              "url": "https://en.wikipedia.org/wiki/Everton_Lopes"
+            }
+          ],
+          "nota": "Mundial da AIBA."
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Até 60 kg (leve)",
+          "campeao": "Bia Ferreira (Beatriz Ferreira)",
+          "local": "Ulan-Ude, Rússia",
+          "detalhe": "Prata para Wang Cong (China)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2019 AIBA Women's World Boxing Championships",
+              "url": "https://en.wikipedia.org/wiki/2019_AIBA_Women's_World_Boxing_Championships"
+            }
+          ],
+          "nota": "Mundial da AIBA."
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Até 60 kg (leve)",
+          "campeao": "Bia Ferreira (Beatriz Ferreira)",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "Prata para Angie Valdés (Colômbia); bicampeã mundial",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 IBA Women's World Boxing Championships",
+              "url": "https://en.wikipedia.org/wiki/2023_IBA_Women's_World_Boxing_Championships"
+            }
+          ],
+          "nota": "Mundial da IBA, boicotado por 17 países por causa da participação de russos e bielorrussos sem restrições; foi o último antes de o COI retirar o reconhecimento da IBA."
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Até 60 kg (leve)",
+          "campeao": "Rebeca Lima (Rebeca de Lima Santos)",
+          "local": "Liverpool, Reino Unido",
+          "detalhe": "Venceu Aneta Rygielska (Polônia) por 3 a 2 na final",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Rebeca Santos (boxer)",
+              "url": "https://en.wikipedia.org/wiki/Rebeca_Santos_(boxer)"
+            }
+          ],
+          "nota": "Primeiro Mundial da World Boxing. O Brasil levou ainda três pratas no masculino."
+        }
+      ]
+    },
+    {
+      "id": "taekwondo",
+      "secao": "modalidades",
+      "esporte": "Taekwondo",
+      "competicao": "Campeonato Mundial de Taekwondo (World Taekwondo)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da World Taekwondo (antiga WTF), disputado a cada dois anos, é a principal competição do taekwondo olímpico fora das Olimpíadas.",
+      "nota": "Conferido até o Mundial de Wuxi, em 2025; o próximo é em 2027.",
+      "fontes": [
+        {
+          "titulo": "2005 World Taekwondo Championships",
+          "url": "https://en.wikipedia.org/wiki/2005_World_Taekwondo_Championships"
+        },
+        {
+          "titulo": "2025 World Taekwondo Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Taekwondo_Championships"
+        },
+        {
+          "titulo": "Henrique Marques conquista 2º ouro brasileiro no Mundial de taekwondo",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-10/henrique-marques-conquista-2o-ouro-brasileiro-no-mundial-de-taekwondo"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Até 72 kg",
+          "campeao": "Natália Falavigna",
+          "local": "Madri, Espanha",
+          "detalhe": "Venceu Sarah Stevenson (Grã-Bretanha) na final; primeira campeã mundial do Brasil",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Até 57 kg",
+          "campeao": "Maria Clara Pacheco",
+          "local": "Wuxi, China",
+          "detalhe": "Primeiro ouro brasileiro em Mundiais depois de 20 anos",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Até 80 kg",
+          "campeao": "Henrique Marques",
+          "local": "Wuxi, China",
+          "detalhe": "Venceu o chinês Xiang Qizhang na final",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "esgrima",
+      "secao": "modalidades",
+      "esporte": "Esgrima",
+      "competicao": "Campeonato Mundial de Esgrima (FIE)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da Federação Internacional de Esgrima (FIE) é a principal competição da esgrima fora das Olimpíadas e é disputado todo ano, exceto nos anos olímpicos.",
+      "nota": "A tabela histórica, atualizada após o Mundial de Hong Kong 2026, dá ao Brasil um único ouro.",
+      "fontes": [
+        {
+          "titulo": "World Fencing Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Fencing_Championships"
+        },
+        {
+          "titulo": "Nathalie Moellhausen",
+          "url": "https://en.wikipedia.org/wiki/Nathalie_Moellhausen"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Espada individual",
+          "campeao": "Nathalie Moellhausen",
+          "local": "Budapeste, Hungria",
+          "detalhe": "Venceu Lin Sheng (China) por 13 a 12 no tempo extra",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Competiu pela Itália até 2013 e pelo Brasil desde 2014; o ouro por equipes de 2009, pela Itália, não conta."
+        }
+      ]
+    },
+    {
+      "id": "carate",
+      "secao": "modalidades",
+      "esporte": "Caratê",
+      "competicao": "Campeonato Mundial de Caratê (WKF, antiga WUKO)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial da World Karate Federation (antiga WUKO), disputado desde 1970, é a competição de maior nível do caratê esportivo.",
+      "nota": "A tabela histórica, atualizada após o Mundial do Cairo 2025, dá ao Brasil 5 ouros, 5 pratas e 7 bronzes; os 5 ouros estão abaixo.",
+      "fontes": [
+        {
+          "titulo": "Karate World Championships",
+          "url": "https://en.wikipedia.org/wiki/Karate_World_Championships"
+        },
+        {
+          "titulo": "Douglas Brose",
+          "url": "https://en.wikipedia.org/wiki/Douglas_Brose"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1972,
+          "genero": "M",
+          "prova": "Kumite individual (ippon)",
+          "campeao": "Luiz Tasuke Watanabe",
+          "local": "Paris, França",
+          "detalhe": "Prata para Billy Higgins (Grã-Bretanha)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1972 World Karate Championships",
+              "url": "https://en.wikipedia.org/wiki/1972_World_Karate_Championships"
+            }
+          ],
+          "nota": "Prova individual sem divisão de peso."
+        },
+        {
+          "ano": 1998,
+          "genero": "F",
+          "prova": "Kumite peso livre",
+          "campeao": "Maria Cecília de Almeida",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1998 World Karate Championships",
+              "url": "https://en.wikipedia.org/wiki/1998_World_Karate_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Kumite até 60 kg",
+          "campeao": "Douglas Brose",
+          "local": "Belgrado, Sérvia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2010 World Karate Championships",
+              "url": "https://en.wikipedia.org/wiki/2010_World_Karate_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Kumite até 60 kg",
+          "campeao": "Douglas Brose",
+          "local": "Bremen, Alemanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2014 World Karate Championships",
+              "url": "https://en.wikipedia.org/wiki/2014_World_Karate_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Kumite até 60 kg",
+          "campeao": "Douglas Brose",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "Venceu Angelo Crescenzo (Itália) na final; tricampeão mundial",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2021 World Karate Championships",
+              "url": "https://en.wikipedia.org/wiki/2021_World_Karate_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Mundial de Natação em piscina curta (25 m)",
+      "motivo": "Abaixo do Mundial de piscina longa. O Brasil tem 24 ouros nele até 2022, com Fernando Scherer e Gustavo Borges nos anos 1990, Thiago Pereira (2004), Kaio Almeida (2006), César Cielo, Felipe França, Etiene Medeiros e Nicholas Santos; foram sete ouros só em Doha, em 2014."
+    },
+    {
+      "nome": "Mundial Indoor de Atletismo",
+      "motivo": "Abaixo do Mundial ao ar livre. Campeões brasileiros: Zequinha Barbosa (800 m, 1987), Fabiana Murer (salto com vara, 2010), Mauro Vinícius da Silva, o Duda (salto em distância, 2012 e 2014), e Darlan Romani (arremesso de peso, 2022)."
+    },
+    {
+      "nome": "Campeonato Ultimate da World Athletics",
+      "motivo": "Evento criado em 2026 só com os melhores do ano, mas não é o Campeonato Mundial. Alison dos Santos venceu os 400 m com barreiras na primeira edição, em Budapeste, em 2026."
+    },
+    {
+      "nome": "Mundiais de boxe da IBA a partir de 2025",
+      "motivo": "A IBA perdeu o reconhecimento do COI em 2023 e o boxe olímpico passou à World Boxing; os Mundiais que a IBA seguiu organizando não contam."
+    },
+    {
+      "nome": "Medalhas por movimento no Mundial de Levantamento de Peso (IWF)",
+      "motivo": "O campeão mundial é quem vence o total. Thiago Silva (Thiago Felix) foi ouro no arranco da categoria até 55 kg em Manama, em 2024, o primeiro ouro do Brasil num Mundial da IWF, mas ficou com a prata no total."
+    },
+    {
+      "nome": "Série Mundial de Triatlo (WTCS)",
+      "motivo": "É a competição de maior nível, mas o Brasil nunca venceu: o melhor resultado é o vice-campeonato de Miguel Hidalgo em 2025."
+    },
+    {
+      "nome": "Campeonato Mundial de Luta Olímpica (UWW)",
+      "motivo": "É a competição de maior nível, mas o Brasil nunca venceu: o melhor resultado é a prata de Aline Silva em 2014, em Tashkent."
+    }
+  ]
+}

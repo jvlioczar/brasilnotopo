@@ -1,0 +1,608 @@
+{
+  "modalidades": [
+    {
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "animacao",
+      "paralimpico": false,
+      "status": "completo",
+      "id": "annecy",
+      "esporte": "Festival de Annecy",
+      "competicao": "Festival Internacional do Filme de Animação de Annecy: Cristais de longa, curta, produção para TV e filme de encomenda",
+      "tipo": "time",
+      "emoji": "🎞️",
+      "porque": "Criado em 1960, na França, o Festival Internacional do Filme de Animação de Annecy é o maior festival dedicado à animação. O Cristal é o prêmio máximo de cada competição: longa-metragem, curta-metragem, produção para TV e filme de encomenda (publicidade, clipes e outros trabalhos sob encomenda).",
+      "nota": "Contam os Cristais das competições de longa, curta, produção para TV e filme de encomenda, dados a filmes produzidos no Brasil. O Brasil nunca venceu o Cristal de curta nem o de produção para TV. Até a edição de junho de 2026, em que nenhum filme brasileiro foi premiado. Outros prêmios do festival estão na lista de casos fora.",
+      "fontes": [
+        {
+          "titulo": "Festival international du film d'animation d'Annecy – Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Festival_international_du_film_d%27animation_d%27Annecy"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2013,
+          "genero": "A",
+          "prova": "Cristal de longa-metragem",
+          "campeao": "Uma História de Amor e Fúria",
+          "local": "Annecy, França",
+          "detalhe": "Filme de Luiz Bolognesi que percorre a história do Brasil da colonização até o ano de 2096, com vozes de Selton Mello, Camila Pitanga e Rodrigo Santoro. Primeiro Cristal de longa do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "“Rio 2096” and “Subconscious Password” Top 2013 Annecy Animation Festival – Cartoon Brew",
+              "url": "https://www.cartoonbrew.com/awards/rio-2096-and-subconscious-password-top-2013-annecy-animation-festival-84738.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "A",
+          "prova": "Cristal de longa-metragem",
+          "campeao": "O Menino e o Mundo",
+          "local": "Annecy, França",
+          "detalhe": "Filme de Alê Abreu, produzido pela Filme de Papel. Levou também o Prêmio do Público de longa. Segundo Cristal de longa seguido do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Annecy Animation Festival 2014 Award Winners – Cartoon Brew",
+              "url": "https://www.cartoonbrew.com/awards/annecy-animation-festival-2014-award-winners-100610.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "A",
+          "prova": "Cristal de filme de encomenda",
+          "campeao": "Everything in Black and White (Leica)",
+          "local": "Annecy, França",
+          "detalhe": "Filme publicitário para a câmera Leica, dirigido por Mateus de Paula Santos e produzido pelo estúdio brasileiro Lobo / Vetor Zero. Naquele ano, o Brasil foi o país homenageado do festival.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Annecy: ‘Funan,’ ‘Bloeistraat 11’ Top 2018 Annecy (Complete List of Winners) – Cartoon Brew",
+              "url": "https://www.cartoonbrew.com/awards/annecy-funan-bloeistraat-11-top-2018-annecy-complete-list-of-winners-2-160328.html"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "animacao",
+      "paralimpico": false,
+      "status": "completo",
+      "id": "annie",
+      "esporte": "Prêmio Annie",
+      "competicao": "Annie Awards (ASIFA-Hollywood): todas as categorias",
+      "tipo": "time",
+      "emoji": "🎨",
+      "porque": "Entregue desde 1972 pela ASIFA-Hollywood, a seção de Los Angeles da Associação Internacional do Filme de Animação, o Annie é o principal prêmio dedicado só à animação, com categorias para filmes, séries e cada função técnica e artística. Conta a vitória em qualquer categoria de um filme brasileiro ou de um profissional brasileiro.",
+      "nota": "O ano é o da cerimônia, em Los Angeles; o filme é do ano anterior. Profissionais brasileiros em equipes de estúdios estrangeiros entram quando estão entre os premiados da categoria. Até a 53ª cerimônia (21 de fevereiro de 2026), em que brasileiros concorreram sem vencer.",
+      "fontes": [
+        {
+          "titulo": "43rd Annie Awards – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/43rd_Annie_Awards"
+        },
+        {
+          "titulo": "46th Annie Awards – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/46th_Annie_Awards"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2016,
+          "genero": "A",
+          "prova": "Melhor Longa de Animação Independente",
+          "campeao": "O Menino e o Mundo",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "43ª cerimônia, em 6 de fevereiro de 2016, no Royce Hall da UCLA. Filme de Alê Abreu, produzido pela Filme de Papel, primeiro vencedor da categoria, criada naquele ano.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "43rd Annie Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/43rd_Annie_Awards"
+            },
+            {
+              "titulo": "Annie Awards de Melhor Animação Independente – Wikipédia",
+              "url": "https://pt.wikipedia.org/wiki/Annie_Awards_de_Melhor_Anima%C3%A7%C3%A3o_Independente"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Animação de Personagem em Produção Live-Action",
+          "campeao": "Sandro Cleuzo",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "46ª cerimônia, em 2 de fevereiro de 2019. Pela animação de O Retorno de Mary Poppins, da Disney, prêmio dividido com Chris Sauvé e James Baxter. Nascido no Brasil, filho de italianos, começou na animação no país e trabalha em estúdios dos Estados Unidos desde 1997.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "46th Annie Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/46th_Annie_Awards"
+            },
+            {
+              "titulo": "Sharjah Animation Conference: Top Disney animator behind hits like Kung Fu Panda, Tarzan shares tips with fans – Gulf News",
+              "url": "https://gulfnews.com/uae/sharjah-animation-conference-top-disney-animator-behind-hits-like-kung-fu-panda-tarzan-shares-tips-with-fans-1.95542277"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "animacao",
+      "paralimpico": false,
+      "status": "completo",
+      "id": "hans-christian-andersen",
+      "esporte": "Prêmio Hans Christian Andersen",
+      "competicao": "IBBY (International Board on Books for Young People): escrita e ilustração",
+      "tipo": "atleta",
+      "emoji": "📚",
+      "porque": "Criado em 1956 pelo IBBY, o Prêmio Hans Christian Andersen é o mais importante prêmio internacional da literatura infantojuvenil, chamado de “Nobel do livro infantil”. A cada dois anos, premia o conjunto da obra de um escritor e, desde 1966, de um ilustrador.",
+      "nota": "Hoje o prêmio é anunciado na Feira do Livro Infantil de Bolonha; a medalha é entregue no congresso do IBBY do mesmo ano, que aparece como local. Até a edição de 2026, vencida por Michael Rosen (escrita) e Cai Gao (ilustração). Finalistas não contam.",
+      "fontes": [
+        {
+          "titulo": "Hans Christian Andersen Award – IBBY",
+          "url": "https://www.ibby.org/awards-activities/awards/hans-christian-andersen-award"
+        },
+        {
+          "titulo": "IBBY Congresses – IBBY",
+          "url": "https://www.ibby.org/subnavigation/archives/ibby-congresses"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1982,
+          "genero": "F",
+          "prova": "Escrita",
+          "campeao": "Lygia Bojunga",
+          "local": "Cambridge, Reino Unido",
+          "detalhe": "Gaúcha de Pelotas, autora de A Bolsa Amarela e Corda Bamba. Primeira pessoa da América Latina a receber o prêmio, entregue no congresso do IBBY de setembro de 1982.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Hans Christian Andersen Award – IBBY",
+              "url": "https://www.ibby.org/awards-activities/awards/hans-christian-andersen-award"
+            },
+            {
+              "titulo": "IBBY Congresses – IBBY",
+              "url": "https://www.ibby.org/subnavigation/archives/ibby-congresses"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Escrita",
+          "campeao": "Ana Maria Machado",
+          "local": "Cartagena das Índias, Colômbia",
+          "detalhe": "Carioca, autora de Bisa Bia, Bisa Bel e Menina Bonita do Laço de Fita. Medalha entregue no congresso do IBBY de setembro de 2000.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Hans Christian Andersen Award – IBBY",
+              "url": "https://www.ibby.org/awards-activities/awards/hans-christian-andersen-award"
+            },
+            {
+              "titulo": "IBBY Congresses – IBBY",
+              "url": "https://www.ibby.org/subnavigation/archives/ibby-congresses"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Ilustração",
+          "campeao": "Roger Mello",
+          "local": "Cidade do México, México",
+          "detalhe": "Ilustrador e escritor brasiliense, primeiro latino-americano premiado em ilustração. Medalha entregue no congresso do IBBY de setembro de 2014.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Hans Christian Andersen Award – IBBY",
+              "url": "https://www.ibby.org/awards-activities/awards/hans-christian-andersen-award"
+            },
+            {
+              "titulo": "IBBY Congresses – IBBY",
+              "url": "https://www.ibby.org/subnavigation/archives/ibby-congresses"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "animacao",
+      "paralimpico": false,
+      "status": "completo",
+      "id": "alma",
+      "esporte": "Prêmio Astrid Lindgren (ALMA)",
+      "competicao": "Prêmio em Memória de Astrid Lindgren (Conselho de Artes da Suécia)",
+      "tipo": "atleta",
+      "emoji": "📖",
+      "porque": "Criado em 2002 pelo governo da Suécia, o Prêmio em Memória de Astrid Lindgren (ALMA) é o maior prêmio em dinheiro da literatura infantojuvenil (5 milhões de coroas suecas). Todo ano, premia o conjunto da obra de escritores, ilustradores, narradores orais ou instituições de incentivo à leitura.",
+      "nota": "Até a edição de 2026, vencida pelo canadense Jon Klassen.",
+      "fontes": [
+        {
+          "titulo": "Laureates – Astrid Lindgren Memorial Award",
+          "url": "https://alma.se/en/laureates/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Lygia Bojunga",
+          "local": "Estocolmo, Suécia",
+          "detalhe": "Segunda edição do prêmio e única vencedora daquele ano. Primeira laureada da América Latina; o júri destacou a mistura de fantasia e realidade, crítica social e humor na obra dela.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Lygia Bojunga – Astrid Lindgren Memorial Award",
+              "url": "https://alma.se/en/laureates/lygia-bojunga/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "animacao",
+      "paralimpico": false,
+      "status": "completo",
+      "id": "eisner",
+      "esporte": "Prêmio Eisner",
+      "competicao": "Will Eisner Comic Industry Awards (Comic-Con International): todas as categorias",
+      "tipo": "atleta",
+      "emoji": "💬",
+      "porque": "Criado em 1988, o Prêmio Will Eisner da Indústria de Quadrinhos é entregue todo ano na Comic-Con de San Diego e é o principal prêmio dos quadrinhos nos Estados Unidos, chamado de “Oscar dos quadrinhos”. Premia obras publicadas no país no ano anterior, de autores de qualquer nacionalidade. Conta a vitória em qualquer categoria de um autor brasileiro.",
+      "nota": "O ano é o da cerimônia; a obra é do ano anterior. Quando a obra premiada tem coautores estrangeiros, o título conta para os brasileiros que a assinam. Os três prêmios de 2008 foram os primeiros de brasileiros. Até a 38ª edição (julho de 2026), sem brasileiros premiados.",
+      "fontes": [
+        {
+          "titulo": "Past Recipients 2000s – Comic-Con International",
+          "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipients-2000s/"
+        },
+        {
+          "titulo": "Past Recipients 2010s – Comic-Con International",
+          "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2010s/"
+        },
+        {
+          "titulo": "Past Recipients 2020s – Comic-Con International",
+          "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2020s/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Melhor Antologia",
+          "campeao": "Fábio Moon, Gabriel Bá e Rafael Grampá",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por 5, antologia independente feita pelos três com a americana Becky Cloonan e o grego Vasilis Lolos.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2000s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipients-2000s/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Melhor Quadrinho Digital",
+          "campeao": "Fábio Moon",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por Sugarshock!, com roteiro de Joss Whedon, publicado na versão digital da Dark Horse Presents.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2000s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipients-2000s/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Melhor Série Limitada",
+          "campeao": "Gabriel Bá",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por The Umbrella Academy, com roteiro do americano Gerard Way (Dark Horse).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2000s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipients-2000s/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Melhor Série Limitada",
+          "campeao": "Fábio Moon e Gabriel Bá",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por Daytripper, série em dez edições do selo Vertigo, da DC.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2010s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2010s/"
+            },
+            {
+              "titulo": "Eisner Awards 2011 | Os vencedores – Omelete",
+              "url": "https://omelete.com.br/comic-con/quadrinhos/eisner-2011-vencedores-anunciados-na-comic-con-2011/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Melhor Série Nova",
+          "campeao": "Rafael Albuquerque",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por American Vampire, com os roteiristas Scott Snyder e Stephen King (Vertigo/DC).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2010s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2010s/"
+            },
+            {
+              "titulo": "Eisner Awards 2011 | Os vencedores – Omelete",
+              "url": "https://omelete.com.br/comic-con/quadrinhos/eisner-2011-vencedores-anunciados-na-comic-con-2011/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Melhor Adaptação de Outra Mídia",
+          "campeao": "Fábio Moon e Gabriel Bá",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por Two Brothers (Dois Irmãos), adaptação do romance de Milton Hatoum, publicada nos Estados Unidos pela Dark Horse.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2010s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2010s/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Melhor Edição Americana de Material Estrangeiro",
+          "campeao": "Marcelo D'Salete",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por Run for It (Cumbe), sobre a resistência de pessoas escravizadas no Brasil colonial, traduzido por Andrea Rosenberg e publicado pela Fantagraphics.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2010s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2010s/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Melhor Adaptação de Outra Mídia",
+          "campeao": "Fido Nesti",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por George Orwell's 1984: The Graphic Novel, adaptação do romance de George Orwell, publicada nos Estados Unidos pela Mariner Books.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2020s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2020s/"
+            },
+            {
+              "titulo": "Brasileiros Fido Nesti e Mike Deodato vencem o Prêmio Eisner – Revista O Grito!",
+              "url": "https://revistaogrito.com/brasileiros-fido-nesti-e-mike-deodato-vencem-o-premio-eisner/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Melhor Publicação de Humor",
+          "campeao": "Mike Deodato Jr.",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por Not All Robots (Nem Todo Robô), com roteiro do americano Mark Russell (AWA Upshot).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2020s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2020s/"
+            },
+            {
+              "titulo": "Brasileiros Fido Nesti e Mike Deodato vencem o Prêmio Eisner – Revista O Grito!",
+              "url": "https://revistaogrito.com/brasileiros-fido-nesti-e-mike-deodato-vencem-o-premio-eisner/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Melhor Desenhista/Arte-Finalista",
+          "campeao": "Bilquis Evely",
+          "local": "San Diego, Estados Unidos",
+          "detalhe": "Por Helen of Wyndhorn (Dark Horse), com roteiro de Tom King.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Past Recipients 2020s – Comic-Con International",
+              "url": "https://www.comic-con.org/awards/eisner-awards/past-recipients/past-recipenties-2020s/"
+            },
+            {
+              "titulo": "Brasileira vence na maior premiação dos quadrinhos – Omelete",
+              "url": "https://www.omelete.com.br/quadrinhos/eisner-2025-brasileira-vence-premiacao-hqs"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "animacao",
+      "paralimpico": false,
+      "status": "completo",
+      "id": "angouleme",
+      "esporte": "Festival de Angoulême",
+      "competicao": "Festival Internacional de Quadrinhos de Angoulême: Fauve d'Or e Grande Prêmio",
+      "tipo": "atleta",
+      "emoji": "🗯️",
+      "porque": "Criado em 1974, na França, o Festival Internacional de Quadrinhos de Angoulême é o maior festival de quadrinhos da Europa. O Fauve d'Or é o prêmio de melhor álbum da seleção oficial, o mais importante dado a uma obra, e o Grande Prêmio da Cidade de Angoulême premia o conjunto da obra de um autor vivo.",
+      "nota": "Contam o Fauve d'Or e o Grande Prêmio. Os outros Fauves (prêmio especial do júri, série, revelação, audácia, patrimônio, policial, juventude e outros) são prêmios menores da mesma seleção e ficam fora. Nenhum brasileiro venceu o Grande Prêmio. A edição de 2026 foi cancelada; a última realizada foi a de janeiro de 2025.",
+      "fontes": [
+        {
+          "titulo": "Fauve d'or : prix du meilleur album – Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Fauve_d%27or_:_prix_du_meilleur_album"
+        },
+        {
+          "titulo": "Grand prix de la ville d'Angoulême – Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Grand_prix_de_la_ville_d%27Angoul%C3%AAme"
+        },
+        {
+          "titulo": "Festival d’Angoulême : l’édition 2026 officiellement annulée – Livres Hebdo",
+          "url": "https://www.livreshebdo.fr/article/festival-dangouleme-ledition-2026-officiellement-annulee"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Fauve d'Or (melhor álbum)",
+          "campeao": "Marcello Quintanilha",
+          "local": "Angoulême, França",
+          "detalhe": "Pelo álbum Écoute, jolie Márcia (no Brasil, Escuta, Formosa Márcia), publicado na França pela Çà et Là. Prêmio anunciado em 19 de março de 2022, na 49ª edição. Niteroiense que vive em Barcelona.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "“Écoute jolie Márcia”, Fauve d'or au Festival d'Angoulême 2022 – Livres Hebdo",
+              "url": "https://livreshebdo.fr/article/ecoute-jolie-marcia-fauve-dor-au-festival-dangouleme-2022"
+            },
+            {
+              "titulo": "Brazil's Marcello Quintanilha wins Best Book at Angoulême Awards 2022 – The Beat",
+              "url": "https://www.comicsbeat.com/brazils-marcello-quintanilha-wins-best-book-at-angouleme-awards-2022-as-us-and-canada-also-take-home-prizes"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "animacao",
+      "paralimpico": false,
+      "status": "completo",
+      "id": "bolognaragazzi",
+      "esporte": "Prêmio BolognaRagazzi",
+      "competicao": "BolognaRagazzi Award (Feira do Livro Infantil de Bolonha): vencedores de categoria",
+      "tipo": "time",
+      "emoji": "✏️",
+      "porque": "Entregue desde 1966 pela Feira do Livro Infantil de Bolonha, a maior feira de livros infantis do mundo, o BolognaRagazzi Award premia os melhores livros do ano, inscritos por editoras de todo o mundo, em categorias permanentes (Ficção, Não Ficção, Opera Prima, Quadrinhos e Toddler) e numa categoria especial que muda a cada ano. Contam os vencedores das categorias abertas a todos os países; menções especiais não contam.",
+      "nota": "O prêmio é dado ao livro (autor, ilustrador e editora). A categoria Novos Horizontes, de 2001 a 2017 reservada a livros de países árabes, latino-americanos, africanos e asiáticos, não conta, como os torneios continentais nos esportes. Até a edição de 2026.",
+      "fontes": [
+        {
+          "titulo": "60 years of BRAW – Bologna Children's Book Fair",
+          "url": "https://www.bolognachildrensbookfair.com/media/libro/2025/premi/BRAW/60_years_of_BRAW.pdf"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2024,
+          "genero": "A",
+          "prova": "Toddler (livros para bebês)",
+          "campeao": "Dia de Lua",
+          "local": "Bolonha, Itália",
+          "detalhe": "Livro de Renato Moriconi, publicado pela Jujuba Editora. A categoria Toddler, criada como especial em 2019, tornou-se permanente naquele ano. Único livro brasileiro entre os vencedores de 2024.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "60 years of BRAW – Bologna Children's Book Fair",
+              "url": "https://www.bolognachildrensbookfair.com/media/libro/2025/premi/BRAW/60_years_of_BRAW.pdf"
+            },
+            {
+              "titulo": "Renato Moriconi vence um BolognaRagazzi Awards com obra publicada pela editora Jujuba – PublishNews",
+              "url": "https://www.publishnews.com.br/materias/2024/03/07/renato-moriconi-vence-um-bolognaragazzi-awards-com-obra-publicada-pela-editora-jujuba"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Annecy: outros prêmios",
+      "motivo": "Prêmios abaixo do Cristal não contam. Filmes brasileiros premiados: o comercial da Brahma com a tartaruga, de Sergio Amon e Alceu Baptistão (Zero Filmes, Lobo e Vetor Zero), prêmio de filme publicitário em 2002, que não foi possível confirmar como o prêmio máximo da competição de filmes de encomenda daquele ano; O Menino e o Mundo, Prêmio do Público de longa em 2014; Guida, de Rosana Urbes, Prêmio Jean-Luc Xiberras de primeira obra em 2015; Garoto Transcodificado a partir de Fosfeno, de Rodrigo Faustini, prêmio Off-Limits de curta em 2018 (dividido); Bob Cuspe – Nós Não Gostamos de Gente, de Cesar Cabral, prêmio da competição Contrechamp em 2021; e Safo, de Rosana Urbes, prêmio Alexeïeff-Parker em 2025."
+    },
+    {
+      "nome": "Annie: indicações",
+      "motivo": "Indicação não conta. Brasileiros que concorreram sem vencer: Tito e os Pássaros (longa independente, cerimônia de 2019), Wagner Moura (voz do Lobo em Gato de Botas 2, 2023) e dois profissionais brasileiros de estúdios estrangeiros em 2026."
+    },
+    {
+      "nome": "Oscar de animação",
+      "motivo": "Nenhum brasileiro venceu o Oscar de longa ou de curta de animação. Indicações: Gone Nutty, de Carlos Saldanha (curta, cerimônia de 2004), O Menino e o Mundo, de Alê Abreu (longa, 2016), e O Touro Ferdinando, de Carlos Saldanha (longa, 2018)."
+    },
+    {
+      "nome": "Prêmio Hans Christian Andersen: finalistas",
+      "motivo": "Ser finalista não conta. Entre os finalistas brasileiros estão Lygia Bojunga (1980, antes de vencer), Joel Rufino dos Santos (2004), Bartolomeu Campos de Queirós (2008 e 2010), Roger Mello (2010 e 2012, antes de vencer) e Marina Colasanti (2024)."
+    },
+    {
+      "nome": "Eisner: Adriana Melo (2019)",
+      "motivo": "A desenhista brasileira participou de Puerto Rico Strong, Melhor Antologia de 2019, mas o prêmio foi dado aos editores da antologia (Marco Lopez, Desiree Rodriguez, Hazel Newlevant, Derek Ruiz e Neil Schwartz), não aos colaboradores."
+    },
+    {
+      "nome": "Angoulême: Fauve Polar 2016",
+      "motivo": "Marcello Quintanilha venceu o Fauve Polar SNCF, prêmio de quadrinho policial, por Tungstène (Tungstênio), em 2016. É um prêmio de gênero, abaixo do Fauve d'Or."
+    },
+    {
+      "nome": "BolognaRagazzi: categoria Novos Horizontes e menções especiais",
+      "motivo": "Venceram a categoria Novos Horizontes, que de 2001 a 2017 era reservada a livros de países árabes, latino-americanos, africanos e asiáticos: Nas Ruas do Brás, de Drauzio Varella e Maria Eugênia (Companhia das Letrinhas, 2001), e Mil-Folhas: História Ilustrada do Doce, de Lucrecia Zappi (Cosac Naify, 2011). Menções especiais: Lampião & Lancelote, de Fernando Vilela (2007), Tchibum!, de Gustavo Borges e Daniel Kondo (2010), A Janela de Esquina do Meu Primo, ilustrado por Daniel Bueno (2011), todos da Cosac Naify, e O Adeus do Marujo, de Flávia Bomfim (Pallas, 2023, categoria especial de fotografia)."
+    },
+    {
+      "nome": "Prêmio Internacional de Ilustração da Feira de Bolonha e da Fundação SM",
+      "motivo": "Henrique Moreira venceu em 2024. Não conta porque o prêmio é reservado a ilustradores com menos de 35 anos selecionados para a Mostra de Ilustradores, como uma categoria de base. Ser selecionado para a Mostra de Ilustradores, o que vários brasileiros conseguem a cada ano, também não é título."
+    },
+    {
+      "nome": "World Illustration Awards (AOI)",
+      "motivo": "Contaria só o vencedor geral (Overall), profissional ou novo talento, e nenhum brasileiro venceu até 2026. Brasileiros venceram categorias: Jun Ioneda (design, produto e embalagem, profissional, 2024) e Camila Carrossine (livro infantil, profissional, 2025)."
+    },
+    {
+      "nome": "Society of Illustrators (Nova York)",
+      "motivo": "Contaria a medalha de ouro das exposições anuais. Não foi encontrado brasileiro com medalha de ouro; brasileiros aparecem entre os selecionados para as exposições e anuários."
+    }
+  ]
+}

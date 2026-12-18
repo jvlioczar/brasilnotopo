@@ -1,0 +1,760 @@
+{
+  "modalidades": [
+    {
+      "id": "festival-de-berlim",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "cinema",
+      "esporte": "Festival de Berlim",
+      "competicao": "Competição oficial: Urso de Ouro e Ursos de Prata de direção, atuação e roteiro",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🐻",
+      "porque": "Criado em 1951, o Festival Internacional de Cinema de Berlim (Berlinale) forma com Cannes e Veneza o trio dos grandes festivais de cinema do mundo. O Urso de Ouro é o prêmio máximo da competição oficial, e o mesmo júri entrega os Ursos de Prata de direção, atuação e roteiro.",
+      "nota": "Contam o Urso de Ouro (longa e curta) e os Ursos de Prata individuais da competição oficial: direção, atuação e roteiro. O Brasil nunca venceu o Urso de Ouro de curta nem os Ursos de Prata de direção, ator e roteiro. Até a 76ª edição (fevereiro de 2026). O ano é o do festival; o do filme está no detalhe.",
+      "fontes": [
+        {
+          "titulo": "Brasil no Festival de Berlim – Wikipédia",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_no_Festival_de_Berlim"
+        },
+        {
+          "titulo": "Golden Bear for Best Short Film – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Golden_Bear_for_Best_Short_Film"
+        },
+        {
+          "titulo": "76th Berlin International Film Festival – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/76th_Berlin_International_Film_Festival"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1986,
+          "genero": "F",
+          "prova": "Melhor Atriz (Urso de Prata)",
+          "campeao": "Marcélia Cartaxo",
+          "local": "Berlim Ocidental, Alemanha Ocidental",
+          "detalhe": "Por A Hora da Estrela (1985), de Suzana Amaral, no papel de Macabéa. Prêmio dividido com a francesa Charlotte Valandrey, por Rouge baiser.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "36th Berlin International Film Festival – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/36th_Berlin_International_Film_Festival"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1987,
+          "genero": "F",
+          "prova": "Melhor Atriz (Urso de Prata)",
+          "campeao": "Ana Beatriz Nogueira",
+          "local": "Berlim Ocidental, Alemanha Ocidental",
+          "detalhe": "Por Vera (1986), de Sérgio Toledo, no papel-título.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "37th Berlin International Film Festival – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/37th_Berlin_International_Film_Festival"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "F",
+          "prova": "Melhor Atriz (Urso de Prata)",
+          "campeao": "Fernanda Montenegro",
+          "local": "Berlim, Alemanha",
+          "detalhe": "Por Central do Brasil, de Walter Salles, no papel de Dora.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "48th Berlin International Film Festival | Berlinale",
+              "url": "https://www.berlinale.de/en/archive/yearbooks/1998.html"
+            },
+            {
+              "titulo": "48th Berlin International Film Festival – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/48th_Berlin_International_Film_Festival"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "A",
+          "prova": "Urso de Ouro",
+          "campeao": "Central do Brasil",
+          "local": "Berlim, Alemanha",
+          "detalhe": "Filme de Walter Salles, lançado em 1998, com Fernanda Montenegro e Vinícius de Oliveira. Primeiro Urso de Ouro do Brasil; o filme também deu a Fernanda Montenegro o Urso de Prata de atriz.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "48th Berlin International Film Festival | Berlinale",
+              "url": "https://www.berlinale.de/en/archive/yearbooks/1998.html"
+            },
+            {
+              "titulo": "48th Berlin International Film Festival – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/48th_Berlin_International_Film_Festival"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "A",
+          "prova": "Urso de Ouro",
+          "campeao": "Tropa de Elite",
+          "local": "Berlim, Alemanha",
+          "detalhe": "Filme de 2007 de José Padilha, com Wagner Moura como Capitão Nascimento. O júri foi presidido por Costa-Gavras.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "58th Berlin International Film Festival | Berlinale",
+              "url": "https://www.berlinale.de/en/archive/yearbooks/2008.html"
+            },
+            {
+              "titulo": "58th Berlin International Film Festival – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/58th_Berlin_International_Film_Festival"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "festival-de-veneza",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "cinema",
+      "esporte": "Festival de Veneza",
+      "competicao": "Competição oficial: Leão de Ouro, Leão de Prata de direção, Copas Volpi de atuação e prêmio de roteiro",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🦁",
+      "porque": "Realizado desde 1932 pela Bienal de Veneza, o Festival de Veneza é o festival de cinema mais antigo do mundo e um dos três grandes, com Cannes e Berlim. O Leão de Ouro é o prêmio máximo da competição oficial, e o mesmo júri entrega o Leão de Prata de direção, as Copas Volpi de atuação e o prêmio de roteiro.",
+      "nota": "Contam o Leão de Ouro, o Leão de Prata de direção, as Copas Volpi de ator e de atriz e o prêmio de roteiro da competição oficial. O Brasil nunca venceu o Leão de Ouro, o Leão de Prata de direção nem a Copa Volpi. Até a 83ª edição (setembro de 2026).",
+      "fontes": [
+        {
+          "titulo": "Venice Film Festival Award for Best Screenplay – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Venice_Film_Festival_Award_for_Best_Screenplay"
+        },
+        {
+          "titulo": "Silver Lion – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Silver_Lion"
+        },
+        {
+          "titulo": "Volpi Cup for Best Actress – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Volpi_Cup_for_Best_Actress"
+        },
+        {
+          "titulo": "Volpi Cup for Best Actor – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Volpi_Cup_for_Best_Actor"
+        },
+        {
+          "titulo": "83rd Venice International Film Festival – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/83rd_Venice_International_Film_Festival"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Melhor Roteiro",
+          "campeao": "Murilo Hauser e Heitor Lorega",
+          "local": "Veneza, Itália",
+          "detalhe": "Por Ainda Estou Aqui (2024), de Walter Salles, adaptação do livro de Marcelo Rubens Paiva. Prêmio entregue em 7 de setembro de 2024, no encerramento da 81ª edição. Primeiro prêmio de roteiro de um filme brasileiro em Veneza.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Biennale Cinema 2024 | Official awards of the 81st Venice International Film Festival",
+              "url": "https://www.labiennale.org/en/news/official-awards-81st-venice-international-film-festival"
+            },
+            {
+              "titulo": "81st Venice International Film Festival – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/81st_Venice_International_Film_Festival"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "globo-de-ouro",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "cinema",
+      "esporte": "Globo de Ouro",
+      "competicao": "Categorias competitivas de cinema e televisão",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🌐",
+      "porque": "Entregue desde 1944 por jornalistas da imprensa estrangeira em Hollywood, o Globo de Ouro premia cinema e televisão e é um dos prêmios mais importantes da temporada de premiações dos Estados Unidos. Conta a vitória em categoria competitiva de um filme ou série inscrito pelo Brasil ou de um profissional brasileiro.",
+      "nota": "Até a 83ª cerimônia (11 de janeiro de 2026). O ano é o da cerimônia; o do filme está no detalhe.",
+      "fontes": [
+        {
+          "titulo": "56th Golden Globe Awards – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/56th_Golden_Globe_Awards"
+        },
+        {
+          "titulo": "82nd Golden Globe Awards – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/82nd_Golden_Globe_Awards"
+        },
+        {
+          "titulo": "83rd Golden Globe Awards – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/83rd_Golden_Globe_Awards"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1999,
+          "genero": "A",
+          "prova": "Melhor Filme em Língua Estrangeira",
+          "campeao": "Central do Brasil",
+          "local": "Beverly Hills, Estados Unidos",
+          "detalhe": "56ª cerimônia, em 24 de janeiro de 1999, no Beverly Hilton. Filme de 1998 de Walter Salles. Primeiro Globo de Ouro de um filme brasileiro; Fernanda Montenegro concorreu a Melhor Atriz em Filme de Drama.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Central Station - Golden Globes",
+              "url": "https://goldenglobes.com/film/central-station/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Melhor Atriz em Filme de Drama",
+          "campeao": "Fernanda Torres",
+          "local": "Beverly Hills, Estados Unidos",
+          "detalhe": "82ª cerimônia, em 5 de janeiro de 2025, no Beverly Hilton. Por Ainda Estou Aqui (2024), de Walter Salles, no papel de Eunice Paiva. Primeira atriz brasileira a vencer o Globo de Ouro; o filme também concorreu a Melhor Filme em Língua Não Inglesa.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Fernanda Torres - Golden Globes",
+              "url": "https://goldenglobes.com/person/fernanda-torres/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Melhor Ator em Filme de Drama",
+          "campeao": "Wagner Moura",
+          "local": "Beverly Hills, Estados Unidos",
+          "detalhe": "83ª cerimônia, em 11 de janeiro de 2026, no Beverly Hilton. Por O Agente Secreto (2025), de Kleber Mendonça Filho. Primeiro ator brasileiro premiado no Globo de Ouro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Wagner Moura - Golden Globes",
+              "url": "https://goldenglobes.com/person/wagner-moura/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "A",
+          "prova": "Melhor Filme em Língua Não Inglesa",
+          "campeao": "O Agente Secreto",
+          "local": "Beverly Hills, Estados Unidos",
+          "detalhe": "83ª cerimônia, em 11 de janeiro de 2026. Filme de 2025 de Kleber Mendonça Filho, que também concorreu a Melhor Filme de Drama e levou dois prêmios na mesma noite.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "The Secret Agent - Golden Globes",
+              "url": "https://goldenglobes.com/film/the-secret-agent/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "bafta",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "cinema",
+      "esporte": "BAFTA",
+      "competicao": "Prêmios de cinema da Academia Britânica de Artes do Cinema e da Televisão",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🎭",
+      "porque": "A Academia Britânica de Artes do Cinema e da Televisão (BAFTA) entrega desde 1949 os principais prêmios de cinema do Reino Unido, vistos como o equivalente britânico do Oscar. Conta a vitória em categoria competitiva de um filme brasileiro ou de um profissional brasileiro.",
+      "nota": "Considera os prêmios de cinema do BAFTA; nos prêmios BAFTA de televisão, games e infantis não foi encontrado vencedor brasileiro. Até a 79ª cerimônia (fevereiro de 2026), em que O Agente Secreto, Adolpho Veloso e Petra Costa concorreram sem vencer. O ano é o da cerimônia; o do filme está no detalhe.",
+      "fontes": [
+        {
+          "titulo": "Prêmios Bafta: todas as indicações e vitórias do Brasil no Oscar britânico | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/pop/cinema/premios-bafta-todas-as-indicacoes-e-vitorias-do-brasil-no-oscar-britanico/"
+        },
+        {
+          "titulo": "BAFTA Award for Best Film Not in the English Language – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Film_Not_in_the_English_Language"
+        },
+        {
+          "titulo": "79th British Academy Film Awards – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/79th_British_Academy_Film_Awards"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1999,
+          "genero": "A",
+          "prova": "Melhor Filme em Língua Não Inglesa",
+          "campeao": "Central do Brasil",
+          "local": "Londres, Reino Unido",
+          "detalhe": "52ª cerimônia, em 11 de abril de 1999. Filme de 1998 de Walter Salles; o prêmio foi entregue a Salles e aos produtores Arthur Cohn e Martine de Clermont-Tonnerre.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "52nd British Academy Film Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/52nd_British_Academy_Film_Awards"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Melhor Montagem",
+          "campeao": "Daniel Rezende",
+          "local": "Londres, Reino Unido",
+          "detalhe": "56ª cerimônia, em 23 de fevereiro de 2003. Por Cidade de Deus (2002), de Fernando Meirelles, com codireção de Kátia Lund; o filme também concorreu a Melhor Filme em Língua Não Inglesa.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "56th British Academy Film Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/56th_British_Academy_Film_Awards"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "A",
+          "prova": "Melhor Filme em Língua Não Inglesa",
+          "campeao": "Diários de Motocicleta",
+          "local": "Londres, Reino Unido",
+          "detalhe": "58ª cerimônia, em 12 de fevereiro de 2005. Filme de 2004 de Walter Salles sobre a viagem do jovem Ernesto Guevara pela América do Sul; o prêmio foi entregue a Salles e aos produtores Michael Nozik, Edgard Tenenbaum e Karen Tenkhoff.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "58th British Academy Film Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/58th_British_Academy_Film_Awards"
+            }
+          ],
+          "nota": "Coprodução internacional; o BAFTA dá Argentina e Brasil como países do filme, e o diretor brasileiro está entre os premiados. A música do filme, premiada na mesma noite, é do argentino Gustavo Santaolalla e fica fora."
+        }
+      ]
+    },
+    {
+      "id": "emmy-internacional",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "cinema",
+      "esporte": "Emmy Internacional",
+      "competicao": "International Emmy Awards, Emmy Kids e Emmy de Jornalismo da Academia Internacional",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "📺",
+      "porque": "Entregue pela Academia Internacional de Artes e Ciências da Televisão, em Nova York, o Emmy Internacional premia programas produzidos e exibidos originalmente fora dos Estados Unidos e é o principal prêmio da televisão mundial. Conta a vitória em categoria competitiva de um programa brasileiro ou de um profissional brasileiro.",
+      "nota": "Inclui a premiação principal, o Emmy Internacional Kids e o prêmio de jornalismo, todos da mesma Academia. Até a 54ª edição (novembro de 2026), em que o Brasil não venceu. O Brasil é o país com mais vitórias na categoria de telenovela (sete). O ano é o da cerimônia; o Emmy Kids é entregue no ano seguinte ao que a Academia registra, o que vai no detalhe.",
+      "fontes": [
+        {
+          "titulo": "Winners Archive – International Academy of Television Arts & Sciences",
+          "url": "https://www.iemmys.tv/international-emmy-awards/winners-archive/"
+        },
+        {
+          "titulo": "List of International Emmy Award winners – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_International_Emmy_Award_winners"
+        },
+        {
+          "titulo": "International Emmy Award for Best Telenovela – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/International_Emmy_Award_for_Best_Telenovela"
+        },
+        {
+          "titulo": "Comédias, novelas e atriz: relembre as vitórias do Brasil no Emmy Internacional | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/pop/comedias-novelas-e-atriz-relembre-as-vitorias-do-brasil-no-emmy-internacional/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1981,
+          "genero": "A",
+          "prova": "Artes Populares",
+          "campeao": "Vinicius para Crianças – Arca de Noé",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "9ª edição, em 23 de novembro de 1981. Especial musical da TV Globo, exibido em 1980, com base nos poemas infantis de Vinicius de Moraes.",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "9th International Emmy Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/9th_International_Emmy_Awards"
+            }
+          ],
+          "nota": "A vitória aparece na Wikipédia e na imprensa brasileira, mas o arquivo oficial da Academia Internacional não lista as categorias de artes daquela época, e o comunicado da Academia de 2009 trata Caminho das Índias como o primeiro Emmy Internacional do Brasil."
+        },
+        {
+          "ano": 1982,
+          "genero": "A",
+          "prova": "Artes Cênicas",
+          "campeao": "Morte e Vida Severina",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "10ª edição, em 22 de novembro de 1982. Adaptação da TV Globo para o poema de João Cabral de Melo Neto, dirigida por Walter Avancini.",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "10th International Emmy Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/10th_International_Emmy_Awards"
+            }
+          ],
+          "nota": "A vitória aparece na Wikipédia e na imprensa brasileira, mas o arquivo oficial da Academia Internacional não lista as categorias de artes daquela época, e o comunicado da Academia de 2009 trata Caminho das Índias como o primeiro Emmy Internacional do Brasil."
+        },
+        {
+          "ano": 2009,
+          "genero": "A",
+          "prova": "Telenovela",
+          "campeao": "Caminho das Índias",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "37ª edição, em 23 de novembro de 2009, no New York Hilton. Novela da TV Globo de 2009, escrita por Glória Perez e dirigida por Marcos Schechtman. Para a Academia, o primeiro Emmy Internacional do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil Wins First International Emmy® at 37th International Emmy® Awards Gala",
+              "url": "https://www.iemmys.tv/brazil-wins-first-international-emmy-at-37th-international-emmy-awards-gala/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "A",
+          "prova": "Jornalismo: Noticiário",
+          "campeao": "Jornal Nacional",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "Cobertura da TV Globo da ocupação do Complexo do Alemão, no Rio de Janeiro, em novembro de 2010, inscrita como “Guerra contra as Drogas”. Prêmio de jornalismo da Academia, entregue em cerimônia própria.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Winners Archive – International Academy of Television Arts & Sciences",
+              "url": "https://www.iemmys.tv/international-emmy-awards/winners-archive/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "A",
+          "prova": "Comédia",
+          "campeao": "A Mulher Invisível",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "40ª edição, em 19 de novembro de 2012, no New York Hilton. Série da TV Globo com a Conspiração Filmes, exibida em 2011, com Selton Mello.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "40th International Emmy® Awards Winners Announced",
+              "url": "https://www.iemmys.tv/40th-international-emmy-awards-winners-announced/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "A",
+          "prova": "Telenovela",
+          "campeao": "O Astro",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "40ª edição, em 19 de novembro de 2012. Novela da TV Globo exibida em 2011, nova versão da novela de Janete Clair de 1977.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "40th International Emmy® Awards Winners Announced",
+              "url": "https://www.iemmys.tv/40th-international-emmy-awards-winners-announced/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Melhor Atriz",
+          "campeao": "Fernanda Montenegro",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "41ª edição, em 25 de novembro de 2013, no New York Hilton. Por Doce de Mãe (2012), especial da TV Globo com a Casa de Cinema de Porto Alegre, dirigido por Jorge Furtado, no papel de Dona Picucha. Até 2026, a única brasileira premiada como atriz no Emmy Internacional.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "J.J. Abrams & Anke Schäferkordt Honored at 41st International Emmy® Awards",
+              "url": "https://www.iemmys.tv/j-j-abrams-anke-schaferkordt-honored-at-41st-international-emmy-awards/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "A",
+          "prova": "Telenovela",
+          "campeao": "Lado a Lado",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "41ª edição, em 25 de novembro de 2013. Novela das seis da TV Globo, de 2012 e 2013, escrita por João Ximenes Braga e Claudia Lage.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "J.J. Abrams & Anke Schäferkordt Honored at 41st International Emmy® Awards",
+              "url": "https://www.iemmys.tv/j-j-abrams-anke-schaferkordt-honored-at-41st-international-emmy-awards/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "A",
+          "prova": "Infantil: Série",
+          "campeao": "Pedro & Bianca",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "2ª edição do Emmy Internacional Kids, em 10 de fevereiro de 2014, no Pier 60; a Academia registra o prêmio como de 2013. Série juvenil da TV Cultura, feita com a Secretaria da Educação do Estado de São Paulo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2nd International Emmy Kids Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/2nd_International_Emmy_Kids_Awards"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "A",
+          "prova": "Telenovela",
+          "campeao": "Joia Rara",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "42ª edição, em 24 de novembro de 2014, no New York Hilton. Novela das seis da TV Globo, de 2013 e 2014, escrita por Thelma Guedes e Duca Rachid.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2014 International Emmy® Awards Winners Announced",
+              "url": "https://www.iemmys.tv/2014-international-emmy-awards-winners-announced-winning-programs-performances-span-8-countries-belgium-brazil-canada-germany-the-netherlands-sweden-the-united-kingdom-and-the-united-s/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "A",
+          "prova": "Comédia",
+          "campeao": "Doce de Mãe",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "43ª edição, em 23 de novembro de 2015, no New York Hilton. Série de 2014 da TV Globo com a Casa de Cinema de Porto Alegre, estrelada por Fernanda Montenegro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 International Emmy® Awards Winners Announced",
+              "url": "https://www.iemmys.tv/2015-international-emmy-awards-winners-announced-french-programs-lead-with-3-wins-in-the-arts-programming-drama-series-and-tv-moviemini-series-categories-followed-by-2-wins-for-brazilian-pr/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "A",
+          "prova": "Telenovela",
+          "campeao": "Império",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "43ª edição, em 23 de novembro de 2015. Novela das nove da TV Globo, de 2014 e 2015, escrita por Aguinaldo Silva.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 International Emmy® Awards Winners Announced",
+              "url": "https://www.iemmys.tv/2015-international-emmy-awards-winners-announced-french-programs-lead-with-3-wins-in-the-arts-programming-drama-series-and-tv-moviemini-series-categories-followed-by-2-wins-for-brazilian-pr/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "A",
+          "prova": "Telenovela",
+          "campeao": "Verdades Secretas",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "44ª edição, em 21 de novembro de 2016, no New York Hilton. Novela das onze da TV Globo, de 2015, escrita por Walcyr Carrasco.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016 International Emmy® Awards Winners Span Brazil, Germany, Japan, Sweden, the UK & the US",
+              "url": "https://www.iemmys.tv/2016-international-emmy-awards-winners-span-brazil-germany-japan-sweden-the-uk-the-us/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "A",
+          "prova": "Comédia",
+          "campeao": "Especial de Natal Porta dos Fundos: Se Beber, Não Ceie",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "47ª edição, em 25 de novembro de 2019, no New York Hilton. Especial de 2018 do Porta dos Fundos, exibido pela Netflix, escrito por Fabio Porchat e dirigido por Rodrigo Van Der Put.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2019 International Emmy® Winners Announced at Gala in New York",
+              "url": "https://www.iemmys.tv/2019-international-emmy-winners-announced-at-gala-in-new-york/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "A",
+          "prova": "Infantil: Série",
+          "campeao": "Malhação: Viva a Diferença",
+          "local": "Cannes, França",
+          "detalhe": "7ª edição do Emmy Internacional Kids, em 9 de abril de 2019, no Hotel Carlton; a Academia registra o prêmio como de 2018. Temporada de 2017 e 2018 da novela juvenil da TV Globo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "7th International Emmy Kids Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/7th_International_Emmy_Kids_Awards"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "A",
+          "prova": "Série de Curta Duração",
+          "campeao": "Hack the City",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "47ª edição, em 25 de novembro de 2019. Série documental da Fox Lab com a produtora Yourmama.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2019 International Emmy® Winners Announced at Gala in New York",
+              "url": "https://www.iemmys.tv/2019-international-emmy-winners-announced-at-gala-in-new-york/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "A",
+          "prova": "Comédia",
+          "campeao": "Ninguém Tá Olhando",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "48ª edição, em 23 de novembro de 2020, transmitida ao vivo de Nova York, sem a gala presencial, por causa da pandemia. Série de 2019 da Gullane para a Netflix.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2020 International Emmy® Winners Announced Live at Ceremony Held from New York City",
+              "url": "https://www.iemmys.tv/2020-international-emmy-winners-announced-live-at-ceremony-held-from-new-york-city/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "A",
+          "prova": "Infantil: Factual",
+          "campeao": "Nosso Sangue, Nosso Corpo",
+          "local": "Anúncio on-line",
+          "detalhe": "8ª edição do Emmy Internacional Kids; a cerimônia foi cancelada por causa da pandemia, e os vencedores foram anunciados nas redes sociais em 31 de março de 2020. A Academia registra o prêmio como de 2019. Produção da Fox Lab Brazil com a Your Mama.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "8th International Emmy Kids Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/8th_International_Emmy_Kids_Awards"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "A",
+          "prova": "Telenovela",
+          "campeao": "Órfãos da Terra",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "48ª edição, em 23 de novembro de 2020. Novela das seis da TV Globo, de 2019, escrita por Thelma Guedes e Duca Rachid.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2020 International Emmy® Winners Announced Live at Ceremony Held from New York City",
+              "url": "https://www.iemmys.tv/2020-international-emmy-winners-announced-live-at-ceremony-held-from-new-york-city/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "A",
+          "prova": "Entretenimento Sem Roteiro",
+          "campeao": "A Ponte – The Bridge Brasil",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "51ª edição, em 20 de novembro de 2023. Reality show de 2022 da HBO Max, produzido pela Warner Bros. Discovery com a Endemol Shine Brasil. Única vitória brasileira daquele ano.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2023 International Emmy® Winners Announced",
+              "url": "https://www.iemmys.tv/2023-international-emmy-winners-announced/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Festival de Berlim: Ursos de Prata do júri",
+      "motivo": "O Grande Prêmio do Júri e os outros Ursos de Prata do júri ficam abaixo do Urso de Ouro e não contam. Filmes brasileiros premiados nesse grupo: Os Fuzis, de Ruy Guerra (1964, Prêmio Extraordinário do Júri), Brasil Ano 2000, de Walter Lima Jr. (1969), A Queda, de Ruy Guerra e Nelson Xavier (1978), e O Último Azul, de Gabriel Mascaro (2025, Grande Prêmio do Júri)."
+    },
+    {
+      "nome": "Festival de Berlim: curtas e mostras paralelas",
+      "motivo": "O Urso de Prata de curta e os prêmios das mostras paralelas não contam. Prêmios brasileiros nesse grupo: Urso de Prata de curta para Ilha das Flores, de Jorge Furtado (1990), e Manhã de Domingo, de Bruno Ribeiro (2022); prêmio de direção da mostra Encounters para Juliana Rojas, por Cidade; Campo (2024); Grande Prêmio e Urso de Cristal da mostra Generation Kplus para Feito Pipa, de Allan Deberton (2026). O Brasil nunca venceu o Urso de Ouro de curta."
+    },
+    {
+      "nome": "Festival de Veneza: Prêmio Especial do Júri de 1981",
+      "motivo": "Eles Não Usam Black-Tie, de Leon Hirszman, dividiu o Prêmio Especial do Júri da competição oficial com Sogni d'oro, de Nanni Moretti, e levou o prêmio da crítica (FIPRESCI). O Prêmio Especial do Júri fica abaixo do Leão de Ouro e não conta."
+    },
+    {
+      "nome": "Festival de Veneza: outras mostras",
+      "motivo": "Os prêmios das mostras Orizzonti, Venice Classics e das mostras paralelas não contam. Prêmios brasileiros nesse grupo: Prêmio Especial do Júri da Orizzonti para Boi Neon, de Gabriel Mascaro (2015); melhor documentário sobre cinema da Venice Classics para Babenco – Alguém Tem que Ouvir o Coração e Dizer: Parou, de Bárbara Paz (2019); prêmio de direção das Giornate degli Autori para Manas, de Marianna Brennand (2024)."
+    },
+    {
+      "nome": "Globo de Ouro: Orfeu Negro (1960)",
+      "motivo": "Foi um dos vencedores do Globo de Ouro de Filme Estrangeiro de 1960, mas creditado à França. É uma coprodução França–Brasil–Itália do diretor francês Marcel Camus."
+    },
+    {
+      "nome": "Globo de Ouro: indicações",
+      "motivo": "Indicação não conta. Concorreram sem vencer Dona Flor e Seus Dois Maridos (1979), Pixote (1982), Fernanda Montenegro, por Central do Brasil (1999), Abril Despedaçado (2002), Cidade de Deus (2004), Diários de Motocicleta (2005), Wagner Moura, por Narcos (2016), Ainda Estou Aqui, como filme em língua não inglesa (2025), e O Agente Secreto, como filme de drama (2026)."
+    },
+    {
+      "nome": "BAFTA: filmes de outros países com ligação brasileira",
+      "motivo": "William Hurt ganhou o BAFTA de Ator em 1986 por O Beijo da Mulher Aranha, coprodução Brasil–Estados Unidos de Hector Babenco, mas o prêmio é de um ator americano. Senna, documentário britânico de Asif Kapadia sobre Ayrton Senna, ganhou Documentário e Montagem em 2012. O argentino Gustavo Santaolalla ganhou Música em 2005 por Diários de Motocicleta."
+    },
+    {
+      "nome": "BAFTA: indicações",
+      "motivo": "Indicação não conta. Concorreram sem vencer Orfeu Negro (Melhor Filme, 1961), Abril Despedaçado (2002), Cidade de Deus como filme em língua não inglesa (2003), Trash – A Esperança Vem do Lixo (2015), Ainda Estou Aqui (2025) e, em 2026, O Agente Secreto (filme em língua não inglesa e roteiro original), Adolpho Veloso (fotografia, por Sonhos de Trem) e Petra Costa (documentário, por Apocalipse nos Trópicos)."
+    },
+    {
+      "nome": "Emmy Internacional: prêmios honorários",
+      "motivo": "Prêmios honorários não contam. A Academia Internacional deu o Directorate Award a Roberto Marinho (1976 e 1983), a Roberto Irineu Marinho (2014) e a João Roberto Marinho (2025), da Globo, e o prêmio do Dia Internacional da Criança na Televisão à TV Cultura (1998, 1999 e 2000)."
+    },
+    {
+      "nome": "Emmy Internacional: Laços de Sangue (2011)",
+      "motivo": "Venceu Telenovela em 2011, mas foi creditada a Portugal: é uma coprodução da emissora portuguesa SIC com a TV Globo."
+    },
+    {
+      "nome": "Emmy Internacional: Ressaca (2020)",
+      "motivo": "O documentário Ressaca (Vertige de la Chute), sobre um balé brasileiro, venceu Programa de Artes em 2020 creditado à França; é uma coprodução da Babel Doc e da France Télévisions com a brasileira Cafeína Produções."
+    },
+    {
+      "nome": "Emmy Internacional: indicações",
+      "motivo": "Indicação não conta. O Brasil soma dezenas de indicações sem vitória, entre elas Pantanal e Cara e Coragem (telenovela, 2023) e Garota do Momento (telenovela, 2026)."
+    }
+  ]
+}

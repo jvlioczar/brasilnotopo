@@ -1,0 +1,955 @@
+{
+  "modalidades": [
+    {
+      "id": "jo-vela",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Vela",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; a vela está nos Jogos desde Paris 1900 (a regata de Atenas 1896 foi cancelada por causa do tempo).",
+      "nota": "Nas provas de 470 e Tornado de 1980 e no Laser de 1996 e 2004 o barco podia ter homens ou mulheres; os campeões brasileiros eram homens.",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Sailing",
+          "url": "https://www.olympedia.org/countries/BRA/sports/SAL.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1980,
+          "genero": "M",
+          "prova": "470",
+          "campeao": "Marcos Soares e Eduardo Penido",
+          "local": "Moscou, União Soviética",
+          "detalhe": "Regata em Tallinn; 36,4 pontos perdidos, à frente da Alemanha Oriental.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Two-Person Dinghy (470), Open (1980 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/10041"
+            }
+          ],
+          "nota": "Prova aberta a homens e mulheres.",
+          "aberta": true
+        },
+        {
+          "ano": 1980,
+          "genero": "M",
+          "prova": "Tornado",
+          "campeao": "Alexandre Welter e Lars Björkström",
+          "local": "Moscou, União Soviética",
+          "detalhe": "Regata em Tallinn; 21,4 pontos perdidos, à frente da Dinamarca.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Multihull (Tornado), Open (1980 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/10067"
+            }
+          ],
+          "nota": "Prova aberta a homens e mulheres.",
+          "aberta": true
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Regata em Savannah; 26 pontos perdidos, à frente de Ben Ainslie (Grã-Bretanha).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – One-Person Dinghy (Laser), Open (1996 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/10568"
+            }
+          ],
+          "nota": "Prova aberta a homens e mulheres.",
+          "aberta": true
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Star",
+          "campeao": "Torben Grael e Marcelo Ferreira",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Regata em Savannah; 25 pontos perdidos, à frente da Suécia.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Two-Person Keelboat (Star), Men (1996 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/10589"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Atenas, Grécia",
+          "detalhe": "55 pontos perdidos, à frente de Andreas Geritzer (Áustria).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – One-Person Dinghy (Laser), Open (2004 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/11117"
+            }
+          ],
+          "nota": "Prova aberta a homens e mulheres.",
+          "aberta": true
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Star",
+          "campeao": "Torben Grael e Marcelo Ferreira",
+          "local": "Atenas, Grécia",
+          "detalhe": "42 pontos perdidos, à frente do Canadá; ouro garantido sem precisar disputar a última regata. Bicampeões olímpicos.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Two-Person Keelboat (Star), Men (2004 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/10991"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "49erFX",
+          "campeao": "Martine Grael e Kahena Kunze",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "48 pontos perdidos, à frente da Nova Zelândia; ouro decidido na regata da medalha.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Skiff (49er FX), Women (2016 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/356240"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "49erFX",
+          "campeao": "Martine Grael e Kahena Kunze",
+          "local": "Tóquio, Japão",
+          "detalhe": "Regata em Enoshima; 76 pontos perdidos, à frente da Alemanha. Bicampeãs olímpicas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Skiff (49er FX), Women (2020 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/19008880"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jo-judo",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Judô",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o judô masculino é olímpico desde Tóquio 1964 (fora só em 1968) e o feminino desde Barcelona 1992.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Judo",
+          "url": "https://www.olympedia.org/countries/BRA/sports/JUD.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1988,
+          "genero": "M",
+          "prova": "Até 95 kg",
+          "campeao": "Aurélio Miguel",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "Final contra Marc Meiling (Alemanha Ocidental), vencida por punição (chui) ao adversário. Primeiro ouro olímpico do judô brasileiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Half-Heavyweight (≤95 kilograms), Men (1988 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/16754"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1992,
+          "genero": "M",
+          "prova": "Até 65 kg",
+          "campeao": "Rogério Sampaio",
+          "local": "Barcelona, Espanha",
+          "detalhe": "Final contra József Csák (Hungria), vencida por waza-ari.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Half-Lightweight (≤65 kilograms), Men (1992 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/16912"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Até 48 kg",
+          "campeao": "Sarah Menezes",
+          "local": "Londres, Reino Unido",
+          "detalhe": "Final contra Alina Dumitru (Romênia), vencida por waza-ari. Primeiro ouro olímpico do judô feminino brasileiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Extra-Lightweight (≤48 kilograms), Women (2012 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/316075"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Até 57 kg",
+          "campeao": "Rafaela Silva",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra Dorjsürengiin Sumiyaa (Mongólia), vencida por waza-ari. Primeiro ouro do Brasil nos Jogos do Rio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Lightweight (≤57 kilograms), Women (2016 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/355006"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Acima de 78 kg",
+          "campeao": "Beatriz Souza",
+          "local": "Paris, França",
+          "detalhe": "Final contra Raz Hershko (Israel), vencida por waza-ari. Primeiro ouro do Brasil em Paris.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Heavyweight (>78 kilograms), Women (2024 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/2007346"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jo-atletismo",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Atletismo",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o atletismo está nos Jogos desde Atenas 1896.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Athletics",
+          "url": "https://www.olympedia.org/countries/BRA/sports/ATH.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1952,
+          "genero": "M",
+          "prova": "Salto triplo",
+          "campeao": "Adhemar Ferreira da Silva",
+          "local": "Helsinque, Finlândia",
+          "detalhe": "16,22 m, recorde mundial.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Triple Jump, Men (1952 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/59030"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1956,
+          "genero": "M",
+          "prova": "Salto triplo",
+          "campeao": "Adhemar Ferreira da Silva",
+          "local": "Melbourne, Austrália",
+          "detalhe": "16,35 m, recorde olímpico. Bicampeão olímpico.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Triple Jump, Men (1956 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/59415"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1984,
+          "genero": "M",
+          "prova": "800 m",
+          "campeao": "Joaquim Cruz",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "1min43s00, recorde olímpico; Sebastian Coe (Grã-Bretanha) foi prata.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – 800 metres, Men (1984 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/62690"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Salto em distância",
+          "campeao": "Maurren Maggi",
+          "local": "Pequim, China",
+          "detalhe": "7,04 m. Primeiro ouro olímpico individual de uma brasileira.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Long Jump, Women (2008 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/9030952"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Salto com vara",
+          "campeao": "Thiago Braz",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "6,03 m, recorde olímpico; Renaud Lavillenie (França) foi prata com 5,98 m.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Pole Vault, Men (2016 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/358704"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jo-volei",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "coletivo",
+      "esporte": "Vôlei",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o vôlei é olímpico desde Tóquio 1964, no masculino e no feminino.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Volleyball",
+          "url": "https://www.olympedia.org/countries/BRA/sports/VVO.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1992,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Barcelona, Espanha",
+          "detalhe": "Final contra os Países Baixos: 3–0 (15–12, 15–8, 15–5). Técnico: José Roberto Guimarães.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Volleyball, Men (1992 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/37481"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Atenas, Grécia",
+          "detalhe": "Final contra a Itália: 3–1 (25–15, 24–26, 25–20, 25–22). Técnico: Bernardinho.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Volleyball, Men (2004 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/37760"
+            },
+            {
+              "titulo": "Volleyball at the 2004 Summer Olympics – Men's tournament",
+              "url": "https://en.wikipedia.org/wiki/Volleyball_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Pequim, China",
+          "detalhe": "Final contra os Estados Unidos: 3–1 (25–15, 18–25, 25–13, 25–21). Técnico: José Roberto Guimarães.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Volleyball, Women (2008 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/262873"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Londres, Reino Unido",
+          "detalhe": "Final contra os Estados Unidos: 3–1 (25–11, 17–25, 25–20, 25–17). Técnico: José Roberto Guimarães.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Volleyball, Women (2012 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/329046"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra a Itália no Maracanãzinho: 3–0 (25–22, 28–26, 26–24). Técnico: Bernardinho.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Volleyball, Men (2016 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/396200"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jo-volei-de-praia",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "coletivo",
+      "esporte": "Vôlei de praia",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o vôlei de praia entrou nos Jogos em Atlanta 1996.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Beach Volleyball",
+          "url": "https://www.olympedia.org/countries/BRA/sports/VBV.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1996,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Jackie Silva e Sandra Pires",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Final brasileira contra Mônica Rodrigues e Adriana Samuel: 2–0 (12–11, 12–6). Primeiro ouro olímpico de mulheres brasileiras.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Beach Volleyball, Women (1996 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/31058"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Ricardo e Emanuel",
+          "local": "Atenas, Grécia",
+          "detalhe": "Final contra Javier Bosma e Pablo Herrera (Espanha): 2–0 (21–16, 21–15).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Beach Volleyball, Men (2004 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/31194"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Alison e Bruno Schmidt",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra Paolo Nicolai e Daniele Lupo (Itália): 2–0 (21–19, 21–17).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Beach Volleyball, Men (2016 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/354150"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Duda e Ana Patrícia",
+          "local": "Paris, França",
+          "detalhe": "Final contra Melissa Humana-Paredes e Brandie Wilkerson (Canadá): 2–1 (26–24, 12–21, 15–10).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Beach Volleyball, Women (2024 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/2002267"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jo-ginastica-artistica",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Ginástica artística",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; a ginástica artística está nos Jogos desde Atenas 1896.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Artistic Gymnastics",
+          "url": "https://www.olympedia.org/countries/BRA/sports/GAR.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Argolas",
+          "campeao": "Arthur Zanetti",
+          "local": "Londres, Reino Unido",
+          "detalhe": "15,900 pontos; Chen Yibing (China) foi prata com 15,800. Primeira medalha olímpica da ginástica brasileira.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Rings, Men (2012 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/313021"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Salto",
+          "campeao": "Rebeca Andrade",
+          "local": "Tóquio, Japão",
+          "detalhe": "15,083 pontos; MyKayla Skinner (EUA) foi prata.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Vault, Women (2020 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/19009177"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Solo",
+          "campeao": "Rebeca Andrade",
+          "local": "Paris, França",
+          "detalhe": "14,166 pontos; Simone Biles (EUA) foi prata com 14,133.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Floor Exercise, Women (2024 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/2012274"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jo-natacao",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Natação",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; a natação está nos Jogos desde Atenas 1896 e a maratona aquática de 10 km desde Pequim 2008.",
+      "nota": "Inclui a maratona aquática (águas abertas), que nos Jogos faz parte dos esportes aquáticos.",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Swimming",
+          "url": "https://www.olympedia.org/countries/BRA/sports/SWM.1"
+        },
+        {
+          "titulo": "Olympedia – Brazil in Marathon Swimming",
+          "url": "https://www.olympedia.org/countries/BRA/sports/OWS.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "50 m livre",
+          "campeao": "César Cielo",
+          "local": "Pequim, China",
+          "detalhe": "21s30, recorde olímpico. Primeiro ouro olímpico da natação brasileira.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – 50 metres Freestyle, Men (2008 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/261468"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Maratona aquática 10 km",
+          "campeao": "Ana Marcela Cunha",
+          "local": "Tóquio, Japão",
+          "detalhe": "1h59min30s8, 0s9 à frente de Sharon van Rouwendaal (Países Baixos).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – 10 kilometres, Women (2020 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/19000337"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jo-boxe",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Boxe",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o boxe está nos Jogos desde St. Louis 1904 (fora só em 1912).",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Boxing",
+          "url": "https://www.olympedia.org/countries/BRA/sports/BOX.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Até 60 kg (leve)",
+          "campeao": "Robson Conceição",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Venceu Sofiane Oumiha (França) na final, por decisão dos juízes. Primeiro ouro olímpico do boxe brasileiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Lightweight (≤60 kilograms), Men (2016 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/356411"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Até 75 kg (médio)",
+          "campeao": "Hebert Conceição",
+          "local": "Tóquio, Japão",
+          "detalhe": "Venceu Oleksandr Khyzhniak (Ucrânia) por nocaute no terceiro assalto da final.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Middleweight (69-75 kilograms), Men (2020 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/19005748"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jo-futebol",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "coletivo",
+      "esporte": "Futebol",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o futebol masculino está nos Jogos desde Paris 1900 (só não houve em 1932) e o feminino desde Atlanta 1996.",
+      "nota": "O torneio olímpico masculino não é o principal do futebol: desde Barcelona 1992 é sub-23 e, desde Atlanta 1996, cada seleção pode inscrever até três jogadores acima da idade. Em Tóquio, adiado para 2021, valeu a mesma data de corte (nascidos a partir de 1º de janeiro de 1997), na prática um torneio sub-24. A seleção feminina, sem limite de idade, nunca ganhou o ouro.",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Football",
+          "url": "https://www.olympedia.org/countries/BRA/sports/FBL.1"
+        },
+        {
+          "titulo": "Football at the Summer Olympics",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_Summer_Olympics"
+        },
+        {
+          "titulo": "Football at the 2020 Summer Olympics – Men's tournament",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_2020_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra a Alemanha no Maracanã: 1–1, 5–4 nos pênaltis. Técnico: Rogério Micale. Capitão: Neymar.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Football, Men (2016 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/359500"
+            }
+          ],
+          "nota": "Primeiro ouro olímpico do futebol brasileiro."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final contra a Espanha, em Yokohama: 2–1 na prorrogação, com gol de Malcom. Técnico: André Jardine.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Football, Men (2020 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/19012000"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jo-canoagem",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Canoagem velocidade",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; a canoagem de velocidade está nos Jogos desde Berlim 1936.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Canoe Sprint",
+          "url": "https://www.olympedia.org/countries/BRA/sports/CSP.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "C-1 1000 m",
+          "campeao": "Isaquias Queiroz",
+          "local": "Tóquio, Japão",
+          "detalhe": "4min04s408; Liu Hao (China) foi prata.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Canoe Singles (C1), 1,000 metres, Men (2020 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/19016169"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jo-surfe",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Surfe",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o surfe estreou nos Jogos em Tóquio 2020.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Surfing",
+          "url": "https://www.olympedia.org/countries/BRA/sports/SRF.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Ítalo Ferreira",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final contra Kanoa Igarashi (Japão), na praia de Tsurigasaki: 15,14 a 6,60.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Shortboard, Men (2020 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/18000400"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jo-tiro",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Tiro esportivo",
+      "competicao": "Jogos Olímpicos",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o tiro esportivo está nos Jogos desde Atenas 1896.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Shooting",
+          "url": "https://www.olympedia.org/countries/BRA/sports/SHO.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1920,
+          "genero": "M",
+          "prova": "Pistola militar 30 m",
+          "campeao": "Guilherme Paraense",
+          "local": "Antuérpia, Bélgica",
+          "detalhe": "274 pontos. Primeiro ouro olímpico do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Military Pistol (30 metres), Men (1920 Summer Olympics)",
+              "url": "https://www.olympedia.org/results/51589"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jo-esqui-alpino",
+      "secao": "olimpiadas",
+      "familia": "olimpicos",
+      "categoria": "individual",
+      "esporte": "Esqui alpino",
+      "competicao": "Jogos Olímpicos de Inverno",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O ouro olímpico conta como título mundial no site; o esqui alpino está nos Jogos de Inverno desde Garmisch-Partenkirchen 1936 e o slalom gigante desde Oslo 1952.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Olympedia – Brazil in Alpine Skiing",
+          "url": "https://www.olympedia.org/countries/BRA/sports/ALP.1"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Slalom gigante",
+          "campeao": "Lucas Pinheiro Braathen",
+          "local": "Milão e Cortina d'Ampezzo, Itália",
+          "detalhe": "Prova em Bormio; 2min25s00 nas duas descidas, 0s58 à frente de Marco Odermatt (Suíça). Primeira medalha do Brasil em Jogos de Inverno.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Olympedia – Giant Slalom, Men (2026 Winter Olympics)",
+              "url": "https://www.olympedia.org/results/15001400"
+            },
+            {
+              "titulo": "Lucas Pinheiro Braathen makes history for Brazil after winning giant slalom gold in Milano Cortina",
+              "url": "https://www.euronews.com/2026/02/14/lucas-pinheiro-braathen-makes-history-for-brazil-after-winning-giant-slalom-gold-in-milano"
+            }
+          ],
+          "nota": "Nascido em Oslo, filho de mãe brasileira e pai norueguês, competiu pela Noruega até 2023 e voltou em 2024 defendendo o Brasil."
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Hipismo: Rodrigo Pessoa, Atenas 2004",
+      "motivo": "Esporte com animal, fora dos critérios do site. Ouro no salto individual, herdado depois que o irlandês Cian O'Connor perdeu a medalha porque o cavalo dele testou positivo para substâncias proibidas. Esse ouro entra na contagem oficial do Brasil (5 em Atenas 2004)."
+    },
+    {
+      "nome": "Jogos Olímpicos da Juventude",
+      "motivo": "Competição de base, para atletas de 15 a 18 anos; o Brasil ganhou ouros nas edições de verão de 2010, 2014, 2018 e 2026."
+    },
+    {
+      "nome": "Esportes de demonstração nos Jogos Olímpicos",
+      "motivo": "Não fazem parte do programa oficial nem do quadro de medalhas."
+    }
+  ]
+}

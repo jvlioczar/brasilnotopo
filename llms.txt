@@ -1,0 +1,178 @@
+# Brasil no Topo do Mundo
+
+> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1228 conquistas em 168 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
+
+Atualizado em 18 de dezembro de 2026. Critérios: https://brasilnotopodomundo.biblioverse.org/sobre.html
+
+- [Lista completa em texto](https://brasilnotopodomundo.biblioverse.org/llms-full.txt)
+
+## Modalidades
+
+- [Futebol: Copa do Mundo da FIFA](https://brasilnotopodomundo.biblioverse.org/m/futebol.html): 5 títulos
+- [Futsal: Copa do Mundo de Futsal da FIFA](https://brasilnotopodomundo.biblioverse.org/m/futsal.html): 6 títulos
+- [Futsal: Copa do Mundo Feminina de Futsal da FIFA](https://brasilnotopodomundo.biblioverse.org/m/futsal-feminino.html): 1 título
+- [Futsal: Campeonato Mundial de Futebol de Salão (FIFUSA)](https://brasilnotopodomundo.biblioverse.org/m/futsal-fifusa.html): 2 títulos
+- [Futsal (clubes): Copa Intercontinental de Futsal](https://brasilnotopodomundo.biblioverse.org/m/futsal-clubes.html): 6 títulos
+- [Futebol de areia: Copa do Mundo de Futebol de Areia da FIFA](https://brasilnotopodomundo.biblioverse.org/m/futebol-de-areia.html): 7 títulos
+- [Futebol de areia: Campeonato Mundial de Futebol de Areia (BSWW)](https://brasilnotopodomundo.biblioverse.org/m/futebol-de-areia-bsww.html): 9 títulos
+- [Basquete: Copa do Mundo de Basquete (FIBA)](https://brasilnotopodomundo.biblioverse.org/m/basquete.html): 3 títulos
+- [Futebol (clubes): Copa do Mundo de Clubes da FIFA](https://brasilnotopodomundo.biblioverse.org/m/mundial-de-clubes.html): 4 títulos
+- [Futebol (clubes): Copa Intercontinental (1960–2004)](https://brasilnotopodomundo.biblioverse.org/m/copa-intercontinental.html): 6 títulos
+- [Futebol de cegos: Campeonato Mundial de Futebol de Cegos (IBSA)](https://brasilnotopodomundo.biblioverse.org/m/futebol-de-cegos.html): 5 títulos
+- [Futebol de amputados: Copa do Mundo de Futebol de Amputados](https://brasilnotopodomundo.biblioverse.org/m/futebol-de-amputados.html): 3 títulos
+- [Kings League: Kings World Cup (seleções e clubes)](https://brasilnotopodomundo.biblioverse.org/m/kings-league.html): 3 títulos
+- [Vela: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-vela.html): 8 títulos
+- [Atletismo: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-atletismo.html): 5 títulos
+- [Judô: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-judo.html): 5 títulos
+- [Vôlei: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-volei.html): 5 títulos
+- [Vôlei de praia: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-volei-de-praia.html): 4 títulos
+- [Ginástica artística: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-ginastica-artistica.html): 3 títulos
+- [Boxe: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-boxe.html): 2 títulos
+- [Futebol: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-futebol.html): 2 títulos
+- [Natação: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-natacao.html): 2 títulos
+- [Canoagem velocidade: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-canoagem.html): 1 título
+- [Esqui alpino: Jogos Olímpicos de Inverno](https://brasilnotopodomundo.biblioverse.org/m/jo-esqui-alpino.html): 1 título
+- [Surfe: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-surfe.html): 1 título
+- [Tiro esportivo: Jogos Olímpicos](https://brasilnotopodomundo.biblioverse.org/m/jo-tiro.html): 1 título
+- [Atletismo: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-atletismo.html): 58 títulos
+- [Natação: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-natacao.html): 47 títulos
+- [Judô: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-judo.html): 9 títulos
+- [Bocha: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-bocha.html): 6 títulos
+- [Futebol de cegos: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-futebol-de-cegos.html): 5 títulos
+- [Halterofilismo: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-halterofilismo.html): 3 títulos
+- [Paracanoagem: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-canoagem.html): 2 títulos
+- [Parataekwondo: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-taekwondo.html): 2 títulos
+- [Esgrima em cadeira de rodas: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-esgrima.html): 1 título
+- [Goalball: Jogos Paralímpicos](https://brasilnotopodomundo.biblioverse.org/m/jp-goalball.html): 1 título
+- [Vôlei de praia: Campeonato Mundial de Vôlei de Praia (FIVB)](https://brasilnotopodomundo.biblioverse.org/m/volei-de-praia.html): 13 títulos
+- [Handebol de praia: Campeonato Mundial de Handebol de Praia (IHF)](https://brasilnotopodomundo.biblioverse.org/m/handebol-de-praia.html): 8 títulos
+- [Vôlei (clubes): Campeonato Mundial de Clubes de Vôlei (FIVB)](https://brasilnotopodomundo.biblioverse.org/m/volei-clubes.html): 8 títulos
+- [Basquete (clubes): Copa Intercontinental (FIBA)](https://brasilnotopodomundo.biblioverse.org/m/basquete-clubes.html): 4 títulos
+- [Vôlei: Campeonato Mundial de Vôlei (FIVB)](https://brasilnotopodomundo.biblioverse.org/m/volei.html): 3 títulos
+- [Handebol: Campeonato Mundial de Handebol (IHF)](https://brasilnotopodomundo.biblioverse.org/m/handebol.html): 1 título
+- [Bodyboard: Circuito Mundial de Bodyboard (Morey Boogie, GOB, IBA, APB, IBC)](https://brasilnotopodomundo.biblioverse.org/m/bodyboard.html): 38 títulos
+- [Vela: Campeonatos Mundiais das classes olímpicas](https://brasilnotopodomundo.biblioverse.org/m/vela.html): 20 títulos
+- [Kitesurfe: Circuito mundial profissional (WKL, depois GKA Kite World Tour)](https://brasilnotopodomundo.biblioverse.org/m/kitesurfe.html): 19 títulos
+- [Rafting: Campeonato Mundial de Rafting (IRF)](https://brasilnotopodomundo.biblioverse.org/m/rafting.html): 10 títulos
+- [Natação: Campeonato Mundial de Esportes Aquáticos (World Aquatics, ex-FINA), piscina longa](https://brasilnotopodomundo.biblioverse.org/m/natacao.html): 9 títulos
+- [Windsurfe: Mundial da classe olímpica de prancha (regata) e circuito mundial da PWA (ondas e freestyle)](https://brasilnotopodomundo.biblioverse.org/m/windsurfe.html): 9 títulos
+- [Canoagem velocidade: Campeonato Mundial de Canoagem Velocidade (ICF)](https://brasilnotopodomundo.biblioverse.org/m/canoagem-velocidade.html): 8 títulos
+- [Maratona aquática: Campeonato Mundial de Esportes Aquáticos (World Aquatics, ex-FINA), águas abertas](https://brasilnotopodomundo.biblioverse.org/m/aguas-abertas.html): 8 títulos
+- [Surfe: Championship Tour da World Surf League (WSL)](https://brasilnotopodomundo.biblioverse.org/m/surfe.html): 8 títulos
+- [Skimboard: Circuito mundial profissional (United Skim Tour)](https://brasilnotopodomundo.biblioverse.org/m/skimboard.html): 5 títulos
+- [Surfe (longboard): Campeonato Mundial de Longboard da WSL (ex-ASP)](https://brasilnotopodomundo.biblioverse.org/m/surfe-longboard.html): 2 títulos
+- [Canoagem slalom: Campeonato Mundial de Canoagem Slalom (ICF)](https://brasilnotopodomundo.biblioverse.org/m/canoagem-slalom.html): 1 título
+- [Remo: Campeonato Mundial de Remo (World Rowing)](https://brasilnotopodomundo.biblioverse.org/m/remo.html): 1 título
+- [Surfe de ondas grandes: Big Wave World Tour (depois WSL Big Wave Tour)](https://brasilnotopodomundo.biblioverse.org/m/surfe-ondas-grandes.html): 1 título
+- [Ginástica aeróbica: Campeonato Mundial de Ginástica Aeróbica (FIG)](https://brasilnotopodomundo.biblioverse.org/m/ginastica-aerobica.html): 9 títulos
+- [Ginástica artística: Campeonato Mundial de Ginástica Artística (FIG)](https://brasilnotopodomundo.biblioverse.org/m/ginastica-artistica.html): 9 títulos
+- [Aquatlo: Campeonato Mundial de Aquatlo (World Triathlon)](https://brasilnotopodomundo.biblioverse.org/m/aquatlo.html): 3 títulos
+- [Atletismo: Campeonato Mundial de Atletismo (World Athletics)](https://brasilnotopodomundo.biblioverse.org/m/atletismo.html): 3 títulos
+- [Ginástica de trampolim: Campeonato Mundial de Trampolim (FIT até 1998, FIG desde 1999)](https://brasilnotopodomundo.biblioverse.org/m/ginastica-trampolim.html): 2 títulos
+- [Ginástica rítmica: Campeonato Mundial de Ginástica Rítmica (FIG)](https://brasilnotopodomundo.biblioverse.org/m/ginastica-ritmica.html): 2 títulos
+- [Ultramaratona (100 km): Campeonato Mundial de 100 km (IAU)](https://brasilnotopodomundo.biblioverse.org/m/ultramaratona-100-km.html): 2 títulos
+- [Jiu-jitsu brasileiro: Campeonato Mundial de Jiu-Jitsu (IBJJF)](https://brasilnotopodomundo.biblioverse.org/m/jiu-jitsu.html): 46 títulos
+- [MMA: UFC (Ultimate Fighting Championship)](https://brasilnotopodomundo.biblioverse.org/m/mma-ufc.html): 26 títulos
+- [Grappling (luta de submissão): Campeonato Mundial do ADCC](https://brasilnotopodomundo.biblioverse.org/m/grappling-adcc.html): 14 títulos
+- [Boxe profissional: Títulos mundiais da WBA, WBC, IBF e WBO](https://brasilnotopodomundo.biblioverse.org/m/boxe-profissional.html): 12 títulos
+- [Judô: Campeonato Mundial de Judô (IJF)](https://brasilnotopodomundo.biblioverse.org/m/judo.html): 9 títulos
+- [Boxe olímpico: Campeonato Mundial de Boxe (AIBA/IBA até 2023; World Boxing desde 2025)](https://brasilnotopodomundo.biblioverse.org/m/boxe-olimpico.html): 5 títulos
+- [Caratê: Campeonato Mundial de Caratê (WKF, antiga WUKO)](https://brasilnotopodomundo.biblioverse.org/m/carate.html): 5 títulos
+- [Kickboxing: Glory (antes, K-1 World Grand Prix)](https://brasilnotopodomundo.biblioverse.org/m/kickboxing.html): 4 títulos
+- [Taekwondo: Campeonato Mundial de Taekwondo (World Taekwondo)](https://brasilnotopodomundo.biblioverse.org/m/taekwondo.html): 3 títulos
+- [Wushu (kung fu): Campeonato Mundial de Wushu (IWUF)](https://brasilnotopodomundo.biblioverse.org/m/wushu.html): 3 títulos
+- [Sumô: Campeonato Mundial de Sumô (IFS)](https://brasilnotopodomundo.biblioverse.org/m/sumo.html): 2 títulos
+- [Esgrima: Campeonato Mundial de Esgrima (FIE)](https://brasilnotopodomundo.biblioverse.org/m/esgrima.html): 1 título
+- [Skate: Campeonato Mundial de Skate (World Skate)](https://brasilnotopodomundo.biblioverse.org/m/skate.html): 9 títulos
+- [Automobilismo (Fórmula 1): Campeonato Mundial de Fórmula 1 da FIA](https://brasilnotopodomundo.biblioverse.org/m/formula-1.html): 8 títulos
+- [Patinação freestyle (roller freestyle): Campeonato Mundial de Roller Freestyle (World Skate)](https://brasilnotopodomundo.biblioverse.org/m/patinacao-freestyle.html): 6 títulos
+- [Patinação artística sobre rodas: Campeonato Mundial de Patinação Artística (World Skate)](https://brasilnotopodomundo.biblioverse.org/m/patinacao-artistica.html): 5 títulos
+- [Automobilismo (Fórmula E): Campeonato de Fórmula E da FIA (Mundial desde 2020–21)](https://brasilnotopodomundo.biblioverse.org/m/formula-e.html): 2 títulos
+- [Kart: Campeonato Mundial de Kart da CIK-FIA (classe principal)](https://brasilnotopodomundo.biblioverse.org/m/kart.html): 2 títulos
+- [Mountain bike: Campeonato Mundial de Mountain Bike (UCI)](https://brasilnotopodomundo.biblioverse.org/m/mountain-bike.html): 2 títulos
+- [Automobilismo (endurance): Mundial de Esporte-Protótipos e Mundial de Endurance da FIA (WEC)](https://brasilnotopodomundo.biblioverse.org/m/endurance.html): 1 título
+- [Rali cross-country (rally-raid): Campeonato Mundial de Rally-Raid (W2RC) da FIA](https://brasilnotopodomundo.biblioverse.org/m/rali-raid.html): 1 título
+- [Atletismo paralímpico: Campeonato Mundial de Atletismo Paralímpico (World Para Athletics)](https://brasilnotopodomundo.biblioverse.org/m/atletismo-paralimpico.html): 122 títulos
+- [Natação paralímpica: Campeonato Mundial de Natação Paralímpica (World Para Swimming, IPC)](https://brasilnotopodomundo.biblioverse.org/m/natacao-paralimpica.html): 120 títulos
+- [Surfe adaptado (parasurfe): Campeonato Mundial de Para Surfe da ISA (ISA World Para Surfing Championship)](https://brasilnotopodomundo.biblioverse.org/m/surfe-adaptado.html): 33 títulos
+- [Paracanoagem: Campeonato Mundial de Paracanoagem (ICF)](https://brasilnotopodomundo.biblioverse.org/m/canoagem-paralimpica.html): 22 títulos
+- [Judô paralímpico: Campeonato Mundial de Judô da IBSA](https://brasilnotopodomundo.biblioverse.org/m/judo-paralimpico.html): 13 títulos
+- [Paraciclismo (estrada): Campeonato Mundial de Paraciclismo de Estrada (UCI)](https://brasilnotopodomundo.biblioverse.org/m/ciclismo-paralimpico-estrada.html): 6 títulos
+- [Bocha paralímpica: Campeonato Mundial de Bocha (World Boccia, ex-BISFed; CP-ISRA até 2010)](https://brasilnotopodomundo.biblioverse.org/m/bocha.html): 4 títulos
+- [Parataekwondo: Campeonato Mundial de Parataekwondo (World Taekwondo)](https://brasilnotopodomundo.biblioverse.org/m/taekwondo-paralimpico.html): 4 títulos
+- [Remo paralímpico: Campeonato Mundial de Remo (World Rowing), provas paralímpicas](https://brasilnotopodomundo.biblioverse.org/m/remo-paralimpico.html): 4 títulos
+- [Goalball: Campeonato Mundial de Goalball (IBSA)](https://brasilnotopodomundo.biblioverse.org/m/goalball.html): 3 títulos
+- [Paraciclismo (pista): Campeonato Mundial de Paraciclismo de Pista (UCI)](https://brasilnotopodomundo.biblioverse.org/m/ciclismo-paralimpico-pista.html): 3 títulos
+- [Tênis de mesa paralímpico: Campeonato Mundial de Tênis de Mesa Paralímpico (ITTF)](https://brasilnotopodomundo.biblioverse.org/m/tenis-de-mesa-paralimpico.html): 3 títulos
+- [Halterofilismo paralímpico: Campeonato Mundial de Halterofilismo Paralímpico (World Para Powerlifting, IPC)](https://brasilnotopodomundo.biblioverse.org/m/halterofilismo-paralimpico.html): 2 títulos
+- [Paraescalada: Campeonato Mundial de Paraescalada (World Climbing, ex-IFSC)](https://brasilnotopodomundo.biblioverse.org/m/escalada-paralimpica.html): 2 títulos
+- [Handebol em cadeira de rodas: Campeonato Mundial de Handebol em Cadeira de Rodas 4x4 (IHF)](https://brasilnotopodomundo.biblioverse.org/m/handebol-cadeira-de-rodas.html): 1 título
+- [Paratriatlo: Campeonato Mundial de Paratriatlo (World Triathlon)](https://brasilnotopodomundo.biblioverse.org/m/triatlo-paralimpico.html): 1 título
+- [Vôlei sentado: Campeonato Mundial de Vôlei Sentado (World ParaVolley)](https://brasilnotopodomundo.biblioverse.org/m/volei-sentado.html): 1 título
+- [Economia: Olimpíada Internacional de Economia (IEO)](https://brasilnotopodomundo.biblioverse.org/m/economia-ieo.html): 5 títulos
+- [Robótica: FIRST LEGO League Challenge (Festival Mundial)](https://brasilnotopodomundo.biblioverse.org/m/first-lego-league.html): 3 títulos
+- [Matemática: Olimpíada Internacional de Matemática (IMO)](https://brasilnotopodomundo.biblioverse.org/m/matematica-imo.html): 2 títulos
+- [Robótica: RoboCup](https://brasilnotopodomundo.biblioverse.org/m/robocup.html): 1 título
+- [Fisiculturismo: Olympia (IFBB Pro League)](https://brasilnotopodomundo.biblioverse.org/m/fisiculturismo.html): 12 títulos
+- [Queda de braço: Campeonato Mundial de Queda de Braço (WAF)](https://brasilnotopodomundo.biblioverse.org/m/queda-de-braco.html): 10 títulos
+- [Beach tennis: Campeonato Mundial de Beach Tennis (ITF)](https://brasilnotopodomundo.biblioverse.org/m/beach-tennis.html): 9 títulos
+- [Powerlifting: Campeonato Mundial de Powerlifting (IPF)](https://brasilnotopodomundo.biblioverse.org/m/powerlifting.html): 5 títulos
+- [Punhobol: Campeonato Mundial de Punhobol (IFA)](https://brasilnotopodomundo.biblioverse.org/m/punhobol.html): 4 títulos
+- [Teqball: Campeonato Mundial de Teqball (FITEQ)](https://brasilnotopodomundo.biblioverse.org/m/teqball.html): 3 títulos
+- [Tiro esportivo: Campeonato Mundial de Tiro (ISSF)](https://brasilnotopodomundo.biblioverse.org/m/tiro-esportivo.html): 2 títulos
+- [Bridge: Bermuda Bowl (Campeonato Mundial de Equipes da WBF)](https://brasilnotopodomundo.biblioverse.org/m/bridge.html): 1 título
+- [Tiro prático (IPSC): World Shoot de espingarda da IPSC](https://brasilnotopodomundo.biblioverse.org/m/tiro-pratico.html): 1 título
+- [Counter-Strike: Majors da Valve, ESWC (era do 1.6) e ESL Impact League (feminino)](https://brasilnotopodomundo.biblioverse.org/m/counter-strike.html): 5 títulos
+- [Valorant: Valorant Champions (Riot Games)](https://brasilnotopodomundo.biblioverse.org/m/valorant.html): 2 títulos
+- [Valorant feminino: Valorant Game Changers Championship (Riot Games)](https://brasilnotopodomundo.biblioverse.org/m/valorant-game-changers.html): 1 título
+- [Free Fire: Free Fire World Series (Garena)](https://brasilnotopodomundo.biblioverse.org/m/free-fire.html): 4 títulos
+- [CrossFire: CrossFire Stars (Smilegate)](https://brasilnotopodomundo.biblioverse.org/m/crossfire.html): 2 títulos
+- [The King of Fighters XV: SNK World Championship](https://brasilnotopodomundo.biblioverse.org/m/kof-xv.html): 1 título
+- [PES / eFootball (Konami): Final mundial da Konami (PES League, eFootball.Open e eFootball Championship)](https://brasilnotopodomundo.biblioverse.org/m/efootball-pes.html): 11 títulos
+- [Rainbow Six: Six Invitational (Ubisoft)](https://brasilnotopodomundo.biblioverse.org/m/rainbow-six.html): 4 títulos
+- [Brawlhalla: Brawlhalla World Championship (Ubisoft e Blue Mammoth)](https://brasilnotopodomundo.biblioverse.org/m/brawlhalla.html): 3 títulos
+- [Carom3D: World Cyber Games](https://brasilnotopodomundo.biblioverse.org/m/carom3d.html): 2 títulos
+- [FIFA (EA Sports) – seleções: FIFAe Nations Cup](https://brasilnotopodomundo.biblioverse.org/m/fifae-nations-cup.html): 2 títulos
+- [Magic: The Gathering: Magic: The Gathering World Championship (Wizards of the Coast)](https://brasilnotopodomundo.biblioverse.org/m/magic.html): 2 títulos
+- [Need for Speed: World Cyber Games](https://brasilnotopodomundo.biblioverse.org/m/need-for-speed.html): 2 títulos
+- [osu!mania (4 teclas): osu!mania 4K World Cup](https://brasilnotopodomundo.biblioverse.org/m/osu-mania.html): 2 títulos
+- [FIFA (EA Sports): FIFA Interactive World Cup / FIFAe World Cup](https://brasilnotopodomundo.biblioverse.org/m/fifa.html): 1 título
+- [Gran Turismo: FIA Gran Turismo Championships – Nations Cup (final mundial)](https://brasilnotopodomundo.biblioverse.org/m/gran-turismo.html): 1 título
+- [Guitar Hero: World Cyber Games](https://brasilnotopodomundo.biblioverse.org/m/guitar-hero.html): 1 título
+- [Point Blank: Point Blank International Championship (PBIC)](https://brasilnotopodomundo.biblioverse.org/m/point-blank.html): 1 título
+- [PUBG Mobile: PUBG Mobile Global Championship (PMGC)](https://brasilnotopodomundo.biblioverse.org/m/pubg-mobile.html): 1 título
+- [Emmy Internacional: International Emmy Awards, Emmy Kids e Emmy de Jornalismo da Academia Internacional](https://brasilnotopodomundo.biblioverse.org/m/emmy-internacional.html): 20 títulos
+- [Festival de Cannes: Competição oficial: Palma de Ouro e prêmios de direção, atuação e roteiro](https://brasilnotopodomundo.biblioverse.org/m/festival-de-cannes.html): 6 títulos
+- [Festival de Berlim: Competição oficial: Urso de Ouro e Ursos de Prata de direção, atuação e roteiro](https://brasilnotopodomundo.biblioverse.org/m/festival-de-berlim.html): 5 títulos
+- [Globo de Ouro: Categorias competitivas de cinema e televisão](https://brasilnotopodomundo.biblioverse.org/m/globo-de-ouro.html): 4 títulos
+- [BAFTA: Prêmios de cinema da Academia Britânica de Artes do Cinema e da Televisão](https://brasilnotopodomundo.biblioverse.org/m/bafta.html): 3 títulos
+- [Festival de Veneza: Competição oficial: Leão de Ouro, Leão de Prata de direção, Copas Volpi de atuação e prêmio de roteiro](https://brasilnotopodomundo.biblioverse.org/m/festival-de-veneza.html): 1 título
+- [Oscar: Academia de Artes e Ciências Cinematográficas](https://brasilnotopodomundo.biblioverse.org/m/oscar.html): 1 título
+- [Prêmio Eisner: Will Eisner Comic Industry Awards (Comic-Con International): todas as categorias](https://brasilnotopodomundo.biblioverse.org/m/eisner.html): 10 títulos
+- [Festival de Annecy: Festival Internacional do Filme de Animação de Annecy: Cristais de longa, curta, produção para TV e filme de encomenda](https://brasilnotopodomundo.biblioverse.org/m/annecy.html): 3 títulos
+- [Prêmio Hans Christian Andersen: IBBY (International Board on Books for Young People): escrita e ilustração](https://brasilnotopodomundo.biblioverse.org/m/hans-christian-andersen.html): 3 títulos
+- [Prêmio Annie: Annie Awards (ASIFA-Hollywood): todas as categorias](https://brasilnotopodomundo.biblioverse.org/m/annie.html): 2 títulos
+- [Festival de Angoulême: Festival Internacional de Quadrinhos de Angoulême: Fauve d'Or e Grande Prêmio](https://brasilnotopodomundo.biblioverse.org/m/angouleme.html): 1 título
+- [Prêmio Astrid Lindgren (ALMA): Prêmio em Memória de Astrid Lindgren (Conselho de Artes da Suécia)](https://brasilnotopodomundo.biblioverse.org/m/alma.html): 1 título
+- [Prêmio BolognaRagazzi: BolognaRagazzi Award (Feira do Livro Infantil de Bolonha): vencedores de categoria](https://brasilnotopodomundo.biblioverse.org/m/bolognaragazzi.html): 1 título
+- [Grammy: Recording Academy (Grammy Awards)](https://brasilnotopodomundo.biblioverse.org/m/grammy.html): 30 títulos
+- [Concursos internacionais de música clássica: Chopin, Tchaikovsky, Rainha Elisabeth, Van Cliburn, Leeds, Busoni, ARD, Genebra, Clara Haskil e Fritz Kreisler](https://brasilnotopodomundo.biblioverse.org/m/concursos-musica-classica.html): 12 títulos
+- [Grammy Latino: Latin Recording Academy (Latin Grammy Awards)](https://brasilnotopodomundo.biblioverse.org/m/grammy-latino.html): 4 títulos
+- [Mundial de DJs (DMC): Discotecagem: DMC World DJ Championships](https://brasilnotopodomundo.biblioverse.org/m/dmc-dj.html): 4 títulos
+- [Cannes Lions: Festival Internacional de Criatividade: Grand Prix e Agência do Ano](https://brasilnotopodomundo.biblioverse.org/m/cannes-lions.html): 37 títulos
+- [Miss Terra: Carousel Productions](https://brasilnotopodomundo.biblioverse.org/m/miss-terra.html): 2 títulos
+- [Miss Universo: Miss Universe Organization](https://brasilnotopodomundo.biblioverse.org/m/miss-universo.html): 2 títulos
+- [Mister Internacional: Mister International](https://brasilnotopodomundo.biblioverse.org/m/mister-internacional.html): 2 títulos
+- [Miss Grand Internacional: Miss Grand International (MGI)](https://brasilnotopodomundo.biblioverse.org/m/miss-grand-internacional.html): 1 título
+- [Miss Internacional: International Culture Association](https://brasilnotopodomundo.biblioverse.org/m/miss-internacional.html): 1 título
+- [Miss Mundo: Miss World Organization](https://brasilnotopodomundo.biblioverse.org/m/miss-mundo.html): 1 título
+- [Miss Supranacional: Nowa Scena e World Beauty Association](https://brasilnotopodomundo.biblioverse.org/m/miss-supranacional.html): 1 título
+- [Mister Global: TPN Global](https://brasilnotopodomundo.biblioverse.org/m/mister-global.html): 1 título
+- [Mister Mundo: Miss World Organization](https://brasilnotopodomundo.biblioverse.org/m/mister-mundo.html): 1 título
+- [Prêmio Pulitzer: Jornalismo: Prêmio Pulitzer (Universidade Columbia)](https://brasilnotopodomundo.biblioverse.org/m/premio-pulitzer.html): 3 títulos
+- [World Food Prize: Alimentação e agricultura: Fundação World Food Prize](https://brasilnotopodomundo.biblioverse.org/m/world-food-prize.html): 3 títulos
+- [Prêmio Pritzker: Arquitetura: Prêmio Pritzker de Arquitetura (Fundação Hyatt)](https://brasilnotopodomundo.biblioverse.org/m/premio-pritzker.html): 2 títulos
+- [Campeonato Mundial de Baristas: Café: World Barista Championship (World Coffee Events)](https://brasilnotopodomundo.biblioverse.org/m/campeonato-mundial-de-baristas.html): 1 título
+- [Medalha Fields: Matemática: União Matemática Internacional (IMU)](https://brasilnotopodomundo.biblioverse.org/m/medalha-fields.html): 1 título
+- [Prêmio Hasselblad: Fotografia: Fundação Hasselblad](https://brasilnotopodomundo.biblioverse.org/m/premio-hasselblad.html): 1 título
+- [Prêmio Vautrin Lud: Geografia: Festival Internacional de Geografia de Saint-Dié-des-Vosges](https://brasilnotopodomundo.biblioverse.org/m/premio-vautrin-lud.html): 1 título

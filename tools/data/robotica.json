@@ -1,0 +1,146 @@
+{
+  "modalidades": [
+    {
+      "id": "robocup",
+      "secao": "modalidades",
+      "familia": "conhecimento",
+      "categoria": "jogos",
+      "esporte": "Robótica",
+      "competicao": "RoboCup",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🤖",
+      "porque": "A RoboCup é a maior competição internacional de robótica, disputada desde 1997 por equipes de universidades e centros de pesquisa. Cada liga tem o seu campeão: futebol de robôs, robôs de resgate, robôs domésticos (@Home) e outras.",
+      "nota": "Conta o primeiro lugar nas ligas principais. A Divisão B da Small Size League, segunda divisão do futebol de robôs pequenos, fica fora, assim como as ligas de demonstração e a RoboCupJunior.",
+      "fontes": [
+        {
+          "titulo": "RoboCup@Home Champions",
+          "url": "https://athome.robocup.org/?p=135"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2022,
+          "genero": "A",
+          "prova": "@Home, Open Platform League",
+          "campeao": "RoboFEI@Home (Centro Universitário FEI)",
+          "local": "Bangkok, Tailândia",
+          "detalhe": "A equipe da FEI, de São Bernardo do Campo, venceu com a robô HERA, pensada para ajudar nas tarefas de casa e no cuidado de pessoas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "RoboCup@Home Champions",
+              "url": "https://athome.robocup.org/?p=135"
+            },
+            {
+              "titulo": "RoboFEI: History",
+              "url": "https://fei.edu.br/robofei/Html/history.html"
+            },
+            {
+              "titulo": "Equipe brasileira apresenta robô-cuidador doméstico e vence mundial de robótica",
+              "url": "https://olhardigital.com.br/2022/07/21/ciencia-e-espaco/equipe-brasileira-apresenta-robo-cuidador-domestico-e-vence-mundial-de-robotica/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "first-lego-league",
+      "secao": "modalidades",
+      "familia": "conhecimento",
+      "categoria": "jogos",
+      "esporte": "Robótica",
+      "competicao": "FIRST LEGO League Challenge (Festival Mundial)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🤖",
+      "porque": "A FIRST LEGO League Challenge é a maior competição de robótica para estudantes de 9 a 16 anos, com times de dezenas de países. A temporada termina no Festival Mundial, dentro do Campeonato da FIRST, nos Estados Unidos, onde o Champion's Award é o prêmio principal: vale o conjunto do robô, do projeto de inovação e do trabalho em equipe.",
+      "nota": "Conta o Champion's Award do Festival Mundial. Prêmios de categoria, como o de desempenho do robô ou o de projeto de inovação, não contam. Os times brasileiros vêm de escolas do SESI de São Paulo.",
+      "fontes": [
+        {
+          "titulo": "FIRST Championship",
+          "url": "https://en.wikipedia.org/wiki/FIRST_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2018,
+          "genero": "A",
+          "prova": "Champion's Award",
+          "campeao": "SESI Red Rabbit (Escola SESI de Americana, SP)",
+          "local": "Houston, Estados Unidos",
+          "detalhe": "Venceu entre 108 times. Naquele ano o Campeonato da FIRST teve duas sedes, Houston e Detroit, cada uma com o seu campeão; em Detroit, venceu um time dos Estados Unidos.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Alunos do SESI são campeões do principal torneio de robótica do mundo",
+              "url": "https://noticias.portaldaindustria.com.br/noticias/educacao/brasil-e-campeao-do-principal-torneio-de-robotica-do-mundo/"
+            },
+            {
+              "titulo": "FIRST Championship",
+              "url": "https://en.wikipedia.org/wiki/FIRST_Championship"
+            }
+          ],
+          "nota": "Campeão de uma das duas sedes do Campeonato da FIRST de 2018."
+        },
+        {
+          "ano": 2024,
+          "genero": "A",
+          "prova": "Champion's Award",
+          "campeao": "Los Atômicos (Escola SESI de Araras, SP)",
+          "local": "Houston, Estados Unidos",
+          "detalhe": "Time de oito estudantes. Outro time brasileiro, Pardoboots, também estava entre os finalistas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "It's Time for a #FIRSTChamp Curtain Call!",
+              "url": "https://www.firstinspires.org/community-blog/its-time-for-a-firstchamp-curtain-call"
+            },
+            {
+              "titulo": "Brazil: Champion at Robotics World Cup in USA",
+              "url": "https://agenciabrasil.ebc.com.br/en/esportes/noticia/2024-04/brazil-champion-robotics-world-cup-usa"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "Champion's Award",
+          "campeao": "SESI Heroes (SESI Jundiaí, SP)",
+          "local": "Houston, Estados Unidos",
+          "detalhe": "Outro time brasileiro, BIOTECH, de Barra Bonita (SP), também estava entre os finalistas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Teams From Around the World Made a Splash at #FIRSTChamp",
+              "url": "https://www.firstinspires.org/community-blog/teams-from-around-the-world-made-a-splash-at-firstchamp"
+            },
+            {
+              "titulo": "Prefeitura de Jundiaí recebe visita de equipe campeã mundial de robótica",
+              "url": "https://jundiai.sp.gov.br/noticias/2025/05/01/prefeitura-de-jundiai-recebe-visita-de-equipe-campea-mundial-de-robotica/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "RoboCup: Small Size League, Divisão B",
+      "motivo": "A Divisão B é a segunda divisão do futebol de robôs pequenos da RoboCup. O RobôCIn, da UFPE, venceu em 2022 e 2023, e o ITAndroids, do ITA, em 2025, em Salvador. Na Divisão A, o melhor resultado brasileiro é o vice do RobôCIn em 2026."
+    },
+    {
+      "nome": "RoboCup: Flying Robots (2025)",
+      "motivo": "Liga de demonstração, ainda fora das ligas oficiais da RoboCup. A Bahia RT, da UNEB, venceu a edição de Salvador, em 2025."
+    },
+    {
+      "nome": "World Robot Olympiad, FIRST Tech Challenge e FIRST Robotics Competition",
+      "motivo": "Competições de robótica para estudantes, sem título mundial brasileiro. Na FIRST Tech Challenge de 2026, a equipe Amigos Droids, de Belo Horizonte, ganhou o Inspire Award, prêmio dos jurados, sem vencer o torneio."
+    }
+  ]
+}

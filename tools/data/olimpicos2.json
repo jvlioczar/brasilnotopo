@@ -1,0 +1,1908 @@
+{
+  "modalidades": [
+    {
+      "id": "surfe",
+      "secao": "modalidades",
+      "esporte": "Surfe",
+      "competicao": "Championship Tour da World Surf League (WSL)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Championship Tour da WSL (ex-ASP) é o circuito da elite do surfe profissional e define o campeão mundial de cada temporada; os Jogos Mundiais da ISA, entre seleções, ficam abaixo.",
+      "nota": "A temporada 2026 termina no Pipe Masters (8 a 20 de dezembro de 2026) e o título ainda não estava decidido quando esta lista foi feita; Yago Dora, Gabriel Medina e Ítalo Ferreira lideravam o ranking. Nenhuma brasileira foi campeã no feminino.",
+      "fontes": [
+        {
+          "titulo": "World Surf League",
+          "url": "https://en.wikipedia.org/wiki/World_Surf_League"
+        },
+        {
+          "titulo": "2026 World Surf League",
+          "url": "https://en.wikipedia.org/wiki/2026_World_Surf_League"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Gabriel Medina",
+          "local": "Pipeline, Havaí (EUA)",
+          "detalhe": "Primeiro título mundial do Brasil no circuito; garantido na última etapa, em Pipeline.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Adriano de Souza",
+          "local": "Pipeline, Havaí (EUA)",
+          "detalhe": "Título garantido na última etapa, em Pipeline.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Gabriel Medina",
+          "local": "Pipeline, Havaí (EUA)",
+          "detalhe": "Segundo título de Medina, garantido em Pipeline.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Ítalo Ferreira",
+          "local": "Pipeline, Havaí (EUA)",
+          "detalhe": "Venceu Gabriel Medina na final brasileira de Pipeline e ficou com o título.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Gabriel Medina",
+          "local": "Lower Trestles, San Clemente (EUA)",
+          "detalhe": "Tricampeonato, decidido no WSL Finals.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Filipe Toledo",
+          "local": "Lower Trestles, San Clemente (EUA)",
+          "detalhe": "Decidido no WSL Finals.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Filipe Toledo",
+          "local": "Lower Trestles, San Clemente (EUA)",
+          "detalhe": "Bicampeonato, decidido no WSL Finals.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Yago Dora",
+          "local": "Cloudbreak, Fiji",
+          "detalhe": "Decidido no WSL Finals, em Fiji.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "surfe-longboard",
+      "secao": "modalidades",
+      "esporte": "Surfe (longboard)",
+      "competicao": "Campeonato Mundial de Longboard da WSL (ex-ASP)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O título mundial de longboard da ASP, hoje WSL, existe desde 1986/87 no masculino e 1999 no feminino e é o de maior nível da prancha longa.",
+      "nota": "Nenhuma brasileira venceu no feminino.",
+      "fontes": [
+        {
+          "titulo": "World Surf League",
+          "url": "https://en.wikipedia.org/wiki/World_Surf_League"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Phil Rajzman",
+          "local": "",
+          "detalhe": "Título mundial da ASP.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Phil Rajzman",
+          "local": "",
+          "detalhe": "Título mundial da WSL.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "surfe-ondas-grandes",
+      "secao": "modalidades",
+      "esporte": "Surfe de ondas grandes",
+      "competicao": "Big Wave World Tour (depois WSL Big Wave Tour)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Foi o circuito mundial de ondas grandes, com campeão por temporada de 2009 a 2018, depois assumido pela ASP/WSL. A partir de 2019 a WSL passou a dar só prêmios por categoria (maior onda, remada, desempenho), que não são campeonato e ficam fora.",
+      "nota": "No feminino, o circuito só teve campeã de 2016 a 2018, sem brasileiras.",
+      "fontes": [
+        {
+          "titulo": "World Surf League",
+          "url": "https://en.wikipedia.org/wiki/World_Surf_League"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Carlos Burle",
+          "local": "",
+          "detalhe": "Campeão da primeira temporada do circuito.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Na época o circuito ainda não era da ASP; a WSL lista os campeões desde 2009."
+        }
+      ]
+    },
+    {
+      "id": "bodyboard",
+      "secao": "modalidades",
+      "esporte": "Bodyboard",
+      "competicao": "Circuito Mundial de Bodyboard (Morey Boogie, GOB, IBA, APB, IBC)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Até 1993 o vencedor do Morey Boogie International Bodyboard Championships, em Pipeline, era considerado o campeão mundial. Desde 1994 o título é decidido pelo circuito mundial profissional, organizado pela GOB (1994–2002), IBA (2003–2013), APB (2014–2019) e IBC (desde 2022). O mundial da ISA, entre seleções, fica abaixo.",
+      "nota": "Lista conferida até 2025; em 2026 o título masculino foi do sul-africano Tristan Roberts. Não houve circuito em 2020 e 2021. As listas da Wikipédia em inglês e em português divergem em 1988 e 1990 (ver títulos marcados a conferir). Nenhum brasileiro venceu o título de drop knee nos anos listados.",
+      "fontes": [
+        {
+          "titulo": "World Tour (bodyboarding)",
+          "url": "https://en.wikipedia.org/wiki/World_Tour_(bodyboarding)"
+        },
+        {
+          "titulo": "Bodyboard",
+          "url": "https://pt.wikipedia.org/wiki/Bodyboard"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1987,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Glenda Kozlowski",
+          "local": "",
+          "detalhe": "Morey Boogie International Bodyboard Championships.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1988,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Mariana Nogueira",
+          "local": "",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Só a Wikipédia em português lista este título; a em inglês diz que o feminino não foi disputado em 1988."
+        },
+        {
+          "ano": 1989,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Glenda Kozlowski",
+          "local": "",
+          "detalhe": "Morey Boogie International Bodyboard Championships.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1990,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Glenda Kozlowski",
+          "local": "",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Só a Wikipédia em português lista Glenda em 1990 (junto com Stephanie Pettersen); a em inglês dá o título só a Stephanie. Glenda é citada como tetracampeã mundial, o que bate com a lista em português."
+        },
+        {
+          "ano": 1990,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Stephanie Pettersen",
+          "local": "",
+          "detalhe": "Morey Boogie International Bodyboard Championships.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1991,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Glenda Kozlowski",
+          "local": "",
+          "detalhe": "Morey Boogie International Bodyboard Championships.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1992,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Mariana Nogueira",
+          "local": "",
+          "detalhe": "Morey Boogie International Bodyboard Championships.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1993,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Stephanie Pettersen",
+          "local": "",
+          "detalhe": "Morey Boogie International Bodyboard Championships.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Stephanie Pettersen",
+          "local": "",
+          "detalhe": "Primeiro circuito mundial da GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1994,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Guilherme Tâmega",
+          "local": "",
+          "detalhe": "Primeiro circuito mundial da GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Em 1994 o havaiano Mike Stewart venceu o evento Morey Boogie, que até então dava o título; a partir daquele ano o campeão passou a ser o do circuito."
+        },
+        {
+          "ano": 1995,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Claudia Ferrari",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "As duas Wikipédias listam duas campeãs em 1995 (Mariana Nogueira e Claudia Ferrari) sem explicar se houve empate ou títulos distintos."
+        },
+        {
+          "ano": 1995,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Mariana Nogueira",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "As duas Wikipédias listam duas campeãs em 1995 (Mariana Nogueira e Claudia Ferrari) sem explicar se houve empate ou títulos distintos."
+        },
+        {
+          "ano": 1995,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Guilherme Tâmega",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Daniela Freitas",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Guilherme Tâmega",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Daniela Freitas",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Guilherme Tâmega",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Mariana Nogueira",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Karla Costa Taylor",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Soraia Rocha",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Paulo Barcellos",
+          "local": "",
+          "detalhe": "GOB Super Tour.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Soraia Rocha",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Guilherme Tâmega",
+          "local": "",
+          "detalhe": "GOB Super Tour.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Stephanie Pettersen",
+          "local": "",
+          "detalhe": "Circuito GOB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Guilherme Tâmega",
+          "local": "",
+          "detalhe": "GOB Super Tour; sexto título de Tâmega.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Neymara Carvalho",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Neymara Carvalho",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Neymara Carvalho",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Neymara Carvalho",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Uri Valadão",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Neymara Carvalho",
+          "local": "",
+          "detalhe": "Circuito IBA; quinto título de Neymara.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Isabela Sousa",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Isabela Sousa",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Isabela Sousa",
+          "local": "",
+          "detalhe": "Circuito IBA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Isabela Sousa",
+          "local": "",
+          "detalhe": "Circuito APB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Isabela Sousa",
+          "local": "",
+          "detalhe": "Circuito IBC; quinto título de Isabela.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Maíra Viana",
+          "local": "Sintra, Portugal",
+          "detalhe": "Circuito IBC; título decidido na última etapa feminina, na Praia Grande.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Bodyboard: Maria Viana campeã Mundial, 'português' Costes vence em casa",
+              "url": "https://www.abola.pt/noticias/bodyboard-maria-viana-campea-mundial-portugues-costes-vence-em-casa-2024090819323391249"
+            }
+          ],
+          "nota": "O jornal português grafa o nome como Maria; a atleta é a capixaba Maíra Viana."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Uri Valadão",
+          "local": "Gran Canaria, Espanha",
+          "detalhe": "Circuito IBC; segundo título, 17 anos depois do primeiro.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "skate",
+      "secao": "modalidades",
+      "esporte": "Skate",
+      "competicao": "Campeonato Mundial de Skate (World Skate)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Desde 2018 a World Skate, federação reconhecida pelo COI, organiza os mundiais de street e park, e desde 2022 o de vert. Até 2017 o título mundial de street era decidido no SLS Super Crown World Championship e o de park na final da Vans Park Series.",
+      "nota": "O vert não teve mundial de federação antes de 2022; os títulos do circuito World Cup Skateboarding (como os de Sandro Dias) estão na lista de fora.",
+      "fontes": [
+        {
+          "titulo": "World Skateboarding Championship",
+          "url": "https://en.wikipedia.org/wiki/World_Skateboarding_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Street",
+          "campeao": "Kelvin Hoefler",
+          "local": "Chicago, EUA",
+          "detalhe": "SLS Super Crown World Championship.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Título da Street League (SLS), anterior ao mundial da World Skate; era a final de street considerada campeonato mundial na época."
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Street",
+          "campeao": "Letícia Bufoni",
+          "local": "Chicago, EUA",
+          "detalhe": "Primeiro SLS Super Crown World Championship feminino.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Letícia Bufoni",
+              "url": "https://en.wikipedia.org/wiki/Let%C3%ADcia_Bufoni"
+            }
+          ],
+          "nota": "Título da Street League (SLS), anterior ao mundial da World Skate; era a final de street considerada campeonato mundial na época."
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Park",
+          "campeao": "Pedro Barros",
+          "local": "Nanjing, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Street",
+          "campeao": "Pâmela Rosa",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Street",
+          "campeao": "Rayssa Leal",
+          "local": "Sharjah, Emirados Árabes Unidos",
+          "detalhe": "Edição de 2022, disputada entre janeiro e fevereiro de 2023.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Park",
+          "campeao": "Raicca Ventura",
+          "local": "Roma, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Park",
+          "campeao": "Augusto Akio",
+          "local": "Roma, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Street",
+          "campeao": "Rayssa Leal",
+          "local": "Roma, Itália",
+          "detalhe": "Bicampeonato mundial.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Vert",
+          "campeao": "Gui Khury",
+          "local": "Roma, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "canoagem-velocidade",
+      "secao": "modalidades",
+      "esporte": "Canoagem velocidade",
+      "competicao": "Campeonato Mundial de Canoagem Velocidade (ICF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Campeonato Mundial da Federação Internacional de Canoagem (ICF), disputado desde 1938, é a competição de maior nível da canoagem de velocidade; contam todas as provas do programa, olímpicas ou não.",
+      "nota": "A paracanoagem fica para a lista paralímpica.",
+      "fontes": [
+        {
+          "titulo": "List of ICF Canoe Sprint World Championships medalists in men's Canadian",
+          "url": "https://en.wikipedia.org/wiki/List_of_ICF_Canoe_Sprint_World_Championships_medalists_in_men%27s_Canadian"
+        },
+        {
+          "titulo": "Isaquias Queiroz",
+          "url": "https://en.wikipedia.org/wiki/Isaquias_Queiroz"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "C-1 500 m",
+          "campeao": "Isaquias Queiroz",
+          "local": "Duisburg, Alemanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "C-1 500 m",
+          "campeao": "Isaquias Queiroz",
+          "local": "Moscou, Rússia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "C-2 1000 m",
+          "campeao": "Isaquias Queiroz e Erlon Silva",
+          "local": "Milão, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "C-1 500 m",
+          "campeao": "Isaquias Queiroz",
+          "local": "Montemor-o-Velho, Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "C-2 500 m",
+          "campeao": "Isaquias Queiroz e Erlon Silva",
+          "local": "Montemor-o-Velho, Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "C-1 1000 m",
+          "campeao": "Isaquias Queiroz",
+          "local": "Szeged, Hungria",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "C-1 500 m",
+          "campeao": "Isaquias Queiroz",
+          "local": "Dartmouth, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "C-1 500 m",
+          "campeao": "Isaquias Queiroz",
+          "local": "Poznań, Polônia",
+          "detalhe": "Oitavo título mundial de Isaquias.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "canoagem-slalom",
+      "secao": "modalidades",
+      "esporte": "Canoagem slalom",
+      "competicao": "Campeonato Mundial de Canoagem Slalom (ICF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Canoagem Slalom da ICF é a competição de maior nível do slalom; o caiaque cross, antes chamado slalom extremo, entrou no programa em 2017.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "List of ICF Canoe Slalom World Championships medalists in women's kayak",
+          "url": "https://en.wikipedia.org/wiki/List_of_ICF_Canoe_Slalom_World_Championships_medalists_in_women%27s_kayak"
+        },
+        {
+          "titulo": "Ana Sátila",
+          "url": "https://en.wikipedia.org/wiki/Ana_S%C3%A1tila"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Caiaque cross (slalom extremo)",
+          "campeao": "Ana Sátila",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "remo",
+      "secao": "modalidades",
+      "esporte": "Remo",
+      "competicao": "Campeonato Mundial de Remo (World Rowing)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Campeonato Mundial da World Rowing (ex-FISA) é a competição de maior nível do remo fora dos Jogos Olímpicos e inclui também barcos não olímpicos.",
+      "nota": "O ouro de Jairo Klug e Diana Barcelos no Mundial de 2017 foi no remo paralímpico e fica para a lista paralímpica.",
+      "fontes": [
+        {
+          "titulo": "Fabiana Beltrame",
+          "url": "https://en.wikipedia.org/wiki/Fabiana_Beltrame"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Skiff simples peso leve (LW1x)",
+          "campeao": "Fabiana Beltrame",
+          "local": "Bled, Eslovênia",
+          "detalhe": "Prova não olímpica.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "vela",
+      "secao": "modalidades",
+      "esporte": "Vela",
+      "competicao": "Campeonatos Mundiais das classes olímpicas",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "Na vela, cada classe tem o seu mundial, organizado pela associação da classe com a World Sailing (ou dentro do Mundial de Vela da World Sailing). Contam os mundiais das classes que eram olímpicas na época do título; os de classes não olímpicas, como o Snipe, ficam de fora.",
+      "nota": "Conferidas as listas completas de Laser/ILCA 7, Star, Finn, Soling (até 1983) e 49erFX, e o Mundial de 2018 inteiro. As listas de 470 (após 2002), Tornado (após 2004) e Flying Dutchman (após 1987) só foram lidas em parte, e Europe, Laser Radial, 49er e Nacra 17 não foram conferidas ano a ano. As pranchas (RS:X) estão em Windsurfe.",
+      "fontes": [
+        {
+          "titulo": "ILCA 7 World Championships",
+          "url": "https://en.wikipedia.org/wiki/Laser_World_Championships"
+        },
+        {
+          "titulo": "Star World Championship",
+          "url": "https://en.wikipedia.org/wiki/Star_World_Championship"
+        },
+        {
+          "titulo": "Finn Gold Cup",
+          "url": "https://en.wikipedia.org/wiki/Finn_Gold_Cup"
+        },
+        {
+          "titulo": "Robert Scheidt",
+          "url": "https://en.wikipedia.org/wiki/Robert_Scheidt"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1970,
+          "genero": "M",
+          "prova": "Finn",
+          "campeao": "Jörg Bruder",
+          "local": "Cascais, Portugal",
+          "detalhe": "Finn Gold Cup.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1971,
+          "genero": "M",
+          "prova": "Finn",
+          "campeao": "Jörg Bruder",
+          "local": "Toronto, Canadá",
+          "detalhe": "Finn Gold Cup.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1972,
+          "genero": "M",
+          "prova": "Finn",
+          "campeao": "Jörg Bruder",
+          "local": "Anzio, Itália",
+          "detalhe": "Finn Gold Cup; tricampeonato seguido.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1978,
+          "genero": "M",
+          "prova": "Soling",
+          "campeao": "Gastão Brun, Vicente Brun e Roberto Martins",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Timoneiro: Gastão Brun; barco BL 15.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Soling World Championship results (1969–79)",
+              "url": "https://en.wikipedia.org/wiki/Soling_World_Championship_results_(1969%E2%80%9379)"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1989,
+          "genero": "M",
+          "prova": "Star",
+          "campeao": "Alan Adler e Nelson Falcão",
+          "local": "Porto Cervo, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1990,
+          "genero": "M",
+          "prova": "Star",
+          "campeao": "Torben Grael e Marcelo Ferreira",
+          "local": "Cleveland, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Torben Grael",
+              "url": "https://en.wikipedia.org/wiki/Torben_Grael"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1995,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Tenerife, Espanha",
+          "detalhe": "Primeiro dos nove títulos mundiais de Scheidt no Laser.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "O Laser já estava escolhido como classe olímpica para Atlanta 1996."
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Simon's Town, África do Sul",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Algarrobo, Chile",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Cancún, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Crosshaven, Irlanda",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Hyannis, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Bitez, Turquia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Fortaleza, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Star",
+          "campeao": "Robert Scheidt e Bruno Prada",
+          "local": "Cascais, Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Star",
+          "campeao": "Robert Scheidt e Bruno Prada",
+          "local": "Perth, Austrália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Star",
+          "campeao": "Robert Scheidt e Bruno Prada",
+          "local": "Hyères, França",
+          "detalhe": "Último ano do Star como classe olímpica.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Finn",
+          "campeao": "Jorge Zarif",
+          "local": "Tallinn, Estônia",
+          "detalhe": "Finn Gold Cup.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Jorge Zarif",
+              "url": "https://en.wikipedia.org/wiki/Jorge_Zarif"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Laser",
+          "campeao": "Robert Scheidt",
+          "local": "Al Musannah, Omã",
+          "detalhe": "Nono título mundial de Scheidt no Laser.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "49erFX",
+          "campeao": "Martine Grael e Kahena Kunze",
+          "local": "Santander, Espanha",
+          "detalhe": "Mundial de Vela da ISAF (atual World Sailing).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Martine Grael",
+              "url": "https://en.wikipedia.org/wiki/Martine_Grael"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "windsurfe",
+      "secao": "modalidades",
+      "esporte": "Windsurfe",
+      "competicao": "Mundial da classe olímpica de prancha (regata) e circuito mundial da PWA (ondas e freestyle)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "Nas regatas vale o mundial da prancha olímpica da época (RS:X nos Jogos de 2008 a 2020; hoje iQFOiL). Ondas e freestyle não são olímpicos: nessas disciplinas o título mundial é o do circuito da PWA (Professional Windsurfers Association), o circuito profissional mais antigo do windsurfe, que dá os títulos mundiais com aval da World Sailing.",
+      "nota": "Não foram conferidos os mundiais das pranchas olímpicas anteriores (Windglider, Division II, Lechner, Mistral) nem o slalom e o foil da PWA.",
+      "fontes": [
+        {
+          "titulo": "RS:X World Championships",
+          "url": "https://en.wikipedia.org/wiki/RS:X_World_Championships"
+        },
+        {
+          "titulo": "2008 PWA World Tour - Season Summary",
+          "url": "https://www.sailing.org/2008/11/04/2008-pwa-world-tour-season-summary/"
+        },
+        {
+          "titulo": "PWA interview: \"Shaping the Champion\" - Marcilio Browne on his career and material development",
+          "url": "https://www.surf-magazin.de/en/windsurfing/scene-and-events/pwa-interview-shaping-the-champion-marcilio-browne-on-his-career-and-material-development/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Ondas (PWA)",
+          "campeao": "Kauli Seadi",
+          "local": "Sylt, Alemanha",
+          "detalhe": "Título garantido na etapa de Sylt, última do ano.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "NIK BAKER AND ROBBY SWIFT 2nd AND 3rd IN WORLD",
+              "url": "https://boards.co.uk/news/1501-nik-baker-and-robby-swift-2nd-and-3rd-in-world.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Freestyle (PWA)",
+          "campeao": "Marcilio Browne",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Marcilio Browne retires from Freestyle",
+              "url": "https://www.continentseven.com/marcilio-browne-retires-from-freestyle/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Ondas (PWA)",
+          "campeao": "Kauli Seadi",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "SEADI Off To A Flier As PWA Season Kicks Off",
+              "url": "https://www.sailing.org/2008/03/10/seadi-off-to-a-flier-as-pwa-season-kicks-off"
+            }
+          ],
+          "nota": "A fonte o chama de campeão mundial de 2007; o resumo de 2008 da PWA confirma que ele chegou a três títulos de ondas."
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "RS:X",
+          "campeao": "Bimba (Ricardo Santos)",
+          "local": "Cascais, Portugal",
+          "detalhe": "Mundial de Vela da ISAF.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Ondas (PWA)",
+          "campeao": "Kauli Seadi",
+          "local": "Sylt, Alemanha",
+          "detalhe": "Terceiro título mundial de ondas.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Ondas (PWA)",
+          "campeao": "Marcilio Browne",
+          "local": "Maui, Havaí (EUA)",
+          "detalhe": "Título decidido no Aloha Classic.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brawzinho – On Top of the World",
+              "url": "https://www.windsurf.co.uk/featured/marcilio-browne-on-top-of-the-world/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Ondas (PWA)",
+          "campeao": "Marcilio Browne",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Marcilio Browne is the new 2022 PWA Wave World Champion",
+              "url": "https://www.continentseven.com/marcilio-browne-is-the-new-2022-pwa-wave-world-champion/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Ondas (PWA)",
+          "campeao": "Marcilio Browne",
+          "local": "Maui, Havaí (EUA)",
+          "detalhe": "Título garantido no Aloha Classic.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Aloha Classic: Marcilio Browne is world champion, Antoine Martin wins the event",
+              "url": "https://www.surf-magazin.de/en/windsurfing/scene-and-events/aloha-classic-marcilio-browne-is-world-champion-antoine-martin-wins-the-event/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Ondas (PWA)",
+          "campeao": "Marcilio Browne",
+          "local": "",
+          "detalhe": "Quarto título mundial de ondas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "PWA World Cup: These are the 2024 World Champions - Wave, Freestyle, Slalom X and Foil",
+              "url": "https://www.surf-magazin.de/en/windsurfing/scene-and-events/pwa-world-cup-these-are-the-2024-world-champions-wave-freestyle-slalom-x-and-foil/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "kitesurfe",
+      "secao": "modalidades",
+      "esporte": "Kitesurfe",
+      "competicao": "Circuito mundial profissional (WKL, depois GKA Kite World Tour)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "Freestyle, ondas (kite-surf) e big air não são olímpicos; nelas o título mundial é o do circuito profissional: a World Kiteboarding League, criada em 2016, e, desde 2018, o GKA Kite World Tour, com aval da World Sailing. A Fórmula Kite, classe olímpica, não teve campeão brasileiro nos resultados consultados.",
+      "nota": "Faltam confirmar os títulos anteriores a 2016, da era PKRA (há indicação de títulos de Bruna Kajiya em 2009 e de Carlos Mário em 2015, este de circuito não identificado). Mikaili Sol competiu pelos EUA em 2023; esse título está na lista de fora.",
+      "fontes": [
+        {
+          "titulo": "Bruna Kajiya",
+          "url": "https://en.wikipedia.org/wiki/Bruna_Kajiya"
+        },
+        {
+          "titulo": "Mikaili Sol",
+          "url": "https://en.wikipedia.org/wiki/Mikaili_Sol"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Bruna Kajiya",
+          "local": "",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "A Wikipédia atribui o título à WKL, que só existiu a partir de 2016; em 2009 o circuito era o PKRA. A contagem de sete títulos de 2026 bate com este ano."
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Freestyle",
+          "campeao": "Carlos Mário (Bebê)",
+          "local": "",
+          "detalhe": "Primeira temporada da World Kiteboarding League.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Carlos Mario – World Champion 2016",
+              "url": "https://iksurfmag.com/kitesurfing-news/2016/12/carlos-mario-world-champion-2016"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Bruna Kajiya",
+          "local": "",
+          "detalhe": "World Kiteboarding League.",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Só a Wikipédia lista este título; a contagem de 2017 (terceiro título) é coerente com ele."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Freestyle",
+          "campeao": "Carlos Mário (Bebê)",
+          "local": "Cumbuco, Brasil",
+          "detalhe": "World Kiteboarding League; segundo título.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Congratulations To The 2017 WKL World Champions!",
+              "url": "https://www.iksurfmag.com/?p=50957"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Bruna Kajiya",
+          "local": "Cumbuco, Brasil",
+          "detalhe": "World Kiteboarding League; terceiro título.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Congratulations To The 2017 WKL World Champions!",
+              "url": "https://www.iksurfmag.com/?p=50957"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Big air",
+          "campeao": "Mikaili Sol",
+          "local": "",
+          "detalhe": "Air Games da GKA.",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Só a Wikipédia registra o título, sem dizer por qual país ela competia."
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Freestyle",
+          "campeao": "Carlos Mário (Bebê)",
+          "local": "Cumbuco, Brasil",
+          "detalhe": "World Kiteboarding Championships, com aval da GKA e da World Sailing.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WKC Cumbuco – The Finals",
+              "url": "https://gkakiteworldtour.com/?p=7487"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Mikaili Sol",
+          "local": "Cumbuco, Brasil",
+          "detalhe": "World Kiteboarding Championships, com aval da GKA e da World Sailing; campeã aos 14 anos.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WKC Cumbuco – The Finals",
+              "url": "https://gkakiteworldtour.com/?p=7487"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Mikaili Sol",
+          "local": "Brasil",
+          "detalhe": "Circuito GKA; título garantido na última etapa.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Sol shines to take top step in Brazil as well as the GKA Freestyle Title",
+              "url": "https://www.sailing.org/2019/11/25/sol-shines-to-take-top-step-in-brazil-as-well-as-the-gka-freestyle-title/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Mikaili Sol",
+          "local": "Cumbuco, Brasil",
+          "detalhe": "Circuito GKA.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Big air",
+          "campeao": "Mikaili Sol",
+          "local": "Tarifa, Espanha",
+          "detalhe": "Mundial de Big Air da GKA (twin-tip); venceu Zara Hoogenraad na final.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Multiple World Champions Mika and Airton Claim Victory Once Again!",
+              "url": "https://gkakiteworldtour.com/multiple-world-champions-mika-and-airton-claim-victory-once-again"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Mikaili Sol",
+          "local": "Taíba, Brasil",
+          "detalhe": "Circuito GKA.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 Freestyle World Champions Crowned in Brazil",
+              "url": "https://www.gkakiteworldtour.com/2022-freestyle-world-champions-crowned-in-brazil"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Freestyle",
+          "campeao": "Carlos Mário (Bebê)",
+          "local": "Fuwairit, Catar",
+          "detalhe": "Circuito GKA.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World champions crowned in Brazilian double",
+              "url": "https://www.gkakiteworldtour.com/world-champions-crowned-in-brazilian-double/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Bruna Kajiya",
+          "local": "Fuwairit, Catar",
+          "detalhe": "Circuito GKA; quarto título.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World champions crowned in Brazilian double",
+              "url": "https://www.gkakiteworldtour.com/world-champions-crowned-in-brazilian-double/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Bruna Kajiya",
+          "local": "Fuwairit, Catar",
+          "detalhe": "Circuito GKA; quinto título, vencendo as três etapas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Win before Brazilian fans 'favourite moment of the year'",
+              "url": "https://www.gkakiteworldtour.com/?p=85760"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Ondas (kite-surf)",
+          "campeao": "Gabriel Benetton",
+          "local": "Ibiraquera, Brasil",
+          "detalhe": "Circuito GKA; título decidido na última etapa.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Benetton lands first title on home waters",
+              "url": "https://www.gkakiteworldtour.com/benetton-lands-first-title-on-home-waters/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Bruna Kajiya",
+          "local": "Taíba, Brasil",
+          "detalhe": "Circuito GKA; sexto título.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Freestyle winners: 'discipline is on the up'",
+              "url": "https://www.gkakiteworldtour.com/?p=87939"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Ondas (kite-surf)",
+          "campeao": "Pedro Matos",
+          "local": "Taíba, Brasil",
+          "detalhe": "Circuito GKA; decidido na semifinal contra Gabriel Benetton.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Taíba Triumph: Local Heroes and New Champions Shine at the GKA Kite-Surf World Cup Finale",
+              "url": "https://www.gkakiteworldtour.com/?p=87584"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Freestyle",
+          "campeao": "Bruna Kajiya",
+          "local": "Ilha do Guajiru, Itarema, Brasil",
+          "detalhe": "Circuito GKA; sétimo título.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasileira é heptacampeã mundial de kite e cearense fica em quarto",
+              "url": "https://diariodonordeste.verdesmares.com.br/jogada/brasileira-e-heptacampea-mundial-de-kite-e-cearense-fica-em-quarto-1.3801020"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "mountain-bike",
+      "secao": "modalidades",
+      "esporte": "Mountain bike",
+      "competicao": "Campeonato Mundial de Mountain Bike (UCI)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Campeonato Mundial da União Ciclística Internacional (UCI) é o topo de cada disciplina do ciclismo; o mundial de maratona (XCM) é disputado desde 2003.",
+      "nota": "As buscas não mostraram outros títulos mundiais brasileiros no ciclismo, mas as listas das demais disciplinas (estrada, pista, BMX, ciclocross, cross-country olímpico, downhill) não foram conferidas uma a uma.",
+      "fontes": [
+        {
+          "titulo": "UCI Mountain Bike Marathon World Championships",
+          "url": "https://en.wikipedia.org/wiki/UCI_Mountain_Bike_Marathon_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Maratona (XCM)",
+          "campeao": "Henrique Avancini",
+          "local": "Auronzo di Cadore, Itália",
+          "detalhe": "Primeiro brasileiro campeão mundial de maratona.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Maratona (XCM)",
+          "campeao": "Henrique Avancini",
+          "local": "Glasgow, Escócia",
+          "detalhe": "Disputado dentro do primeiro Mundial de Ciclismo da UCI, que reuniu várias disciplinas.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "beach-tennis",
+      "secao": "modalidades",
+      "esporte": "Beach tennis",
+      "competicao": "Campeonato Mundial de Beach Tennis (ITF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Beach Tennis da Federação Internacional de Tênis (ITF), disputado em duplas desde 2009, é o torneio de maior nível da modalidade. As duplas podem juntar atletas de países diferentes.",
+      "nota": "Vários títulos foram ganhos em dupla com atleta estrangeiro; o parceiro e o país dele aparecem ao lado do nome do campeão. A Copa do Mundo da ITF, entre seleções, está na lista de fora.",
+      "fontes": [
+        {
+          "titulo": "Beach tennis",
+          "url": "https://en.wikipedia.org/wiki/Beach_tennis"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Duplas femininas",
+          "campeao": "Joana Cortez e Rafaella Miiller",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Duplas femininas",
+          "campeao": "Rafaella Miiller e Maraike Biglmaier (Alemanha)",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Dupla com atleta de outro país; conta como título da atleta brasileira."
+        },
+        {
+          "ano": 2021,
+          "genero": "X",
+          "prova": "Duplas mistas",
+          "campeao": "André Baran e Rafaella Miiller",
+          "local": "Terracina, Itália",
+          "detalhe": "Final contra Flaminia Daina e Nikita Burmakin: 7–6 e 6–3.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Baran and Miiller retain mixed title in Terracina",
+              "url": "https://www.itftennis.com/en/news-and-media/articles/andre-baran-and-rafaella-miiller-retain-mixed-doubles-title-in-terracina/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "X",
+          "prova": "Duplas mistas",
+          "campeao": "André Baran e Rafaella Miiller",
+          "local": "Terracina, Itália",
+          "detalhe": "Bicampeonato da dupla.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Baran and Miiller retain mixed title in Terracina",
+              "url": "https://www.itftennis.com/en/news-and-media/articles/andre-baran-and-rafaella-miiller-retain-mixed-doubles-title-in-terracina/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Duplas femininas",
+          "campeao": "Rafaella Miiller e Patricia Díaz (Venezuela)",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Dupla com atleta de outro país; conta como título da atleta brasileira."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Duplas femininas",
+          "campeao": "Rafaella Miiller e Patricia Díaz (Venezuela)",
+          "local": "Cesenatico, Itália",
+          "detalhe": "Bicampeonato da dupla.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Dupla com atleta de outro país; conta como título da atleta brasileira."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Duplas masculinas",
+          "campeao": "André Baran e Michele Cappelletti (Itália)",
+          "local": "Cesenatico, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Dupla com atleta de outro país; conta como título do atleta brasileiro."
+        },
+        {
+          "ano": 2025,
+          "genero": "X",
+          "prova": "Duplas mistas",
+          "campeao": "Fabrício Neis e Ninny Valentini (Itália)",
+          "local": "",
+          "detalhe": "Final contra os brasileiros Vitória Marchezini e Leonardo Garrosino.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Dupla com atleta de outro país; conta como título do atleta brasileiro."
+        },
+        {
+          "ano": 2026,
+          "genero": "X",
+          "prova": "Duplas mistas",
+          "campeao": "André Baran e Ninny Valentini (Itália)",
+          "local": "",
+          "detalhe": "Final contra os brasileiros Vitória Marchezini e Fabrício Neis.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Dupla com atleta de outro país; conta como título do atleta brasileiro."
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Jogos Mundiais de Surfe (ISA)",
+      "motivo": "Disputa entre seleções, abaixo do Championship Tour da WSL, que é o topo do surfe."
+    },
+    {
+      "nome": "Prêmios de ondas grandes da WSL (Big Wave Awards)",
+      "motivo": "São prêmios por categoria (maior onda, remada, desempenho), não campeonato. Maya Gabeira dividiu o prêmio de maior onda (XXL) de 2020."
+    },
+    {
+      "nome": "Mundial de Bodyboard da ISA",
+      "motivo": "Disputa entre seleções, abaixo do circuito mundial profissional; o Brasil venceu por equipes em 2012, 2013 e 2015."
+    },
+    {
+      "nome": "Vert na World Cup Skateboarding (antes de 2022)",
+      "motivo": "Circuito privado, sem mundial de federação na época (a World Skate só criou o mundial de vert em 2022). Sandro Dias, o Mineirinho, é apontado como hexacampeão mundial de vert nesse circuito (2003 a 2007 e 2011)."
+    },
+    {
+      "nome": "Mundial de Snipe",
+      "motivo": "Classe que nunca foi olímpica. Brasileiros venceram o mundial aberto pelo menos 13 vezes entre 1961 e 2015, entre eles Axel e Erik Schmidt (três vezes) e Torben Grael (1983, com Lars Grael, e 1987)."
+    },
+    {
+      "nome": "Mundial de Laser de 1991 (Peter Tanscheit)",
+      "motivo": "O Laser ainda não era classe olímpica; estreou nos Jogos de Atlanta 1996."
+    },
+    {
+      "nome": "Mundiais de Star de 2015 e 2018",
+      "motivo": "O Star deixou de ser olímpico depois de 2012. Venceram Lars Grael e Samuel Gonçalves (2015) e Jorge Zarif e Guilherme de Almeida (2018)."
+    },
+    {
+      "nome": "Mundiais de Soling de 1981 e 1983 (Vicente Brun)",
+      "motivo": "Brun venceu em barcos com numeração dos Estados Unidos: em 1981 como timoneiro (com Gastão Brun na tripulação; as fontes divergem sobre a bandeira) e em 1983 como tripulante do americano Robbie Haines."
+    },
+    {
+      "nome": "Volvo Ocean Race 2008–09 (Torben Grael)",
+      "motivo": "Regata de volta ao mundo, não campeonato mundial; Torben comandou o barco sueco Ericsson 4."
+    },
+    {
+      "nome": "Big air da GKA de 2023 (Mikaili Sol)",
+      "motivo": "Nos resultados oficiais de 2023 ela aparece competindo pelos Estados Unidos."
+    },
+    {
+      "nome": "Copa do Mundo de Beach Tennis da ITF",
+      "motivo": "Disputa entre seleções, separada do Campeonato Mundial de duplas. O Brasil venceu em 2013, 2018, 2019 e 2021 e dividiu o título de 2023 com a Itália."
+    },
+    {
+      "nome": "Copa do Mundo de Tênis de Mesa da ITTF",
+      "motivo": "Abaixo do Campeonato Mundial da ITTF. Hugo Calderano venceu em 2025, batendo o chinês Lin Shidong na final; no Mundial de 2025, em Doha, foi prata."
+    },
+    {
+      "nome": "Final da Copa do Mundo de Tiro com Arco (World Archery)",
+      "motivo": "Abaixo do Campeonato Mundial. Marcus D'Almeida venceu em 2023; no Mundial, foi bronze em 2023 (Berlim) e prata em 2025 (Gwangju)."
+    },
+    {
+      "nome": "Tênis: Gustavo Kuerten no Tennis Masters Cup de 2000 e número 1 do mundo",
+      "motivo": "O tênis não tem campeonato mundial. Guga venceu o Tennis Masters Cup de 2000, em Lisboa, batendo Andre Agassi na final, e terminou 2000 como número 1 do ranking da ATP, o primeiro sul-americano a conseguir isso. Também ganhou Roland Garros em 1997, 2000 e 2001."
+    },
+    {
+      "nome": "Tênis: Maria Esther Bueno",
+      "motivo": "O tênis não tem campeonato mundial. Ganhou sete Grand Slams em simples (Wimbledon 1959, 1960 e 1964; US Championships 1959, 1963, 1964 e 1966), 11 em duplas e um em duplas mistas, e foi número 1 do mundo em 1959 e 1960 (o Hall da Fama do tênis também a aponta como número 1 em 1964 e 1966)."
+    },
+    {
+      "nome": "Tênis: Beatriz Haddad Maia",
+      "motivo": "O tênis não tem campeonato mundial. Venceu simples e duplas do WTA Elite Trophy de 2023, foi semifinalista de Roland Garros em 2023, vice nas duplas do Australian Open de 2022 e chegou ao 10º lugar do ranking em simples e em duplas."
+    },
+    {
+      "nome": "Tênis: Grand Slams de duplas",
+      "motivo": "Torneios, não campeonato mundial: títulos de Marcelo Melo e Bruno Soares em duplas e de Luisa Stefani e Rafael Matos em duplas mistas."
+    }
+  ]
+}

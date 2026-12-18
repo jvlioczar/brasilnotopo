@@ -1,0 +1,1954 @@
+{
+  "modalidades": [
+    {
+      "id": "mma-ufc",
+      "secao": "modalidades",
+      "esporte": "MMA",
+      "competicao": "UFC (Ultimate Fighting Championship)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Criado em 1993 e com cinturões por categoria desde 1997, o UFC reúne os melhores lutadores de MMA do mundo e, desde que comprou o rival PRIDE em 2007, é o topo indiscutível do esporte.",
+      "nota": "Lista cada conquista de cinturão linear, por luta ou por promoção de campeão interino a linear (vale a data da promoção); defesas não contam como novos títulos. Interinos que não viraram lineares, torneios dos anos 1990 e o cinturão simbólico BMF estão em fora.",
+      "fontes": [
+        {
+          "titulo": "List of UFC champions",
+          "url": "https://en.wikipedia.org/wiki/List_of_UFC_champions"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Peso-médio",
+          "campeao": "Murilo Bustamante",
+          "local": "Uncasville, EUA",
+          "detalhe": "Venceu Dave Menne por nocaute técnico no 2º round (UFC 35); 1 defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Peso-meio-pesado",
+          "campeao": "Vitor Belfort",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Venceu Randy Couture por nocaute técnico (corte) no 1º round (UFC 46); nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Peso-médio",
+          "campeao": "Anderson Silva",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Venceu Rich Franklin por nocaute técnico (joelhadas) no 1º round (UFC 64); 10 defesas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Peso-meio-pesado",
+          "campeao": "Lyoto Machida",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Venceu Rashad Evans por nocaute no 2º round (UFC 98); 1 defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Peso-meio-pesado",
+          "campeao": "Maurício Shogun (Maurício Rua)",
+          "local": "Montreal, Canadá",
+          "detalhe": "Venceu Lyoto Machida por nocaute no 1º round (UFC 113); nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Peso-pena",
+          "campeao": "José Aldo",
+          "local": "",
+          "detalhe": "Campeão do WEC, foi promovido a primeiro campeão peso-pena do UFC com a fusão das organizações (nov. 2010); 7 defesas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Título por promoção, sem luta."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Peso-pesado",
+          "campeao": "Junior Cigano (Junior dos Santos)",
+          "local": "Anaheim, EUA",
+          "detalhe": "Venceu Cain Velasquez por nocaute no 1º round (UFC on Fox 1); 1 defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Peso-galo",
+          "campeao": "Renan Barão",
+          "local": "",
+          "detalhe": "Interino desde 2012 (venceu Urijah Faber por decisão unânime no UFC 149), foi promovido a campeão linear em janeiro de 2014, quando Dominick Cruz deixou o cinturão; 1 defesa como linear",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Título por promoção de interino a linear."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Peso-leve",
+          "campeao": "Rafael dos Anjos",
+          "local": "Dallas, EUA",
+          "detalhe": "Venceu Anthony Pettis por decisão unânime (UFC 185); 1 defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Peso-pesado",
+          "campeao": "Fabrício Werdum",
+          "local": "Cidade do México, México",
+          "detalhe": "Venceu Cain Velasquez por finalização (guilhotina) no 3º round (UFC 188); nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Era campeão interino desde 2014 (venceu Mark Hunt no UFC 180)."
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Peso-galo",
+          "campeao": "Amanda Nunes",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Venceu Miesha Tate por finalização (mata-leão) no 1º round (UFC 200); 5 defesas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Peso-pena",
+          "campeao": "José Aldo",
+          "local": "",
+          "detalhe": "Campeão interino em julho (venceu Frankie Edgar por decisão unânime no UFC 200), foi promovido a campeão linear em novembro, quando o UFC tirou o cinturão de Conor McGregor; nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Título por promoção de interino a linear."
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Peso-pena",
+          "campeao": "Cris Cyborg",
+          "local": "Anaheim, EUA",
+          "detalhe": "Venceu Tonya Evinger por nocaute técnico no 3º round, pelo cinturão vago (UFC 214); 2 defesas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Peso-pena",
+          "campeao": "Amanda Nunes",
+          "local": "Inglewood, EUA",
+          "detalhe": "Venceu Cris Cyborg por nocaute no 1º round (UFC 232); 2 defesas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Peso-palha",
+          "campeao": "Jéssica Bate-Estaca (Jéssica Andrade)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Venceu Rose Namajunas por nocaute (slam) no 2º round (UFC 237); nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "M",
+          "prova": "Peso-mosca",
+          "campeao": "Deiveson Figueiredo",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "Venceu Joseph Benavidez por finalização (mata-leão) no 1º round, pelo cinturão vago; 2 defesas (uma delas um empate com Brandon Moreno)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Peso-leve",
+          "campeao": "Charles do Bronx (Charles Oliveira)",
+          "local": "Houston, EUA",
+          "detalhe": "Venceu Michael Chandler por nocaute técnico no 2º round, pelo cinturão vago (UFC 262); 1 defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Perdeu o cinturão em 2022 ao não bater o peso para o UFC 274."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Peso-meio-pesado",
+          "campeao": "Glover Teixeira",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "Venceu Jan Błachowicz por finalização (mata-leão) no 2º round (UFC 267); nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Peso-galo",
+          "campeao": "Amanda Nunes",
+          "local": "Dallas, EUA",
+          "detalhe": "Retomou o cinturão ao vencer Julianna Peña por decisão unânime (UFC 277); 1 defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Peso-mosca",
+          "campeao": "Deiveson Figueiredo",
+          "local": "Anaheim, EUA",
+          "detalhe": "Retomou o cinturão ao vencer Brandon Moreno por decisão unânime (UFC 270); nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Peso-médio",
+          "campeao": "Alex Poatan (Alex Pereira)",
+          "local": "Nova York, EUA",
+          "detalhe": "Venceu Israel Adesanya por nocaute técnico no 5º round (UFC 281); nenhuma defesa",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Alex Pereira",
+              "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Peso-meio-pesado",
+          "campeao": "Alex Poatan (Alex Pereira)",
+          "local": "Nova York, EUA",
+          "detalhe": "Venceu Jiří Procházka por nocaute técnico no 2º round, pelo cinturão vago (UFC 295); 3 defesas",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Alex Pereira",
+              "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Peso-mosca",
+          "campeao": "Alexandre Pantoja",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Venceu Brandon Moreno por decisão dividida (UFC 290); 4 defesas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Peso-meio-pesado",
+          "campeao": "Alex Poatan (Alex Pereira)",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Retomou o cinturão ao vencer Magomed Ankalaev por nocaute técnico no 1º round (UFC 320); deixou o título vago em 2026 para subir ao peso-pesado",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Alex Pereira",
+              "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Peso-palha",
+          "campeao": "Mackenzie Dern",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "Venceu Virna Jandiroba por decisão unânime, pelo cinturão vago (UFC 321); 1 defesa",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "UFC 321: Mackenzie Dern é a nova campeã peso-palha e faz história",
+              "url": "https://www.umdoisesportes.com.br/colunas-e-blogs/direto-do-octogono/ufc-321-mackenzie-dern-e-a-nova-campea-peso-palha-e-faz-historia/"
+            },
+            {
+              "titulo": "Mackenzie Dern",
+              "url": "https://en.wikipedia.org/wiki/Mackenzie_Dern"
+            }
+          ],
+          "nota": "Nasceu nos EUA, filha de pai brasileiro, e tem dupla cidadania; a lista de campeões do UFC na Wikipédia a registra pelo Brasil e a imprensa brasileira a conta entre os campeões do país."
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Peso-mosca",
+          "campeao": "Natália Silva",
+          "local": "Salt Lake City, EUA",
+          "detalhe": "Venceu Wang Cong por decisão unânime, pelo cinturão vago (UFC 332); campeã em dezembro de 2026",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "boxe-profissional",
+      "secao": "modalidades",
+      "esporte": "Boxe profissional",
+      "competicao": "Títulos mundiais da WBA, WBC, IBF e WBO",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "No boxe profissional não há um campeonato único: o título mundial é dado pelas quatro entidades principais, WBA (fundada em 1921 como NBA), WBC (1963), IBF (1983) e WBO (1988).",
+      "nota": "Contam só os títulos plenos de cada entidade; o título 'super' da WBA conta quando é o principal da categoria. Interinos, 'regular' secundário, 'silver', 'diamond' e entidades menores (WBF, WIBA, IBO) estão em fora. Patrick Teixeira entra porque o interino da WBO foi promovido a título pleno dias depois.",
+      "fontes": [],
+      "titulos": [
+        {
+          "ano": 1960,
+          "genero": "M",
+          "prova": "Peso-galo (NBA/WBA)",
+          "campeao": "Éder Jofre",
+          "local": "Los Angeles, EUA",
+          "detalhe": "Venceu Eloy Sánchez por nocaute no 6º assalto, pelo título vago da NBA (a futura WBA); depois reconhecido também pela The Ring e pelo WBC; 8 defesas",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Eder Jofre",
+              "url": "https://en.wikipedia.org/wiki/Eder_Jofre"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1973,
+          "genero": "M",
+          "prova": "Peso-pena (WBC)",
+          "campeao": "Éder Jofre",
+          "local": "Brasília, Brasil",
+          "detalhe": "Venceu José Legrá por decisão majoritária; 1 defesa; o WBC retirou o título em 1974",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Eder Jofre",
+              "url": "https://en.wikipedia.org/wiki/Eder_Jofre"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1975,
+          "genero": "M",
+          "prova": "Peso-superwelter (WBC)",
+          "campeao": "Miguel de Oliveira",
+          "local": "Monte Carlo, Mônaco",
+          "detalhe": "Venceu o espanhol José Durán por decisão unânime, pelo título vago; perdeu para Elisha Obed no mesmo ano",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Miguel de Oliveira",
+              "url": "https://en.wikipedia.org/wiki/Miguel_de_Oliveira"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Peso-superpena (WBO)",
+          "campeao": "Popó (Acelino Freitas)",
+          "local": "Le Cannet, França",
+          "detalhe": "Venceu Anatoly Alexandrov por nocaute no 1º assalto; 9 defesas",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Acelino Freitas",
+              "url": "https://en.wikipedia.org/wiki/Acelino_Freitas"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Peso-superpena (WBA)",
+          "campeao": "Popó (Acelino Freitas)",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Venceu Joel Casamayor por decisão unânime e unificou os títulos da WBA e da WBO; 3 defesas",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Acelino Freitas",
+              "url": "https://en.wikipedia.org/wiki/Acelino_Freitas"
+            }
+          ],
+          "nota": "Título 'super' da WBA, o principal da categoria na época."
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Peso-leve (WBO)",
+          "campeao": "Popó (Acelino Freitas)",
+          "local": "Mashantucket, EUA",
+          "detalhe": "Venceu Artur Grigorian por decisão unânime; perdeu para Diego Corrales no mesmo ano",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Acelino Freitas",
+              "url": "https://en.wikipedia.org/wiki/Acelino_Freitas"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Peso-leve (WBO)",
+          "campeao": "Popó (Acelino Freitas)",
+          "local": "Mashantucket, EUA",
+          "detalhe": "Venceu Zahir Raheem por decisão dividida, pelo título vago; perdeu para Juan Díaz em 2007",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Acelino Freitas",
+              "url": "https://en.wikipedia.org/wiki/Acelino_Freitas"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Peso-pena (IBF)",
+          "campeao": "Sertão (Valdemir Pereira)",
+          "local": "Mashantucket, EUA",
+          "detalhe": "Venceu Fahprakorb Rakkiatgym por decisão unânime, pelo título vago; perdeu para Eric Aiken por desclassificação em maio",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Valdemir Pereira",
+              "url": "https://en.wikipedia.org/wiki/Valdemir_Pereira"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Peso-leve (WBO)",
+          "campeao": "Rose Volante",
+          "local": "San Salvador de Jujuy, Argentina",
+          "detalhe": "Venceu Brenda Karen Carabajal por decisão majoritária, pelo título vago; 2 defesas; perdeu para Katie Taylor em 2019",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Rose Volante",
+              "url": "https://en.wikipedia.org/wiki/Rose_Volante"
+            }
+          ],
+          "nota": "Primeira brasileira campeã mundial por uma das quatro entidades principais."
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Peso-superwelter (WBO)",
+          "campeao": "Patrick Teixeira",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Venceu Carlos Adames por decisão unânime pelo título interino (30 de novembro) e foi promovido a campeão pleno dias depois, quando Jaime Munguía deixou o cinturão; perdeu para Brian Castaño em 2021",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Patrick Teixeira",
+              "url": "https://en.wikipedia.org/wiki/Patrick_Teixeira"
+            }
+          ],
+          "nota": "Título por promoção de interino a pleno."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Peso-leve (IBF)",
+          "campeao": "Bia Ferreira",
+          "local": "Liverpool, Inglaterra",
+          "detalhe": "Venceu a argentina Yanina Lescano, luta encerrada no 6º assalto, pelo título vago; 3 defesas até setembro de 2025",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Beatriz Ferreira",
+              "url": "https://en.wikipedia.org/wiki/Beatriz_Ferreira"
+            },
+            {
+              "titulo": "Bia Ferreira nocauteia argentina e vira campeã mundial de boxe",
+              "url": "https://www.lance.com.br/mais-esportes/bia-ferreira-nocauteia-argentina-e-vira-campea-mundial-de-boxe.html"
+            }
+          ],
+          "nota": "As fontes divergem sobre o tipo de encerramento (nocaute técnico ou decisão técnica)."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Peso-superpena (WBC)",
+          "campeao": "Robson Conceição",
+          "local": "Newark, EUA",
+          "detalhe": "Venceu O'Shaquie Foster por decisão dividida; perdeu a revanche em novembro de 2024",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Robson Conceição",
+              "url": "https://en.wikipedia.org/wiki/Robson_Concei%C3%A7%C3%A3o"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "kickboxing",
+      "secao": "modalidades",
+      "esporte": "Kickboxing",
+      "competicao": "Glory (antes, K-1 World Grand Prix)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O K-1 World Grand Prix foi o topo do kickboxing profissional de 1993 a 2010; desde 2012 o Glory reúne os melhores lutadores e é o topo atual. Nenhum brasileiro venceu o GP do K-1 na sua era de topo, então todos os títulos são do Glory.",
+      "nota": "Conta o cinturão pleno do Glory; o interino de Alex Poatan (2019) e os torneios de desafiantes estão em fora. O Mundial amador da WAKO não entrou: não localizei resultados oficiais que confirmem campeões brasileiros (ver fora).",
+      "fontes": [
+        {
+          "titulo": "Glory (kickboxing)",
+          "url": "https://en.wikipedia.org/wiki/Glory_(kickboxing)"
+        },
+        {
+          "titulo": "K-1 World Grand Prix",
+          "url": "https://en.wikipedia.org/wiki/K-1_World_Grand_Prix"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Peso-meio-pesado (até 95 kg)",
+          "campeao": "Saulo Cavalari",
+          "local": "San Jose, EUA",
+          "detalhe": "Venceu Zack Mwekassa por decisão, pelo cinturão vago (Bellator & Glory: Dynamite 1); perdeu para Artem Vakhitov em 2016",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Saulo Cavalari",
+              "url": "https://en.wikipedia.org/wiki/Saulo_Cavalari"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Peso-médio (até 85 kg)",
+          "campeao": "Alex Poatan (Alex Pereira)",
+          "local": "Guangzhou, China",
+          "detalhe": "Venceu Simon Marcus por decisão unânime (Glory 46); 5 defesas",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Alex Pereira",
+              "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Peso-supergalo (até 55 kg)",
+          "campeao": "Jady Menezes",
+          "local": "Denver, EUA",
+          "detalhe": "Venceu Anissa Meksen por decisão dividida (Glory 56); perdeu a revanche três meses depois",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Jady Menezes",
+              "url": "https://en.wikipedia.org/wiki/Jady_Menezes"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Peso-meio-pesado (até 95 kg)",
+          "campeao": "Alex Poatan (Alex Pereira)",
+          "local": "Roterdã, Países Baixos",
+          "detalhe": "Venceu Artem Vakhitov por decisão dividida (Glory 77); perdeu a revanche no mesmo ano",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Alex Pereira",
+              "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
+            }
+          ],
+          "nota": "Era campeão interino da categoria desde 2019 e foi campeão de duas categorias ao mesmo tempo."
+        }
+      ]
+    },
+    {
+      "id": "jiu-jitsu",
+      "secao": "modalidades",
+      "esporte": "Jiu-jitsu brasileiro",
+      "competicao": "Campeonato Mundial de Jiu-Jitsu (IBJJF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "O Mundial da IBJJF, disputado desde 1996 (no Rio de Janeiro até 2006 e na Califórnia desde 2007), é o principal torneio de jiu-jitsu com quimono do mundo.",
+      "nota": "Lista parcial: só os campeões do absoluto (peso aberto) faixa-preta adulto. Os campeões por categoria de peso, centenas de brasileiros, ainda não estão listados. Não houve Mundial em 2020. As fontes não registram absoluto feminino faixa-preta antes de 2007. Campeões estrangeiros do absoluto, não listados: Lana Stefanac (EUA, 2009) e Dominyka Obelenyte (Lituânia, 2015 e 2016).",
+      "fontes": [
+        {
+          "titulo": "World Jiu-Jitsu Championship",
+          "url": "https://en.wikipedia.org/wiki/World_Jiu-Jitsu_Championship"
+        },
+        {
+          "titulo": "Campeonato Mundial de Jiu-Jitsu",
+          "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Jiu-Jitsu"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Amaury Bitetti",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Amaury Bitetti",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Mario Sperry",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Rodrigo Comprido (Rodrigo Medeiros)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Rodrigo Comprido (Rodrigo Medeiros)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Fernando Margarida (Fernando Pontes)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Márcio Pé de Pano (Márcio Cruz)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Márcio Pé de Pano (Márcio Cruz)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Ronaldo Jacaré (Ronaldo Souza)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Ronaldo Jacaré (Ronaldo Souza)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Michelle Nicolini",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Kyra Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Luanna Alzuguir",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Rodolfo Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Bernardo Faria",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Tayane Porfírio",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Nathiely de Jesus",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Nathiely de Jesus",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Fellipe Andrew",
+          "local": "",
+          "detalhe": "Herdou o ouro depois que Felipe Pena, vencedor da final, foi punido por doping",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2021 World Championship standings update",
+              "url": "https://ibjjf.com/news/2021-world-championship-standings-update"
+            }
+          ],
+          "nota": "Os dois são brasileiros."
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Nicholas Meregali",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Victor Hugo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Erich Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Erich Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "Também venceu o superpesado e chegou a 12 títulos mundiais",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship black belt recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Erich Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship black belt recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "grappling-adcc",
+      "secao": "modalidades",
+      "esporte": "Grappling (luta de submissão)",
+      "competicao": "Campeonato Mundial do ADCC",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "O Mundial do ADCC (Abu Dhabi Combat Club), criado em 1998 e disputado a cada dois anos desde 2001, é a principal competição de grappling sem quimono do mundo.",
+      "nota": "Lista parcial: só o absoluto; os campeões por categoria de peso ainda não estão listados. As superlutas estão em fora. Absolutos estrangeiros: Mark Kerr (2000), Dean Lister (2003), Robert Drysdale (2007) e Gordon Ryan (2019); no feminino, Adele Fornarino (2024) e Helena Crevar (2026). Não houve absoluto feminino de 2009 a 2022.",
+      "fontes": [
+        {
+          "titulo": "ADCC Submission Fighting World Championship",
+          "url": "https://en.wikipedia.org/wiki/ADCC_Submission_Fighting_World_Championship"
+        },
+        {
+          "titulo": "ADCC World Championship history: every absolute division champion",
+          "url": "https://www.flograppling.com/articles/16076287-adcc-world-championship-history-every-absolute-division-champion"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Mario Sperry",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Roberto Traven",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Ricardo Arona",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Juliana Borges",
+          "local": "Long Beach, EUA",
+          "detalhe": "Primeiro absoluto feminino da história do ADCC",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Absoluto feminino",
+          "campeao": "Hannette Staack",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Braulio Estima",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "André Galvão",
+          "local": "Nottingham, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Roberto Cyborg (Roberto Abreu)",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Claudio Calasans",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Felipe Pena",
+          "local": "Espoo, Finlândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Yuri Simões",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Kaynan Duarte",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Absoluto masculino",
+          "campeao": "Felipe Pena",
+          "local": "Cracóvia, Polônia",
+          "detalhe": "Primeiro bicampeão do absoluto na história do ADCC",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "formula-1",
+      "secao": "modalidades",
+      "esporte": "Automobilismo (Fórmula 1)",
+      "competicao": "Campeonato Mundial de Fórmula 1 da FIA",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Pilotos da FIA, disputado desde 1950, é a categoria máxima do automobilismo.",
+      "nota": "Nenhuma equipe brasileira venceu o Mundial de Construtores.",
+      "fontes": [
+        {
+          "titulo": "List of Formula One World Drivers' Champions",
+          "url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1972,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Emerson Fittipaldi",
+          "local": "",
+          "detalhe": "Lotus-Ford; 5 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1974,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Emerson Fittipaldi",
+          "local": "",
+          "detalhe": "McLaren-Ford; 3 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1981,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Nelson Piquet",
+          "local": "",
+          "detalhe": "Brabham-Ford; 3 vitórias, 1 ponto à frente do segundo colocado",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1983,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Nelson Piquet",
+          "local": "",
+          "detalhe": "Brabham-BMW; 3 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1987,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Nelson Piquet",
+          "local": "",
+          "detalhe": "Williams-Honda; 3 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1988,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Ayrton Senna",
+          "local": "",
+          "detalhe": "McLaren-Honda; 8 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1990,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Ayrton Senna",
+          "local": "",
+          "detalhe": "McLaren-Honda; 6 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1991,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Ayrton Senna",
+          "local": "",
+          "detalhe": "McLaren-Honda; 7 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "formula-e",
+      "secao": "modalidades",
+      "esporte": "Automobilismo (Fórmula E)",
+      "competicao": "Campeonato de Fórmula E da FIA (Mundial desde 2020–21)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Criada em 2014 pela FIA como o campeonato de monopostos elétricos, a Fórmula E é o topo dessa disciplina desde a primeira temporada; virou oficialmente Campeonato Mundial em 2020–21, sem mudar de formato. Os dois títulos brasileiros são anteriores ao nome de Mundial e entram porque a série já era o nível máximo da disciplina; se o critério exigir o nome 'Mundial', os dois saem.",
+      "nota": "Desde 2020–21 nenhum brasileiro foi campeão.",
+      "fontes": [
+        {
+          "titulo": "Formula E",
+          "url": "https://en.wikipedia.org/wiki/Formula_E"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Nelsinho Piquet (Nelson Piquet Jr.)",
+          "local": "",
+          "detalhe": "Temporada 2014–15, a primeira da categoria; China Racing; 1 ponto à frente de Sébastien Buemi",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2014–15 Formula E Championship",
+              "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Formula_E_Championship"
+            }
+          ],
+          "nota": "Antes do status de Campeonato Mundial."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Pilotos",
+          "campeao": "Lucas di Grassi",
+          "local": "",
+          "detalhe": "Temporada 2016–17; ABT Schaeffler Audi Sport; 24 pontos à frente de Sébastien Buemi, título decidido em Montreal",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016–17 Formula E Championship",
+              "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Formula_E_Championship"
+            }
+          ],
+          "nota": "Antes do status de Campeonato Mundial."
+        }
+      ]
+    },
+    {
+      "id": "endurance",
+      "secao": "modalidades",
+      "esporte": "Automobilismo (endurance)",
+      "competicao": "Mundial de Esporte-Protótipos e Mundial de Endurance da FIA (WEC)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial de Esporte-Protótipos da FIA (World Sportscar Championship, até 1992) foi o topo das corridas de longa duração; o Mundial de Endurance da FIA (WEC) retomou o campeonato em 2012. Conta o título de pilotos da classe principal.",
+      "nota": "Nenhum brasileiro foi campeão de pilotos da classe principal do WEC (2012–2026); os troféus de classes secundárias estão em fora.",
+      "fontes": [
+        {
+          "titulo": "World Sportscar Championship",
+          "url": "https://en.wikipedia.org/wiki/World_Sportscar_Championship"
+        },
+        {
+          "titulo": "List of FIA World Endurance champions",
+          "url": "https://en.wikipedia.org/wiki/List_of_FIA_World_Endurance_champions"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1987,
+          "genero": "M",
+          "prova": "Pilotos (classe C1)",
+          "campeao": "Raul Boesel",
+          "local": "",
+          "detalhe": "Silk Cut Jaguar (Jaguar XJR-8); 5 vitórias na temporada",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Raul Boesel",
+              "url": "https://en.wikipedia.org/wiki/Raul_Boesel"
+            }
+          ],
+          "nota": "Em 1987 o campeonato se chamava World Sports-Prototype Championship."
+        }
+      ]
+    },
+    {
+      "id": "kart",
+      "secao": "modalidades",
+      "esporte": "Kart",
+      "competicao": "Campeonato Mundial de Kart da CIK-FIA (classe principal)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Mundial de Kart da CIK-FIA, disputado desde 1964, é o topo do kartismo; conta a classe sênior principal de cada época (Fórmula K nos anos 1980, OK desde 2016).",
+      "nota": "Títulos em classes secundárias (Fórmula A) estão em fora.",
+      "fontes": [
+        {
+          "titulo": "Karting World Championship",
+          "url": "https://en.wikipedia.org/wiki/Karting_World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1986,
+          "genero": "M",
+          "prova": "Fórmula K (135 cc)",
+          "campeao": "Guga Ribas (Augusto Ribas)",
+          "local": "Jacksonville, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "OK",
+          "campeao": "Matheus Morgatto",
+          "local": "Sarno, Itália",
+          "detalhe": "Chassi KR com motor IAME; Tuukka Taponen foi vice",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "FIA Karting - Brazilian Morgatto and Thailand's Tarnvanichkul crowned World Champions",
+              "url": "https://fia.com/node/43704"
+            }
+          ],
+          "nota": "Primeiro título mundial brasileiro no kart em 24 anos."
+        }
+      ]
+    },
+    {
+      "id": "rali-raid",
+      "secao": "modalidades",
+      "esporte": "Rali cross-country (rally-raid)",
+      "competicao": "Campeonato Mundial de Rally-Raid (W2RC) da FIA",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Criado em 2022 pela FIA (carros) e pela FIM (motos), o W2RC é o campeonato mundial do rali cross-country, com o Dakar como etapa; conta o título de pilotos de carros da classe principal (Ultimate).",
+      "nota": "Nenhum brasileiro venceu o título de motos.",
+      "fontes": [
+        {
+          "titulo": "Lucas Moraes takes W2RC Drivers' Championship title after Nasser Saleh Al-Attiyah incurs late time penalty in Morocco",
+          "url": "https://api.fia.com/news/lucas-moraes-takes-w2rc-drivers-championship-title-after-nasser-saleh-al-attiyah-incurs-late"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Pilotos (carros, classe Ultimate)",
+          "campeao": "Lucas Moraes",
+          "local": "",
+          "detalhe": "Toyota Gazoo Racing (Hilux), com o navegador Armand Monleón; título decidido no Rali do Marrocos, última etapa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Primeiro título mundial da FIA para um brasileiro desde Ayrton Senna."
+        }
+      ]
+    },
+    {
+      "id": "fisiculturismo",
+      "secao": "modalidades",
+      "familia": "outras",
+      "categoria": "individual",
+      "esporte": "Fisiculturismo",
+      "competicao": "Olympia (IFBB Pro League)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Olympia, disputado desde 1965 (Mr. Olympia) e hoje organizado pela IFBB Pro League, reúne só os profissionais classificados na temporada e dá o título máximo de cada categoria. É o topo do fisiculturismo profissional; o Arnold Classic vem logo abaixo.",
+      "nota": "No fisiculturismo profissional não há seleção: vale o país com que o atleta aparece nas listas oficiais do Olympia. Por isso ficam fora Nathalia Melo (Bikini, 2012) e Angelica Teixeira (Bikini, 2017 e 2018), nascidas no Brasil mas inscritas pelos Estados Unidos, assim como Natalia Coelho (Women's Physique, 2022, 2025 e 2026). Nenhum atleta pelo Brasil venceu Mr. Olympia, 212, Men's Physique, Ms. Olympia, Figure, Fitness, Fit Model ou a categoria em cadeira de rodas.",
+      "fontes": [
+        {
+          "titulo": "Ms. Olympia",
+          "url": "https://en.wikipedia.org/wiki/Ms._Olympia"
+        },
+        {
+          "titulo": "All Olympia Winners by Division",
+          "url": "https://fitnessvolt.com/bodybuilding/olympia-winners/"
+        },
+        {
+          "titulo": "Women's Wellness Olympia Winners – Complete History",
+          "url": "https://fitnessvolt.com/bodybuilding/olympia-winners/womens-wellness-olympia-winners/"
+        },
+        {
+          "titulo": "Women's Physique Olympia Winners – Complete History",
+          "url": "https://fitnessvolt.com/bodybuilding/olympia-winners/womens-physique-olympia-winners/"
+        },
+        {
+          "titulo": "Women's Bikini Olympia Winners – Complete History",
+          "url": "https://fitnessvolt.com/bodybuilding/olympia-winners/womens-bikini-olympia-winners/"
+        },
+        {
+          "titulo": "WOMEN'S PHYSIQUE | Mr. Olympia 2016 (arquivo)",
+          "url": "https://web.archive.org/web/20160820045353/http://mrolympia.com/2016/womens-physique"
+        },
+        {
+          "titulo": "Bikini Olympia | Olympia Weekend (arquivo de 2019)",
+          "url": "https://web.archive.org/web/20190806160652/https://mrolympia.com/bikini-olympia"
+        },
+        {
+          "titulo": "Wellness Olympia | Olympia Weekend (arquivo de 2024)",
+          "url": "https://web.archive.org/web/20240919205735/https://mrolympia.com/content/wellness-olympia"
+        },
+        {
+          "titulo": "2025 Joe Weider's OLYMPIA Fitness & Performance Weekend - IFBB Pro",
+          "url": "https://www.ifbbpro.com/competition/2025-joe-weiders-olympia-fitness-performance-weekend/"
+        },
+        {
+          "titulo": "2026 Joe Weider's OLYMPIA Fitness & Performance Weekend - IFBB Pro",
+          "url": "https://www.ifbbpro.com/competition/2026-joe-weiders-olympia-fitness-performance-weekend/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Women's Physique",
+          "campeao": "Juliana Malacarne",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Primeiro título do Brasil no Olympia",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Women's Physique",
+          "campeao": "Juliana Malacarne",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Women's Physique",
+          "campeao": "Juliana Malacarne",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Women's Physique",
+          "campeao": "Juliana Malacarne",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Bikini",
+          "campeao": "Elisa Pecini",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Wellness",
+          "campeao": "Francielle Mattos",
+          "local": "Orlando, EUA",
+          "detalhe": "Primeira edição da categoria no Olympia; pódio todo brasileiro, com Angela Borges e Isabelle Nunes",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Wellness",
+          "campeao": "Francielle Mattos",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Vice: Isabelle Nunes",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Wellness",
+          "campeao": "Francielle Mattos",
+          "local": "Orlando, EUA",
+          "detalhe": "Vice: Isabelle Nunes",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Wellness",
+          "campeao": "Isabelle Nunes",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Pódio todo brasileiro, com Francielle Mattos e Eduarda Bezerra",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Classic Physique",
+          "campeao": "Ramon Dino (Ramon Rocha Queiroz)",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Primeiro título masculino do Brasil no Olympia; vice: Mike Sommerfeld (Alemanha)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 Joe Weider's OLYMPIA Fitness & Performance Weekend - IFBB Pro",
+              "url": "https://www.ifbbpro.com/competition/2025-joe-weiders-olympia-fitness-performance-weekend/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Wellness",
+          "campeao": "Eduarda Bezerra",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Vice: Isabelle Nunes",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 Joe Weider's OLYMPIA Fitness & Performance Weekend - IFBB Pro",
+              "url": "https://www.ifbbpro.com/competition/2025-joe-weiders-olympia-fitness-performance-weekend/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Wellness",
+          "campeao": "Eduarda Bezerra",
+          "local": "Las Vegas, EUA",
+          "detalhe": "Vice: Isabelle Nunes",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 Joe Weider's OLYMPIA Fitness & Performance Weekend - IFBB Pro",
+              "url": "https://www.ifbbpro.com/competition/2026-joe-weiders-olympia-fitness-performance-weekend/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "secao": "modalidades",
+      "esporte": "Bridge",
+      "competicao": "Bermuda Bowl (Campeonato Mundial de Equipes da WBF)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Bermuda Bowl, disputada desde 1950 e hoje organizada pela Federação Mundial de Bridge (WBF), é o campeonato mundial de equipes nacionais e o título de maior prestígio do bridge.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Bermuda Bowl",
+          "url": "https://en.wikipedia.org/wiki/Bermuda_Bowl"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1989,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Perth, Austrália",
+          "detalhe": "Venceu os EUA na final; equipe: Gabriel Chagas, Marcelo Branco, Pedro Paulo Branco, Roberto Mello, Carlos Camacho e Ricardo Janz",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Gabriel Chagas",
+              "url": "https://en.wikipedia.org/wiki/Gabriel_Chagas"
+            }
+          ],
+          "nota": "Competição aberta; a equipe brasileira era toda masculina."
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "UFC: cinturões interinos",
+      "motivo": "Interino não conta como título. Entram só os que viraram lineares (Renan Barão em 2014, José Aldo em 2016) ou os que depois venceram a luta pelo cinturão linear (Fabrício Werdum, interino em 2014 e linear em 2015). Fica fora Antônio Rodrigo Minotauro Nogueira, campeão interino dos pesados em 2008 (venceu Tim Sylvia), que perdeu para Frank Mir antes de disputar o cinturão linear."
+    },
+    {
+      "nome": "UFC: torneios dos anos 1990",
+      "motivo": "Antes dos cinturões por categoria, o UFC era decidido em torneios de uma noite: Royce Gracie venceu o UFC 1, o UFC 2 e o UFC 4; Marco Ruas, o UFC 7; Vitor Belfort, o torneio dos pesados do UFC 12. São vitórias em torneios, não títulos de campeão."
+    },
+    {
+      "nome": "UFC: cinturão BMF",
+      "motivo": "Cinturão simbólico, sem categoria nem ranking. Charles do Bronx (março de 2026) e Diego Lopes (dezembro de 2026) o conquistaram."
+    },
+    {
+      "nome": "PRIDE Fighting Championships (Japão, 1997–2007)",
+      "motivo": "Rival do UFC e para muitos o topo do MMA no início dos anos 2000, mas o site usa uma competição por modalidade (o UFC, que comprou o PRIDE em 2007). Brasileiros: Antônio Rodrigo Minotauro Nogueira foi o primeiro campeão dos pesados (2001); Wanderlei Silva foi campeão dos médios de 2001 a 2007 e venceu o Grand Prix dos médios de 2003; Maurício Shogun venceu o Grand Prix dos médios de 2005."
+    },
+    {
+      "nome": "MMA: outras organizações (WEC, Strikeforce, Bellator, ONE, PFL)",
+      "motivo": "Abaixo do UFC. Exemplos: José Aldo foi campeão do WEC antes da fusão com o UFC; Patrício Pitbull foi campeão do Bellator."
+    },
+    {
+      "nome": "Boxe: interinos, cinturões 'silver' e entidades menores",
+      "motivo": "Só contam os títulos plenos de WBA, WBC, IBF e WBO. Ficam fora, por exemplo, Adilson Maguila Rodrigues (campeão da WBF, entidade menor), Rosilete dos Santos (WIBA) e Adriana Araújo (cinturão 'silver' do WBC)."
+    },
+    {
+      "nome": "K-1 World Grand Prix",
+      "motivo": "Topo do kickboxing de 1993 a 2010, mas nenhum brasileiro venceu nessa era: Francisco Filho foi vice em 2001 e Glaube Feitosa, em 2005. Ariel Machado venceu o GP de 2024, já com o K-1 relançado e abaixo do Glory."
+    },
+    {
+      "nome": "Glory: interino e torneios de desafiantes",
+      "motivo": "Alex Poatan foi campeão interino dos meio-pesados em 2019 (o pleno veio em 2021 e está listado). Os torneios de desafiantes vencidos por Alex Poatan (médios, 2014), Saulo Cavalari (meio-pesados, 2014) e Ariel Machado (meio-pesados, 2017) davam direito a disputar o cinturão, não eram títulos."
+    },
+    {
+      "nome": "Kickboxing: Mundial da WAKO e outras entidades",
+      "motivo": "O Mundial da WAKO (amador) não entrou: não localizei resultados oficiais que confirmem campeões brasileiros. Títulos de entidades paralelas ou de eventos (WGP Kickboxing, cinturão interino WAKO PRO, ICO e outras) ficam fora, como o tetracampeonato de Kelson Barbosa pela ICO (2025)."
+    },
+    {
+      "nome": "Jiu-jitsu: categorias de peso e outros mundiais",
+      "motivo": "Os campeões mundiais por peso da IBJJF (centenas de brasileiros) ainda não foram listados. Mundiais de outras entidades (como a CBJJE) e o Mundial sem quimono da IBJJF ficam fora."
+    },
+    {
+      "nome": "ADCC: superlutas",
+      "motivo": "Lutas casadas, fora do torneio. Brasileiros vencedores: Mario Sperry (1999 e 2000), Ricardo Arona (2003), Roger Gracie (2007), Ronaldo Jacaré (2009), Braulio Estima (2011), André Galvão (2013, 2015, 2017 e 2019) e Yuri Simões (2026)."
+    },
+    {
+      "nome": "Fórmula 2 e Fórmula 3 da FIA",
+      "motivo": "Categorias de acesso à Fórmula 1. Gabriel Bortoleto foi campeão da F3 (2023) e da F2 (2024)."
+    },
+    {
+      "nome": "Fórmula Indy (CART, IRL, IndyCar) e 500 Milhas de Indianápolis",
+      "motivo": "Campeonato nacional dos EUA, não mundial. Campeões brasileiros: Emerson Fittipaldi (CART, 1989), Gil de Ferran (CART, 2000 e 2001), Cristiano da Matta (CART, 2002) e Tony Kanaan (IRL, 2004). Vencedores das 500 Milhas: Emerson Fittipaldi (1989 e 1993), Hélio Castroneves (2001, 2002, 2009 e 2021), Gil de Ferran (2003) e Tony Kanaan (2013)."
+    },
+    {
+      "nome": "NASCAR",
+      "motivo": "Campeonato nacional dos EUA; nenhum brasileiro foi campeão da divisão principal."
+    },
+    {
+      "nome": "Rali Dakar e 24 Horas de Le Mans",
+      "motivo": "Provas isoladas, não campeonatos; contam pontos para o Mundial de Rally-Raid e para o Mundial de Endurance, que estão listados."
+    },
+    {
+      "nome": "Copa do Mundo de GT da FIA (Macau)",
+      "motivo": "Corrida única, não campeonato. Augusto Farfus venceu em 2018."
+    },
+    {
+      "nome": "WEC: classes secundárias",
+      "motivo": "Troféus de LMP2 e de GT não são o título de pilotos da classe principal. Bruno Senna (2017) e André Negrão (2018–19) venceram o troféu de pilotos da LMP2."
+    },
+    {
+      "nome": "Kart: classes secundárias",
+      "motivo": "Gastão Fráguas (1995) e Ruben Carrapatoso (1998) foram campeões mundiais na Fórmula A, classe sênior secundária da época. Ayrton Senna foi vice-campeão mundial em 1979 e 1980."
+    },
+    {
+      "nome": "MotoE",
+      "motivo": "Classe elétrica disputada junto ao MotoGP, abaixo da categoria principal. Eric Granado foi vice-campeão em 2022."
+    },
+    {
+      "nome": "Mundiais de motor sem campeão brasileiro na classe principal",
+      "motivo": "WRC, Mundial de Rallycross, WTCC/WTCR, MotoGP, WorldSBK, Mundial de Motocross (MXGP), Mundial de Enduro e Fórmula 1 Motonáutica (UIM): nenhum brasileiro foi campeão de pilotos na classe principal."
+    },
+    {
+      "nome": "Bridge: outros mundiais",
+      "motivo": "Abaixo da Bermuda Bowl ou de outro formato: o Brasil venceu a Olimpíada Mundial de Equipes (1976, Monte Carlo); Gabriel Chagas venceu o Mundial de Pares Livres (1990, Genebra) e o Mundial Transnacional de Equipes (2001, Paris), este com equipes de vários países."
+    },
+    {
+      "nome": "Natalia Coelho, Women's Physique Olympia (2022, 2025 e 2026)",
+      "motivo": "Tem cidadania brasileira e americana, nasceu em Nova York e cresceu no Rio, mas compete pelos Estados Unidos nos resultados oficiais do Olympia; pelo critério do site, conta só quem compete pelo Brasil."
+    }
+  ]
+}

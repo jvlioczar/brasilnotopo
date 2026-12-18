@@ -1,0 +1,314 @@
+{
+  "modalidades": [
+    {
+      "id": "miss-mundo",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Miss Mundo",
+      "competicao": "Miss World Organization",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "👑",
+      "porque": "Criado em 1951, em Londres, por Eric Morley, o Miss Mundo é o mais antigo concurso internacional de beleza ainda em atividade e um dos quatro grandes concursos femininos, ao lado de Miss Universo, Miss Internacional e Miss Terra. É organizado pela Miss World Organization, com sede em Londres.",
+      "nota": "Até a 73ª edição, em Nha Trang, Vietnã, em 5 de setembro de 2026, vencida por Joheirry Mola, da República Dominicana. Não houve edições de 2020, 2022 e 2024 (as de 2021 e 2023 foram realizadas em março do ano seguinte). O Brasil tem um título.",
+      "fontes": [
+        {"titulo": "List of Miss World titleholders – Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_Miss_World_titleholders"},
+        {"titulo": "Miss World 2026 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_World_2026"}
+      ],
+      "titulos": [
+        {
+          "ano": 1971,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Lúcia Petterle",
+          "local": "Londres, Reino Unido",
+          "detalhe": "21ª edição, em 10 de novembro, no Royal Albert Hall, entre 56 candidatas. Carioca, estudante de medicina, foi a primeira brasileira Miss Mundo. A segunda colocada foi Marilyn Ward, do Reino Unido.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Miss World 1971 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_World_1971"},
+            {"titulo": "Lúcia Petterle – Wikipedia", "url": "https://en.wikipedia.org/wiki/L%C3%BAcia_Petterle"}
+          ],
+          "nota": "Recusou-se a assinar o contrato com a organização para não perder o último ano da faculdade e, por isso, perdeu o direito de usar o título em publicidade, mas continuou Miss Mundo."
+        }
+      ]
+    },
+    {
+      "id": "miss-internacional",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Miss Internacional",
+      "competicao": "International Culture Association",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "👑",
+      "porque": "Criado em 1960, em Long Beach, nos Estados Unidos, o Miss Internacional é um dos quatro grandes concursos de beleza femininos, ao lado de Miss Universo, Miss Mundo e Miss Terra. É organizado pela International Culture Association, de Tóquio, e acontece quase sempre no Japão desde 1968.",
+      "nota": "Até a 64ª edição, em Tóquio, Japão, em 25 de novembro de 2026, vencida por Elizaveta Kuznetsova, da Moldávia. Não houve concurso em 1966, 2020 e 2021. O Brasil tem um título.",
+      "fontes": [
+        {"titulo": "List of Miss International titleholders – Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_Miss_International_titleholders"},
+        {"titulo": "History of Miss International", "url": "https://www.miss-international.org/en/history/past-winners.php"}
+      ],
+      "titulos": [
+        {
+          "ano": 1968,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Maria da Glória Carvalho",
+          "local": "Tóquio, Japão",
+          "detalhe": "8ª edição, em 9 de outubro, no Nippon Budokan. Carioca, foi Miss Guanabara e terceira colocada no Miss Brasil 1968, posição que dava a vaga no Miss Internacional. A segunda colocada foi Annika Hemminge, da Suécia.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Maria da Glória Carvalho – Wikipédia", "url": "https://pt.wikipedia.org/wiki/Maria_da_Gl%C3%B3ria_Carvalho"}
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "miss-terra",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Miss Terra",
+      "competicao": "Carousel Productions",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "👑",
+      "porque": "Criado em 2001, nas Filipinas, pela Carousel Productions, o Miss Terra é um dos quatro grandes concursos de beleza femininos, ao lado de Miss Universo, Miss Mundo e Miss Internacional, e tem como tema a defesa do meio ambiente. Até 2009, as candidatas que recebiam os títulos de Ar, Água e Fogo eram a segunda, a terceira e a quarta colocadas.",
+      "nota": "Até a 26ª edição, em Manila, Filipinas, em 16 de dezembro de 2026, vencida por Helena Ristevski, da Austrália. O Brasil tem dois títulos.",
+      "fontes": [
+        {"titulo": "Titleholder – Miss Earth", "url": "https://www.missearth.tv/miss-earth-titleholders/"},
+        {"titulo": "List of Miss Earth titleholders – Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_Miss_Earth_titleholders"}
+      ],
+      "titulos": [
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Priscilla Meirelles",
+          "local": "Quezon City, Filipinas",
+          "detalhe": "4ª edição, em 24 de outubro, no teatro da Universidade das Filipinas, entre 61 candidatas. De Belém, no Pará, foi a primeira brasileira Miss Terra. A segunda colocada, como Miss Terra Ar, foi Murielle Celimene, da Martinica.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Miss Earth 2004 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_Earth_2004"}
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Larissa Ramos",
+          "local": "Boracay, Filipinas",
+          "detalhe": "9ª edição, em 22 de novembro, no Boracay Ecovillage Resort and Convention Center, entre 80 candidatas. De Manaus. A segunda colocada, como Miss Terra Ar, foi Sandra Seifert, das Filipinas.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Miss Earth 2009 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_Earth_2009"}
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "miss-grand-internacional",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Miss Grand Internacional",
+      "competicao": "Miss Grand International (MGI)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "👑",
+      "porque": "Criado em 2013, em Bangkok, na Tailândia, por Nawat Itsaragrisil, o Miss Grand Internacional reúne representantes de dezenas de países com o lema de paz “Stop the War and Violence”. É um dos concursos internacionais femininos mais novos e de maior porte, contado aqui ao lado dos quatro grandes (Miss Universo, Miss Mundo, Miss Internacional e Miss Terra).",
+      "nota": "Até a 14ª edição, em Bangkok, Tailândia, em 10 de outubro de 2026, vencida por Jihan Dimack, da Tanzânia. O Brasil tem um título.",
+      "fontes": [
+        {"titulo": "Miss Grand International – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_Grand_International"}
+      ],
+      "titulos": [
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Isabella Menin",
+          "local": "Bogor, Indonésia",
+          "detalhe": "10ª edição, em 25 de outubro, no Sentul International Convention Center, entre 68 candidatas. Paulista de Marília, deu ao Brasil o primeiro título no concurso. A segunda colocada foi Engfa Waraha, da Tailândia.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Miss Grand International 2022 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_Grand_International_2022"},
+            {"titulo": "Brazilian model crowned Miss Grand International, Thailand’s Engfa runner-up", "url": "https://www.nationthailand.com/lifestyle/entertainment/40021386"}
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "miss-supranacional",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Miss Supranacional",
+      "competicao": "Nowa Scena e World Beauty Association",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "👑",
+      "porque": "Criado em 2009 e realizado na Polônia, o Miss Supranacional (Miss Supranational) é organizado pela Nowa Scena e pela World Beauty Association, com sede em Varsóvia, e reúne representantes de dezenas de países. É um dos concursos internacionais femininos de maior porte, contado aqui ao lado dos quatro grandes (Miss Universo, Miss Mundo, Miss Internacional e Miss Terra).",
+      "nota": "Até a 17ª edição, em 31 de julho de 2026, vencida por Katrina Llegado, das Filipinas. Não houve concurso em 2020. O Brasil tem um título.",
+      "fontes": [
+        {"titulo": "Miss Supranational – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_Supranational"}
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Eduarda Braum",
+          "local": "Nowy Sącz, Polônia",
+          "detalhe": "16ª edição, em 27 de junho, no anfiteatro do Parque Strzelecki, entre 66 candidatas. Capixaba de Afonso Cláudio, deu ao Brasil o primeiro título no concurso. A segunda colocada foi Anna Lakrini, da Alemanha.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Eduarda Braum, Miss Supranational 2025 (Brazil) – Miss Supranational", "url": "https://www.misssupranational.com/titleholder/eduarda-braum/"},
+            {"titulo": "Miss Supranational 2025 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Miss_Supranational_2025"}
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "mister-mundo",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Mister Mundo",
+      "competicao": "Miss World Organization",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🤵",
+      "porque": "Criado em 1996 pela Miss World Organization, a mesma do Miss Mundo, o Mister Mundo é um dos principais concursos internacionais de beleza masculinos. Não é anual: teve 11 edições entre 1996 e 2024.",
+      "nota": "Até a 11ª edição, em Phan Thiết, Vietnã, em 23 de novembro de 2024, vencida por Daniel Mejía, de Porto Rico; a edição seguinte ainda não tinha sido realizada em dezembro de 2026. O Brasil tem um título.",
+      "fontes": [
+        {"titulo": "Mister World – Wikipedia", "url": "https://en.wikipedia.org/wiki/Mister_World"}
+      ],
+      "titulos": [
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Gustavo Gianetti",
+          "local": "Londres, Reino Unido",
+          "detalhe": "4ª edição, em 9 de agosto, entre 38 candidatos. Mineiro de Belo Horizonte. O segundo colocado foi Assaad Tarabay, do Líbano.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Mister World 2003 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Mister_World_2003"}
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "mister-internacional",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Mister Internacional",
+      "competicao": "Mister International",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🤵",
+      "porque": "Criado em 2006, em Singapura, por Alan Sim, o Mister Internacional é um dos principais concursos internacionais de beleza masculinos, realizado quase sempre na Ásia.",
+      "nota": "Depois da morte do fundador, em outubro de 2022, duas organizações passaram a fazer concursos com o mesmo nome: uma sediada na Tailândia, dirigida por Pradit Pradinunt, e outra nas Filipinas, que fez as edições de 2023 e 2024. Nenhum brasileiro venceu nenhuma das duas; os dois títulos do Brasil são da época do concurso único. Até a edição de 2026 da organização tailandesa, em Bangkok, em 26 de setembro, vencida por Andrés Briseño, do México.",
+      "fontes": [
+        {"titulo": "Mister International (Thailand) – Wikipedia", "url": "https://en.wikipedia.org/wiki/Mister_International_(Thailand)"},
+        {"titulo": "Mister International (Philippines) – Wikipedia", "url": "https://en.wikipedia.org/wiki/Mister_International_(Philippines)"}
+      ],
+      "titulos": [
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Alan Martini",
+          "local": "Kuching, Malásia",
+          "detalhe": "2ª edição, em 31 de dezembro. Primeiro título do Brasil no concurso.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Nome completo: Alan Bianco Martini."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "",
+          "campeao": "César Curti",
+          "local": "Bangkok, Tailândia",
+          "detalhe": "6ª edição, em 17 de dezembro, no Patravadi Theatre, entre 33 candidatos. Paulista de Ribeirão Preto. O segundo colocado foi Martin Gardavsky, da República Tcheca.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "César Curti – Wikipedia", "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Curti"},
+            {"titulo": "Vietnam finishes 4th at Mister International 2011", "url": "https://vietnamnet.vn/en/vietnam-finishes-4th-at-mister-international-2011-E16409.html"}
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "mister-global",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Mister Global",
+      "competicao": "TPN Global",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🤵",
+      "porque": "Criado em 2014 por Pradit Pradinunt, da TPN Global, e realizado todos os anos na Tailândia, o Mister Global é um dos principais concursos internacionais de beleza masculinos.",
+      "nota": "Até a 12ª edição, na Tailândia, em 10 de outubro de 2026, vencida por Dilhan Divrikli, da Turquia. Não houve concurso em 2020. O Brasil tem um título.",
+      "fontes": [
+        {"titulo": "Mister Global – Wikipedia", "url": "https://en.wikipedia.org/wiki/Mister_Global"}
+      ],
+      "titulos": [
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Pedro Gicca",
+          "local": "Tailândia",
+          "detalhe": "4ª edição, em 20 de maio, entre 28 candidatos. Primeiro título do Brasil no concurso. O segundo colocado foi Gerrie Havenga, da África do Sul.",
+          "checagem": "conferido",
+          "fontes": [
+            {"titulo": "Mister Global to tour Asia in May", "url": "https://globalbeauties.squarespace.com/news/2018/5/12/mister-global-to-tour-asia-in-may"}
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Concursos de beleza: Mister Supranacional",
+      "motivo": "Concurso masculino da mesma organização do Miss Supranacional, realizado na Polônia desde 2016. Entraria ao lado dos outros concursos masculinos, mas nenhum brasileiro venceu até a edição de 2026, vencida por Pedro Cordero, da Espanha."
+    },
+    {
+      "nome": "Concursos de beleza: Manhunt Internacional",
+      "motivo": "Concurso internacional masculino criado em 1993, com sede em Gold Coast, na Austrália. Entraria ao lado dos outros concursos masculinos, mas nenhum brasileiro venceu até a edição de 2026, em Colombo, Sri Lanka, vencida por Dylan Palmerini, da França."
+    },
+    {
+      "nome": "Concursos de beleza: concursos internacionais menores",
+      "motivo": "Ficam abaixo dos concursos desta seção e não contam. Títulos brasileiros encontrados: Miss Intercontinental (Jane Macambira, 1972; Cristiane Lisita Passos, 1981; Janaína Borba, 1998), Miss Global (Barbara Vitorelli, 2017), Miss Ásia Pacífico Internacional (Francielly Ouriques, 2017; Isabela Fernandes, 2025), Miss Turismo Internacional (Maria Balicki Vinharski, 2020), Miss Charm (Luma Russo, 2023), Miss Tourism World (Isabelle Queiroz, 2025) e, entre os homens, Mister Model International (Willian Rëch, 2013; Eduardo Horvath, 2024)."
+    },
+    {
+      "nome": "Concursos de beleza: concursos regionais",
+      "motivo": "Não são mundiais. No Reina Hispanoamericana, criado em 1991 na Bolívia com o nome de Reina Sudamericana, o Brasil venceu com Patricia Godói (1991), Carolina Taís Müller (1995), Cecília Valarini (2003) e Francine Eickemberg (2006); em 2008, Vivian Noronha assumiu a coroa depois da destituição da vencedora, Laura Zúñiga, do México."
+    },
+    {
+      "nome": "Concursos de beleza: concursos teen",
+      "motivo": "Não contam, como as categorias de base no esporte. Há vários concursos com nomes parecidos e organizações diferentes; um exemplo de título brasileiro é o de Karen Gentil, Miss Teen Universo 2022, na Espanha, primeira brasileira com esse título."
+    }
+  ]
+}

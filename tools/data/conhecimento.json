@@ -1,0 +1,277 @@
+{
+  "modalidades": [
+    {
+      "id": "matematica-imo",
+      "emoji": "🧮",
+      "esporte": "Matemática",
+      "competicao": "Olimpíada Internacional de Matemática (IMO)",
+      "tipo": "atleta",
+      "secao": "modalidades",
+      "familia": "conhecimento",
+      "categoria": "jogos",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Criada em 1959, é a olimpíada científica mais antiga e a principal competição de matemática para estudantes pré-universitários, com seis problemas em dois dias. Não há classificação oficial por países; conta o primeiro lugar geral da prova individual, dividido por todos os que fazem a nota máxima.",
+      "nota": "O Brasil tem 15 medalhas de ouro na IMO (de 1981 a 2024; nenhuma em 2025 e 2026), mas o ouro vai para cerca de um em cada doze participantes e não é título mundial. Os únicos primeiros lugares brasileiros são as duas notas máximas abaixo. Na classificação extraoficial por países, o melhor resultado do Brasil foi o 10º lugar, em 2020.",
+      "fontes": [
+        {
+          "titulo": "Individual Results – Brazil",
+          "url": "https://www.imo-official.org/results/individual/country/BRA/"
+        },
+        {
+          "titulo": "Team Results – Brazil",
+          "url": "https://www.imo-official.org/results/team/country/BRA/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1981,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Nicolau Saldanha",
+          "local": "Washington, Estados Unidos",
+          "detalhe": "Nota máxima: 42 de 42 pontos. Dividiu o 1º lugar com outros 25 participantes que também fecharam a prova.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Individual Results IMO 1981",
+              "url": "https://www.imo-official.org/results/individual/year/1981/"
+            }
+          ],
+          "nota": "Nome completo: Nicolau Corção Saldanha.",
+          "aberta": true
+        },
+        {
+          "ano": 1987,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Ralph Costa Teixeira",
+          "local": "Havana, Cuba",
+          "detalhe": "Nota máxima: 42 de 42 pontos. Dividiu o 1º lugar com outros 21 participantes. No ano anterior, tinha ganhado ouro com 37 pontos (10º lugar).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Individual Results IMO 1987",
+              "url": "https://www.imo-official.org/results/individual/year/1987/"
+            }
+          ],
+          "nota": "",
+          "aberta": true
+        }
+      ]
+    },
+    {
+      "id": "economia-ieo",
+      "emoji": "📈",
+      "esporte": "Economia",
+      "competicao": "Olimpíada Internacional de Economia (IEO)",
+      "tipo": "atleta",
+      "secao": "modalidades",
+      "familia": "conhecimento",
+      "categoria": "jogos",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Criada em 2018, em Moscou, é a principal olimpíada de economia e finanças para estudantes do ensino médio, com provas individuais de economia e finanças e um estudo de caso de negócios em equipe. Contam o troféu de ouro por equipes, dado ao país com a maior pontuação somada, e o primeiro lugar geral da classificação individual.",
+      "nota": "O Brasil é o país com mais troféus de ouro por equipes (quatro); também ficou com o bronze em 2018 e a prata em 2022. Em 2026, além do primeiro lugar de Arthur Spuri, o Brasil teve mais dois ouros individuais (Artur Teixeira e Enzo Tavares) e terminou em 6º por equipes.",
+      "fontes": [
+        {
+          "titulo": "IEO Results",
+          "url": "https://ieo-official.org/results"
+        },
+        {
+          "titulo": "International Economics Olympiad",
+          "url": "https://en.wikipedia.org/wiki/International_Economics_Olympiad"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Por equipes",
+          "campeao": "Seleção Brasileira",
+          "local": "São Petersburgo, Rússia",
+          "detalhe": "Troféu de ouro com 110 pontos, um à frente da China. Time: Guilhermo Cutrim Costa, Guilherme Leal Cardoso Pita, Vinícius Alves Teixeira, Victor Cortez Crocia Barros e Rafael Akira Okamura Ferro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IEO Results",
+              "url": "https://ieo-official.org/results"
+            }
+          ],
+          "nota": "",
+          "aberta": true
+        },
+        {
+          "ano": 2020,
+          "genero": "M",
+          "prova": "Por equipes",
+          "campeao": "Seleção Brasileira",
+          "local": "Disputa online (sede: Astana, Cazaquistão)",
+          "detalhe": "Troféu de ouro com 115 pontos, contra 109 da Indonésia; o Brasil também teve a melhor nota no estudo de caso. Time: Guilhermo Cutrim Costa, Luiz Eduardo Tojal Ramos Santos, Icaro Andrade Souza Bacelar, Ishan Matheus de Campos Unni e Diogo Mendonça Leite.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IEO Results",
+              "url": "https://ieo-official.org/results"
+            }
+          ],
+          "nota": "",
+          "aberta": true
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Por equipes",
+          "campeao": "Seleção Brasileira",
+          "local": "Disputa online (sede: Riga, Letônia)",
+          "detalhe": "Troféu de ouro com 118,84 pontos, contra 117,51 do Canadá. Time: Vítor Alexandre Theodosio de Carvalho Ayres de Camargo, Sebastião Froes Nachtergaele Gomes Navarro, Caio Bento da Silva Luize, Nícolas Goulart de Moura e Ishan Matheus de Campos Unni.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IEO Results",
+              "url": "https://ieo-official.org/results"
+            }
+          ],
+          "nota": "",
+          "aberta": true
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Por equipes",
+          "campeao": "Seleção Brasileira",
+          "local": "Volos, Grécia",
+          "detalhe": "Troféu de ouro com 119,79 pontos, contra 118,98 da Indonésia. Time: Lucas Monteiro Rivelli, Pedro Porto de Carvalho Nunes, Leonardo Zanetti Souza, Luiz Filipe Peres Mendes e Renato Timoteo Wanderley.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IEO Results",
+              "url": "https://ieo-official.org/results"
+            },
+            {
+              "titulo": "Brasil agora é tetra — na Olimpíada de Economia",
+              "url": "https://braziljournal.com/brasil-agora-e-tetra-na-olimpiada-de-economia"
+            }
+          ],
+          "nota": "",
+          "aberta": true
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Arthur Spuri",
+          "local": "Shenzhen, China",
+          "detalhe": "199,469 pontos, a maior nota da história da IEO; o segundo foi Letian Shi, de Hong Kong, com 191,075. Também integrou o time que dividiu com a Suíça a melhor nota no estudo de caso.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IEO Results",
+              "url": "https://ieo-official.org/results"
+            },
+            {
+              "titulo": "Brasil ganha três ouros na Olimpíada de Economia – e tem maior nota da história",
+              "url": "https://braziljournal.com/brasil-ganha-tres-ouros-na-olimpiada-de-economia-e-tem-maior-nota-da-historia/"
+            },
+            {
+              "titulo": "Aos 16 anos, brasileiro tem a maior nota da história da Olimpíada de Economia na China",
+              "url": "https://www.tnh1.com.br/tnh1-variedades/aos-16-anos-brasileiro-tem-a-maior-nota-da-historia-da-olimpiada-de-economia-na-china/"
+            }
+          ],
+          "nota": "Nome completo: Arthur Alencar Spuri, de Fortaleza (CE), aos 16 anos.",
+          "aberta": true
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Olimpíada Internacional de Informática (IOI)",
+      "motivo": "O Brasil tem 4 ouros na IOI (participa desde 1999), mas nenhum brasileiro terminou em primeiro; o melhor resultado é o 3º lugar de Felipe Abella Cavalcante Mendonça de Souza em 2011, com 598 de 600 pontos."
+    },
+    {
+      "nome": "Olimpíada Internacional de Física (IPhO)",
+      "motivo": "O Brasil tem 8 ouros na IPhO (de 2011 a 2026, três deles em 2017), mas nenhum brasileiro foi o vencedor absoluto; em 2017 a organização não divulgou vencedor absoluto."
+    },
+    {
+      "nome": "Olimpíada Internacional de Química (IChO)",
+      "motivo": "O Brasil tem 3 ouros na IChO (dois em 2018 e um em 2024; participa desde 1999), mas nenhum brasileiro foi o vencedor absoluto; a melhor colocação é o 6º lugar de Lucas Nogueira Gilioti Loes em 2024."
+    },
+    {
+      "nome": "Olimpíada Internacional de Biologia (IBO)",
+      "motivo": "Não encontramos medalha de ouro brasileira na IBO; o melhor resultado recente é a prata de Henrique Pongelupp Oliveira em 2026 (51º lugar)."
+    },
+    {
+      "nome": "Olimpíada Internacional de Astronomia e Astrofísica (IOAA)",
+      "motivo": "O Brasil disputa desde a primeira edição (2007) e já ganhou ouros, como os de Luca Pimenta em 2025 (que também levou os prêmios de melhor prova observacional e de melhor prova em grupo) e Eyke Carvalho de Souza Torres em 2026, mas nunca teve o vencedor absoluto; a prova em grupo reúne estudantes de vários países e não conta."
+    },
+    {
+      "nome": "Olimpíada Internacional de Geografia (iGeo)",
+      "motivo": "Não encontramos ouro brasileiro nem primeiro lugar individual ou por equipes; a primeira medalha do Brasil veio em 2024, com Pablo Fernando de Azurza Nogueira Gomez, na edição de Maynooth e Dublin (Irlanda)."
+    },
+    {
+      "nome": "Olimpíada Internacional de Linguística (IOL)",
+      "motivo": "O Brasil tem 3 ouros na IOL (Gabriel Alves da Silva Diniz em 2013; Leonardo Torres e Leonardo Paillo em 2023), mas nenhum primeiro lugar: a melhor colocação é o 4º lugar de 2013, e no torneio por equipes o melhor resultado é o troféu de bronze, em 2018 e 2025."
+    },
+    {
+      "nome": "Olimpíada Internacional Júnior de Ciências (IJSO)",
+      "motivo": "Competição para estudantes de até 15 anos. Nenhum brasileiro foi o vencedor absoluto e o Brasil nunca foi o país campeão; o Brasil sediou a edição de 2006, em São Paulo. Não encontramos a contagem de ouros brasileiros."
+    },
+    {
+      "nome": "Olimpíada Internacional de Ciências da Terra (IESO)",
+      "motivo": "Não encontramos brasileiro em primeiro lugar nem a contagem de ouros brasileiros; o Brasil sediou a edição de 2015, em Poços de Caldas (MG). As provas em equipe (ITFI e ESP) misturam estudantes de vários países."
+    },
+    {
+      "nome": "Olimpíada Internacional de Filosofia (IPO)",
+      "motivo": "O Brasil participa desde 2017 e ganhou o primeiro ouro em 2021, com Luiz Felipe Morgado Horta, na edição online; a IPO dá vários ouros por edição e não encontramos brasileiro apontado como primeiro colocado."
+    },
+    {
+      "nome": "Olimpíada Internacional de História",
+      "motivo": "Torneio da empresa americana International Academic Competitions; não encontramos brasileiro em primeiro lugar."
+    },
+    {
+      "nome": "Olimpíada Internacional de Inteligência Artificial (IOAI)",
+      "motivo": "Criada em 2024. Nenhum brasileiro em primeiro e nenhum ouro até 2026: em Astana, o Brasil teve uma prata, dois bronzes e o 1º lugar na categoria AI-Native Robotics do desafio por equipes, um prêmio parcial; o primeiro lugar individual foi do russo Artem Gorokhov."
+    },
+    {
+      "nome": "Torneio Internacional de Jovens Físicos (IYPT)",
+      "motivo": "Times do Brasil ganharam medalha de prata em 2013, 2015, 2017, 2018, 2019, 2023 e 2025, mas nunca ouro nem o título."
+    },
+    {
+      "nome": "Final Mundial do ICPC (programação, universitários)",
+      "motivo": "Nenhum time brasileiro venceu a Final Mundial (disputada desde 1977) nem ficou entre os medalhistas das edições de 2004 a 2025."
+    },
+    {
+      "nome": "Competição Internacional de Matemática para Universitários (IMC)",
+      "motivo": "Alex Corrêa Abreu (UFRJ) ganhou em 2005 o Grand First Prize, prêmio especial para os melhores medalhistas de ouro, mas não encontramos registro de que tenha terminado em primeiro lugar geral. Até 2011, o Brasil somava esse prêmio especial e 12 ouros, e ganhou outros depois, como os 3 de 2024."
+    },
+    {
+      "nome": "Mundial Universitário de Debates (WUDC)",
+      "motivo": "Nenhuma dupla brasileira venceu o campeonato, disputado desde 1981."
+    },
+    {
+      "nome": "Mundial Escolar de Debates (WSDC)",
+      "motivo": "Nenhum título brasileiro desde 1988; em 2020, o Brasil dividiu com a Namíbia o prêmio de melhor equipe estreante."
+    },
+    {
+      "nome": "Campeonato Mundial de Quiz (World Quizzing Championships)",
+      "motivo": "Nenhum brasileiro venceu o campeonato, disputado desde 2003."
+    },
+    {
+      "nome": "Campeonato Mundial de Memória",
+      "motivo": "Nenhum brasileiro venceu o campeonato, disputado desde 1991."
+    },
+    {
+      "nome": "Copa do Mundo de Cálculo Mental",
+      "motivo": "Nenhum brasileiro entre os campeões."
+    },
+    {
+      "nome": "Olimpíadas regionais (Ibero-Americana, Cone Sul, Latino-Americana de Astronomia)",
+      "motivo": "O Brasil vence com frequência, mas são competições continentais, que não contam."
+    },
+    {
+      "nome": "Imagine Cup (Microsoft)",
+      "motivo": "Competição de projetos de tecnologia para universitários criada e organizada por uma empresa, a Microsoft, como os torneios da Red Bull, que também ficam fora. A equipe eFitFashion, da USP (Juliana Perani, Bianca Canezim Letti e Daniel Tsuha), venceu a final mundial de 2015, em Seattle, com o projeto Clothes For Me."
+    }
+  ]
+}

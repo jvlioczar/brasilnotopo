@@ -1,0 +1,1413 @@
+{
+  "modalidades": [
+    {
+      "id": "counter-strike",
+      "secao": "esports",
+      "esporte": "Counter-Strike",
+      "competicao": "Majors da Valve, ESWC (era do 1.6) e ESL Impact League (feminino)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "Desde 2013 o nível máximo do Counter-Strike são os Majors patrocinados pela Valve, produtora do jogo: no CS:GO até 2023 e no CS2 desde 2024. Na era do Counter-Strike 1.6, sem mundial da Valve, o topo era dividido entre o World Cyber Games, as CPL de inverno e de verão e a Electronic Sports World Cup (ESWC). No feminino, de 2022 a 2025, o principal torneio foi a ESL Impact League, com final presencial que reunia as melhores da Europa e das Américas.",
+      "nota": "Só o feminino está incompleto: a Impact League terminou depois da temporada 8 (2025) e não foi conferido qual torneio feminino ocupa o topo em 2026. No CS 1.6, o MIBR nunca venceu o WCG nem as CPL; etapas do CPL World Tour não entram. Em 2016 o mesmo time todo brasileiro venceu dois Majors, pela Luminosity (organização americana) e pela SK Gaming (sueca). A FURIA de 2026 tinha três brasileiros entre os cinco titulares. O Imperial Female, campeão da Impact League nas temporadas 5 e 6, era organização brasileira sem jogadoras brasileiras (ver 'fora').",
+      "fontes": [
+        {
+          "titulo": "Counter-Strike Major Championships",
+          "url": "https://en.wikipedia.org/wiki/Counter-Strike_Major_Championships"
+        },
+        {
+          "titulo": "Electronic Sports World Cup – Liquipedia Counter-Strike",
+          "url": "https://liquipedia.net/counterstrike/Electronic_Sports_World_Cup"
+        },
+        {
+          "titulo": "ESL Impact League – Liquipedia Counter-Strike",
+          "url": "https://liquipedia.net/counterstrike/ESL/Impact_League"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2006,
+          "genero": "M",
+          "aberta": true,
+          "prova": "ESWC · CS 1.6",
+          "campeao": "MIBR (Made in Brazil)",
+          "local": "Paris, França",
+          "detalhe": "ESWC 2006. Final em 2 de julho: MIBR 16–6 fnatic, em de_inferno. Equipe: bruno, fnx, nak, cogu e KIKO.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Electronic Sports World Cup 2006 – Liquipedia Counter-Strike",
+              "url": "https://liquipedia.net/counterstrike/Electronic_Sports_World_Cup/2006"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Major · CS:GO",
+          "campeao": "Luminosity Gaming",
+          "local": "Columbus, Estados Unidos",
+          "detalhe": "MLG Major Championship: Columbus. Final em 3 de abril: Luminosity 2–0 Natus Vincere (Mirage 19–17, Overpass 16–2). Equipe: FalleN, fer, coldzera, fnx e TACO; técnico: zews.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "MLG Major Championship: Columbus 2016 – Liquipedia Counter-Strike",
+              "url": "https://liquipedia.net/counterstrike/MLG/2016/Columbus"
+            }
+          ],
+          "nota": "Organização americana com time todo brasileiro."
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Major · CS:GO",
+          "campeao": "SK Gaming",
+          "local": "Colônia, Alemanha",
+          "detalhe": "ESL One Cologne 2016. Final em 10 de julho: SK Gaming 2–0 Team Liquid (Train 16–7, Cobblestone 16–6). Equipe: FalleN, fer, coldzera, fnx e TACO; técnico: zews.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "ESL One Cologne 2016 – Liquipedia Counter-Strike",
+              "url": "https://liquipedia.net/counterstrike/ESL/One/2016/Cologne"
+            }
+          ],
+          "nota": "Organização sueca com time todo brasileiro, o mesmo campeão em Columbus."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Major · CS2",
+          "campeao": "FURIA",
+          "local": "Singapura",
+          "detalhe": "PGL Major Singapore. Final em 13 de dezembro: FURIA 3–1 Natus Vincere (Dust2 13–5, Ancient 13–7, Inferno 8–13, Cache 13–4). Equipe: yuurih, KSCERATO e FalleN (Brasil), molodoy (Cazaquistão, MVP) e YEKINDAR (Letônia); técnico: sidde.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "PGL Major Singapore 2026 – Liquipedia Counter-Strike",
+              "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+            },
+            {
+              "titulo": "FURIA vence NAVI e conquista primeiro Major de Counter-Strike para o Brasil em dez anos",
+              "url": "https://olhardigital.com.br/2026/12/14/games-e-consoles/furia-campea-major-cs2-singapura-2026/"
+            },
+            {
+              "titulo": "FURIA Defeat NAVI to Win the PGL Major Singapore 2026",
+              "url": "https://www.strafe.com/news/read/furia-defeat-navi-to-win-the-pgl-major-singapore-2026/"
+            }
+          ],
+          "nota": "Time de maioria brasileira: três dos cinco titulares."
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "ESL Impact League · feminino",
+          "campeao": "FURIA Female",
+          "local": "Dallas, Estados Unidos",
+          "detalhe": "Temporada 7. Final em 25 de maio: FURIA 2–1 Supernova Comets (Ancient 9–13, Dust II 13–7, Inferno 13–8). Equipe: kaahSENSEI, izaa, gabs e bizinha (Brasil) e lulitenz (Argentina); técnico: msr.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "ESL Impact League Season 7 – Liquipedia Counter-Strike",
+              "url": "https://liquipedia.net/counterstrike/ESL/Impact_League/Season_7"
+            }
+          ],
+          "nota": "Time de maioria brasileira: quatro das cinco titulares."
+        }
+      ]
+    },
+    {
+      "id": "valorant",
+      "secao": "esports",
+      "esporte": "Valorant",
+      "competicao": "Valorant Champions (Riot Games)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Valorant Champions é o mundial anual organizado pela Riot Games, produtora do jogo, e fecha a temporada desde 2021.",
+      "nota": "A LOUD é a primeira organização bicampeã do Valorant Champions. Em 2022 o time era de maioria brasileira; em 2026, de organização brasileira com dois brasileiros entre os cinco titulares.",
+      "fontes": [
+        {
+          "titulo": "Valorant Champions",
+          "url": "https://en.wikipedia.org/wiki/Valorant_Champions"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2022,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "LOUD",
+          "local": "Istambul, Turquia",
+          "detalhe": "Final em 18 de setembro: LOUD 3–1 OpTic Gaming. Equipe: pANcada, Sacy, aspas (MVP) e Less (Brasil) e saadhak (Argentina); técnico: bzkA.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "VCT 2022: Champions Istanbul – Liquipedia Valorant",
+              "url": "https://liquipedia.net/valorant/VCT/2022/Champions"
+            }
+          ],
+          "nota": "Time de maioria brasileira: quatro dos cinco titulares."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "LOUD",
+          "local": "Xangai, China",
+          "detalhe": "Final em 18 de outubro: LOUD 3–1 Team Vitality (Summit 13–11, Lotus 8–13, Sunset 13–5, Haven 13–10). Equipe: luk xo e tkzin (Brasil), DaviH (Portugal), Darker (Colômbia) e erde (Chile, MVP do torneio).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "LOUD defeat Team Vitality to win VALORANT Champions 2026",
+              "url": "https://www.gosugamers.net/valorant/news/79367-loud-defeat-team-vitality-to-win-valorant-champions-2026"
+            },
+            {
+              "titulo": "LOUD beat Team Vitality 3-1 for a record second VALORANT Champions title",
+              "url": "https://stevivor.com/news/loud-beat-team-vitality-3-1-for-a-record-second-valorant-champions-title/"
+            }
+          ],
+          "nota": "Organização brasileira com dois brasileiros entre os cinco titulares."
+        }
+      ]
+    },
+    {
+      "id": "valorant-game-changers",
+      "secao": "esports",
+      "esporte": "Valorant feminino",
+      "competicao": "Valorant Game Changers Championship (Riot Games)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Game Changers Championship é o mundial anual da Riot Games para o circuito Game Changers, aberto a mulheres e pessoas de gêneros marginalizados, e é o principal torneio feminino de Valorant desde 2022.",
+      "nota": "Times brasileiros foram vice em 2023 (Team Liquid Brazil) e 2024 (MIBR GC).",
+      "fontes": [
+        {
+          "titulo": "Valorant Champions",
+          "url": "https://en.wikipedia.org/wiki/Valorant_Champions"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Team Liquid Brazil",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "Final no LoL Park: Team Liquid Brazil 3–2 Shopify Rebellion Gold (Haven 11–13, Pearl 13–11, Bind 13–10, Sunset 6–13, Split 13–8). Equipe: daiki (MVP), bizerra, isaa, joojina e Jelly; técnico: napz.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "VCT 2025: Game Changers Championship – Liquipedia Valorant",
+              "url": "https://liquipedia.net/valorant/VCT/2025/Game_Changers_Championship"
+            },
+            {
+              "titulo": "Team Liquid Wins Valorant Game Changers 2025 & Dethrone Two-Time Champions",
+              "url": "https://www.esports.net/news/valorant/team-liquid-wins-valorant-game-changers-2025-dethrone-two-time-champions"
+            }
+          ],
+          "nota": "Organização estrangeira com time todo brasileiro. Primeiro título brasileiro no Game Changers."
+        }
+      ]
+    },
+    {
+      "id": "free-fire",
+      "secao": "esports",
+      "esporte": "Free Fire",
+      "competicao": "Free Fire World Series (Garena)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Free Fire World Series é o mundial organizado pela Garena, produtora do jogo; desde 2024 a decisão se chama Global Finals. A Copa do Mundo de Esports, em Riade, também tem Free Fire, mas é evento de terceiros e não substitui o mundial da Garena.",
+      "nota": "Os quatro times campeões eram todos brasileiros.",
+      "fontes": [
+        {
+          "titulo": "Free Fire World Series",
+          "url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series"
+        },
+        {
+          "titulo": "S-Tier Tournaments – Liquipedia Free Fire",
+          "url": "https://liquipedia.net/freefire/S-Tier_Tournaments"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2019,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Corinthians",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final em 16 de novembro; vice: Sbornaya ChR (Rússia). Equipe: LEVELUP, FIXA, Nobru (MVP), JAPA e 01pires; técnico: CHEFEXL. Prêmio de US$ 200 mil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Free Fire World Series 2019 – Liquipedia Free Fire",
+              "url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2019"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Magic Squad",
+          "local": "Bangcoc, Tailândia",
+          "detalhe": "Disputado de 10 a 26 de novembro; 112 pontos na final, à frente do Buriram United. Equipe: Yago, Erick11, Bops, Giuh e But; técnico: LUUUKING.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Free Fire World Series 2023 – Liquipedia Free Fire",
+              "url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2023"
+            },
+            {
+              "titulo": "Free Fire World Series 2023",
+              "url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series_2023"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Fluxo",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Global Finals, de 8 a 24 de novembro, na Arena Carioca 1; 86 pontos, à frente do RRQ Kazu. Equipe: Bops (capitão e MVP da final), BuTziN, Giuh e MT7; técnico: LUUUKING.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Free Fire World Series 2024 – Liquipedia Free Fire",
+              "url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2024"
+            },
+            {
+              "titulo": "Free Fire World Series – Global Finals 2024",
+              "url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series_%E2%80%93_Global_Finals_2024"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "A",
+          "prova": "",
+          "campeao": "Fluxo W7M",
+          "local": "Bangcoc, Tailândia",
+          "detalhe": "Global Finals, de 6 a 28 de novembro; 145 pontos, à frente da P Esports (Vietnã) e da LOUD. Equipe: Bops (MVP da final), BuTziN, MT7, Giuh e Proxx7 (reserva); técnico: LUUUKING. Prêmio de US$ 350 mil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Free Fire World Series 2026 – Liquipedia Free Fire",
+              "url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026"
+            },
+            {
+              "titulo": "Fluxo W7M conquista bicampeonato mundial de Free Fire e fatura R$ 1,9 milhão",
+              "url": "https://olhardigital.com.br/2026/11/30/games-e-consoles/fluxo-w7m-bicampeao-mundial-free-fire-2026/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "crossfire",
+      "secao": "esports",
+      "esporte": "CrossFire",
+      "competicao": "CrossFire Stars (Smilegate)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O CrossFire Stars é o mundial anual organizado pela Smilegate, produtora do jogo. O CrossFire da Copa do Mundo de Esports, em Riade, é evento de terceiros e fica abaixo dele.",
+      "nota": "O Vasco foi vice em 2024.",
+      "fontes": [
+        {
+          "titulo": "CrossFire Stars – Liquipedia CrossFire",
+          "url": "https://liquipedia.net/crossfire/CrossFire_Stars"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2018,
+          "genero": "A",
+          "prova": "",
+          "campeao": "Black Dragons",
+          "local": "Taicang e Nanquim, China",
+          "detalhe": "Final em 9 de dezembro: Black Dragons 3–0 ruLegends (Mexico 10–2, Black Widow 10–4, Ankara 13–12). Equipe: adrF, DANIMAL, nottziN, vianna1 e Wil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "CrossFire Stars – Liquipedia CrossFire",
+              "url": "https://liquipedia.net/crossfire/CrossFire_Stars"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "A",
+          "prova": "",
+          "campeao": "VINCIT Gaming",
+          "local": "Taicang e Xangai, China",
+          "detalhe": "Final em 14 de dezembro: VINCIT 3–0 Black Dragons (Ankara 10–5, Sub Base 10–5, Compound 10–3), final só de brasileiros. Equipe: Ryuzao, dgz, mazin, mNdS e Lukaum.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "CrossFire Stars – Liquipedia CrossFire",
+              "url": "https://liquipedia.net/crossfire/CrossFire_Stars"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "rainbow-six",
+      "secao": "esports",
+      "esporte": "Rainbow Six",
+      "competicao": "Six Invitational (Ubisoft)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Six Invitational é o mundial anual da Ubisoft, produtora do jogo, e o torneio mais importante de Rainbow Six. O Rainbow Six da Copa do Mundo de Esports, em Riade, fica abaixo dele.",
+      "nota": "Ninjas in Pyjamas (Suécia) e FaZe Clan (Estados Unidos) venceram com times todos brasileiros. Em 2023 a w7m foi vice.",
+      "fontes": [
+        {
+          "titulo": "Six Invitational",
+          "url": "https://en.wikipedia.org/wiki/Six_Invitational"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2021,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Ninjas in Pyjamas",
+          "local": "Paris, França",
+          "detalhe": "Final: NiP 3–2 Team Liquid, que também tinha time brasileiro. Equipe: Kamikaze, Psycho, julio, Muzi e pino; técnico: Mity.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Six Invitational 2021 – Liquipedia Rainbow Six",
+              "url": "https://liquipedia.net/rainbowsix/Six_Invitational/2021"
+            }
+          ],
+          "nota": "Organização sueca com time todo brasileiro."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "w7m esports",
+          "local": "São Paulo, Brasil",
+          "detalhe": "Final em 25 de fevereiro, no Ginásio do Ibirapuera: w7m 3–2 FaZe Clan, outro time brasileiro. Equipe: HerdsZ, Kheyze, Jv92, FelipoX e nade; técnicos: igoorctg e Abreu.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Six Invitational 2024 – Liquipedia Rainbow Six",
+              "url": "https://liquipedia.net/rainbowsix/Six_Invitational/2024"
+            },
+            {
+              "titulo": "Six Invitational: w7m Beats FaZe Clan in Record-Breaking Grand Final",
+              "url": "https://www.esports.net/news/rainbow-six/six-invitational-w7m-wins-beat-faze"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "FaZe Clan",
+          "local": "Boston, Estados Unidos",
+          "detalhe": "Final em 16 de fevereiro: FaZe 3–1 Team BDS (Chalet 7–9, Consulate 7–5, Nighthaven Labs 7–5, Clubhouse 7–4). Equipe: Cyber, soulz1, VITAKING, Handyy (MVP) e KDS; técnico: RafadeLL.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Six Invitational 2025 – Liquipedia Rainbow Six",
+              "url": "https://liquipedia.net/rainbowsix/Six_Invitational/2025"
+            },
+            {
+              "titulo": "FaZe Clan beats Team BDS to Win the Six Invitational 2025",
+              "url": "https://www.strafe.com/news/read/faze-clan-beats-team-bds-to-win-the-six-invitational-2025/"
+            }
+          ],
+          "nota": "Organização americana com time todo brasileiro."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "FaZe Clan",
+          "local": "Paris, França",
+          "detalhe": "Final em 15 de fevereiro, na Adidas Arena: FaZe 3–1 Team Secret. Equipe: Cyber, soulz1, VITAKING, Handyy (MVP) e KDS.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Six Invitational 2026 – Liquipedia Rainbow Six",
+              "url": "https://liquipedia.net/rainbowsix/Six_Invitational/2026"
+            },
+            {
+              "titulo": "FaZe Clan Makes History With Back-to-Back Six Invitational Wins",
+              "url": "https://www.strafe.com/news/read/fa-ze-clan-makes-history-with-back-to-back-six-invitational-wins/"
+            }
+          ],
+          "nota": "Organização americana com time todo brasileiro."
+        }
+      ]
+    },
+    {
+      "id": "point-blank",
+      "secao": "esports",
+      "esporte": "Point Blank",
+      "competicao": "Point Blank International Championship (PBIC)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "O PBIC é o campeonato mundial do Point Blank, disputado desde 2011 entre os times classificados nas ligas nacionais. O Point Blank World Challenge (PBWC) era um torneio paralelo, menor.",
+      "nota": "As edições de 2024 e 2026 do PBIC não foram conferidas.",
+      "fontes": [
+        {
+          "titulo": "Point Blank International Championship – Esports Earnings",
+          "url": "https://www.esportsearnings.com/leagues/558-point-blank-international-championship/events"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2019,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Black Dragons",
+          "local": "Jacarta, Indonésia",
+          "detalhe": "Disputado em 12 e 13 de outubro; vice: RRQ Epic (Indonésia). Equipe: bezn1, foox (MVP), Koyoteeeeee, prozin e rhz. Prêmio de US$ 55 mil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Point Blank 2019 International Championship – Esports Earnings",
+              "url": "https://www.esportsearnings.com/tournaments/53317-point-blank-2019-international-championship"
+            },
+            {
+              "titulo": "Point Blank – Brasil vence o mundial de Point Blank com performance histórica da Black Dragons",
+              "url": "https://criticalhits.com.br/games/esports/point-blank-brasil-vence-o-mundial-de-point-blank-com-performance-historica-da-black-dragons/"
+            }
+          ],
+          "nota": "As fontes divergem sobre o placar da final, por isso ele não aparece."
+        }
+      ]
+    },
+    {
+      "id": "pubg-mobile",
+      "secao": "esports",
+      "esporte": "PUBG Mobile",
+      "competicao": "PUBG Mobile Global Championship (PMGC)",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O PMGC é a final mundial da temporada oficial de PUBG Mobile, disputada desde 2020. A PUBG Mobile World Cup, jogada dentro da Copa do Mundo de Esports em Riade, fica abaixo dele.",
+      "nota": "A Alpha7 foi terceira no PMGC 2026.",
+      "fontes": [
+        {
+          "titulo": "PUBG Mobile Global Championship 2025 – Liquipedia PUBG Mobile",
+          "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2025"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "",
+          "campeao": "Alpha7 Esports",
+          "local": "Bangcoc, Tailândia",
+          "detalhe": "Disputado de 24 de novembro a 14 de dezembro; finais no Siam Paragon. Vice: ULF Esports (Turquia). Equipe: Carrilho, Revo, Guizão, Obscure e Mafioso; técnico: Dadin. Prêmio de US$ 555 mil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "PUBG Mobile Global Championship 2025 – Liquipedia PUBG Mobile",
+              "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2025"
+            },
+            {
+              "titulo": "Alpha7 Esports – Liquipedia PUBG Mobile",
+              "url": "https://liquipedia.net/pubgmobile/Alpha7_Esports"
+            }
+          ],
+          "nota": "Time todo brasileiro."
+        }
+      ]
+    },
+    {
+      "id": "kof-xv",
+      "secao": "esports",
+      "esporte": "The King of Fighters XV",
+      "competicao": "SNK World Championship",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O SNK World Championship é o mundial organizado pela SNK, produtora do jogo.",
+      "nota": "Nenhum brasileiro venceu as disputas de Fatal Fury ou Samurai Shodown no mesmo evento.",
+      "fontes": [
+        {
+          "titulo": "SNK World Championship – Liquipedia Fighting Games",
+          "url": "https://liquipedia.net/fighters/SNK_World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Lauyagami (Laudelino Almeida Filho)",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Disputado de 31 de outubro a 2 de novembro. Venceu o chinês Xiao Hai na grande final. Prêmio de US$ 500 mil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "SNK World Championship 2025 has crowned the world's best players for four SNK fighting games!",
+              "url": "https://www.snk-corp.co.jp/us/press/2025/110401/"
+            },
+            {
+              "titulo": "Brasileiro 'Lauyagami' conquista o mundial de The King of Fighters XV no SNK World Championship 2025",
+              "url": "https://criticalhits.com.br/games/brasileiro-lauyagami-conquista-o-mundial-de-the-king-of-fighters-xv-no-snk-world-championship-2025/"
+            }
+          ],
+          "nota": "O placar da grande final não foi confirmado."
+        }
+      ]
+    },
+    {
+      "id": "brawlhalla",
+      "secao": "esports",
+      "esporte": "Brawlhalla",
+      "competicao": "Brawlhalla World Championship (Ubisoft e Blue Mammoth)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O World Championship, organizado pela Ubisoft e pela Blue Mammoth, produtoras do jogo, é o torneio mais importante de Brawlhalla e fecha a temporada, com disputas de 1x1 e 2x2.",
+      "nota": "Em 2020 e 2021 só houve campeonatos regionais.",
+      "fontes": [
+        {
+          "titulo": "World Championship – Liquipedia Brawlhalla",
+          "url": "https://liquipedia.net/brawlhalla/World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2023,
+          "genero": "M",
+          "aberta": true,
+          "prova": "1x1",
+          "campeao": "yüz (Nicolas Martins)",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Final: yüz 3–0 Kyna, também brasileiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Championship – Liquipedia Brawlhalla",
+              "url": "https://liquipedia.net/brawlhalla/World_Championship"
+            },
+            {
+              "titulo": "Brasil é campeão mundial de Brawlhalla e mais: resumo de esports",
+              "url": "https://www.terra.com.br/gameon/brasil-e-campeao-mundial-de-brawlhalla-e-mais-resumo-de-esports"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "aberta": true,
+          "prova": "1x1",
+          "campeao": "yüz (Nicolas Martins)",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Final no Cobb Galleria: yüz venceu Kyna por 3–0 e de novo por 3–0 depois do reset da chave.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Championship 2024 – Liquipedia Brawlhalla",
+              "url": "https://liquipedia.net/brawlhalla/World_Championship/2024"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "A",
+          "prova": "2x2",
+          "campeao": "lores e Kyna",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Final: lores e Kyna 3–1 Experience e Zen.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Championship 2024 – Liquipedia Brawlhalla",
+              "url": "https://liquipedia.net/brawlhalla/World_Championship/2024"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "fifa",
+      "secao": "esports",
+      "esporte": "FIFA (EA Sports)",
+      "competicao": "FIFA Interactive World Cup / FIFAe World Cup",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A FIFA Interactive World Cup, depois FIFA eWorld Cup e FIFAe World Cup, foi o mundial individual oficial da FIFA no jogo da EA de 2004 a 2023. Desde 2024 o topo no jogo da EA é o FC Pro World Championship, que nenhum brasileiro venceu até 2026.",
+      "nota": "Desde 2024 a FIFAe World Cup é disputada no eFootball; o Brasil foi só vice.",
+      "fontes": [
+        {
+          "titulo": "FIFAe World Cup",
+          "url": "https://en.wikipedia.org/wiki/FIFAe_World_Cup"
+        },
+        {
+          "titulo": "RVPLegend crowned 2026 FC Pro World Champion",
+          "url": "https://www.ea.com/news/fc-26-pro-world-champion"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2004,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Thiago Carrico de Azevedo",
+          "local": "Zurique, Suíça",
+          "detalhe": "Primeira edição. Final: 2–1 sobre Matija Biljeskovic (Estados Unidos).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "FIFAe World Cup",
+              "url": "https://en.wikipedia.org/wiki/FIFAe_World_Cup"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "fifae-nations-cup",
+      "secao": "esports",
+      "esporte": "FIFA (EA Sports) – seleções",
+      "competicao": "FIFAe Nations Cup",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A FIFAe Nations Cup foi o mundial de seleções organizado pela FIFA no jogo da EA, com edições em 2019, 2022 e 2023.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "FIFAe Nations Cup",
+          "url": "https://en.wikipedia.org/wiki/FIFAe_Nations_Cup"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2022,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Copenhague, Dinamarca",
+          "detalhe": "Final: Brasil 2–1 Polônia. Equipe: Gabriel Crepaldi, Klinger Correa e Paulo Henrique \"PHzin\" Chaves.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "FIFAe Nations Cup",
+              "url": "https://en.wikipedia.org/wiki/FIFAe_Nations_Cup"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Riade, Arábia Saudita",
+          "detalhe": "Final: Brasil 3–2 Países Baixos. Equipe: Paulo Henrique Chaves, Pedro Henrique Soares e Paulo Neto.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "FIFAe Nations Cup",
+              "url": "https://en.wikipedia.org/wiki/FIFAe_Nations_Cup"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "efootball-pes",
+      "secao": "esports",
+      "esporte": "PES / eFootball (Konami)",
+      "competicao": "Final mundial da Konami (PES League, eFootball.Open e eFootball Championship)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Konami, produtora do jogo, organiza todo ano a final mundial do PES, depois eFootball, com nomes que mudaram ao longo do tempo. Desde 2020 há um título por plataforma (PlayStation, Xbox, Steam, console e celular).",
+      "nota": "Em 2019 o título individual foi do francês usmakabyle; o Brasil venceu o co-op. Em 2021 houve também finais regionais de PS4, sem campeão brasileiro.",
+      "fontes": [
+        {
+          "titulo": "eFootball.Open",
+          "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2017,
+          "genero": "M",
+          "aberta": true,
+          "prova": "1x1",
+          "campeao": "GuiFera (Guilherme Fonseca)",
+          "local": "Cardiff, País de Gales",
+          "detalhe": "PES League World Finals. Final: GuiFera 2–1 Ettore Giannuzzi (Itália).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Co-op (3x3)",
+          "campeao": "eLiga Sul Stars",
+          "local": "Londres, Inglaterra",
+          "detalhe": "Final: eLiga Sul Stars 2–0 Wani (Indonésia). Equipe: GuiFera (capitão), Wanderley \"alemao\" Gomes e Ralph Monteiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Xbox",
+          "campeao": "ThePhenom3392",
+          "local": "Online",
+          "detalhe": "Final: ThePhenom3392 4–2 MelianTheKing (Argentina).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Steam",
+          "campeao": "NÓBREGA",
+          "local": "Online",
+          "detalhe": "Final: 1–1 com EV_SEBACAB96 (Argentina); vitória por 3–2 nos pênaltis.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Xbox",
+          "campeao": "rafafiel10",
+          "local": "Online",
+          "detalhe": "Final só de brasileiros: rafafiel10 2–0 Éder.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "aberta": true,
+          "prova": "PlayStation",
+          "campeao": "Futefacil10",
+          "local": "Online",
+          "detalhe": "Final: 1–1 com SaifAlhacker55 (Jordânia); vitória por 2–1 nos pênaltis.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Celular",
+          "campeao": "El_Mysterio",
+          "local": "",
+          "detalhe": "Final: 1–1 com LaCasAA (Estados Unidos); vitória por 6–5 nos pênaltis.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": "Local da final de celular não confirmado."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Celular",
+          "campeao": "Rentao",
+          "local": "",
+          "detalhe": "Final: Rentao 2–0 Gu_038games (Japão).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": "A Wikipédia em inglês grafa o apelido como \"Renato\". Local da final de celular não confirmado."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Celular",
+          "campeao": "JUNINHO EFOOTBALL",
+          "local": "",
+          "detalhe": "Final: JUNINHO EFOOTBALL 2–0 DING (China).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            }
+          ],
+          "nota": "Local da final de celular não confirmado."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Celular",
+          "campeao": "Rentao",
+          "local": "Bangcoc, Tailândia",
+          "detalhe": "eFootball Championship World Finals, no eFootball World Festival. Final: Rentao 3–0 YASSINE ETTADLAOUI (Marrocos).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            },
+            {
+              "titulo": "Brasileiros vencem o eFootball Championship 2026 World Finals no console e mobile",
+              "url": "https://olhardigital.com.br/2026/07/29/games-e-consoles/brasileiros-vencem-o-efootball-championship-2026-world-finals/"
+            }
+          ],
+          "nota": "A imprensa brasileira situa a final em Bangcoc; a Wikipédia em inglês indica Tóquio, em 25 e 26 de julho."
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Console",
+          "campeao": "FUTEASY_10",
+          "local": "Bangcoc, Tailândia",
+          "detalhe": "eFootball Championship World Finals, no eFootball World Festival. Final: FUTEASY_10 4–3 ETTORITO (Itália).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "eFootball.Open",
+              "url": "https://en.wikipedia.org/wiki/EFootball.Open"
+            },
+            {
+              "titulo": "Brasileiros vencem o eFootball Championship 2026 World Finals no console e mobile",
+              "url": "https://olhardigital.com.br/2026/07/29/games-e-consoles/brasileiros-vencem-o-efootball-championship-2026-world-finals/"
+            }
+          ],
+          "nota": "A imprensa brasileira situa a final em Bangcoc; a Wikipédia em inglês indica Tóquio, em 25 e 26 de julho."
+        }
+      ]
+    },
+    {
+      "id": "magic",
+      "secao": "esports",
+      "esporte": "Magic: The Gathering",
+      "competicao": "Magic: The Gathering World Championship (Wizards of the Coast)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Campeonato Mundial de Magic, disputado desde 1994, é o torneio máximo da Wizards of the Coast, dona do jogo. Magic é jogo de cartas, disputado em papel e também na versão digital, o MTG Arena, em que foi jogado o Mundial de 2020.",
+      "nota": "O título de 2002 foi disputado em papel; o de 2020, no MTG Arena.",
+      "fontes": [
+        {
+          "titulo": "Magic: The Gathering World Championship",
+          "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2002,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Carlos Romão (Jaba)",
+          "local": "Sydney, Austrália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Magic: The Gathering World Championship",
+              "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_World_Championship"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2020,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Paulo Vitor Damo da Rosa (PVDDR)",
+          "local": "Honolulu, Estados Unidos",
+          "detalhe": "World Championship XXVI, de 14 a 16 de fevereiro, que fechou a temporada 2019, com 16 jogadores e disputado no MTG Arena. Venceu o português Márcio Carvalho na grande final. Prêmio de US$ 300 mil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Magic World Championship XXVI Grand Finals",
+              "url": "https://magic.gg/news/magic-world-championship-xxvi-grand-finals-paulo-vitor-damo-da-rosa-vs-marcio-carvalho"
+            },
+            {
+              "titulo": "Magic: The Gathering World Championship",
+              "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering_World_Championship"
+            },
+            {
+              "titulo": "Paulo Vitor Damo da Rosa wins World Championship XXVI",
+              "url": "https://www.hipstersofthecoast.com/2020/02/paulo-vitor-damo-da-rosa-wins-world-championship-xxvi/"
+            }
+          ],
+          "nota": ""
+        }
+      ],
+      "emoji": "🃏"
+    },
+    {
+      "id": "need-for-speed",
+      "secao": "esports",
+      "esporte": "Need for Speed",
+      "competicao": "World Cyber Games",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Electronic Arts nunca organizou mundial de Need for Speed. O torneio de maior nível do jogo era o World Cyber Games, que o teve como modalidade oficial.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "World Cyber Games",
+          "url": "https://en.wikipedia.org/wiki/World_Cyber_Games"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2005,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Giovani Magri (GearGG)",
+          "local": "Singapura",
+          "detalhe": "Jogo: Need for Speed: Underground 2.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Cyber Games 2005",
+              "url": "https://en.wikipedia.org/wiki/World_Cyber_Games_2005"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Rodrigo Nunes (playArt_SpeedNG)",
+          "local": "Seattle, Estados Unidos",
+          "detalhe": "Jogo: Need for Speed: Carbon.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Cyber Games 2007",
+              "url": "https://en.wikipedia.org/wiki/World_Cyber_Games_2007"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "carom3d",
+      "secao": "esports",
+      "esporte": "Carom3D",
+      "competicao": "World Cyber Games",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O Carom3D, jogo de sinuca online, não tinha mundial próprio da produtora; o torneio de maior nível era o World Cyber Games, que o teve como modalidade oficial.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "World Cyber Games",
+          "url": "https://en.wikipedia.org/wiki/World_Cyber_Games"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2007,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Renan Masserani (TheVilMan)",
+          "local": "Seattle, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Cyber Games 2007",
+              "url": "https://en.wikipedia.org/wiki/World_Cyber_Games_2007"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Fernando Rogoski (Pantaneiro)",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Cyber Games 2010",
+              "url": "https://en.wikipedia.org/wiki/World_Cyber_Games_2010"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "guitar-hero",
+      "secao": "esports",
+      "esporte": "Guitar Hero",
+      "competicao": "World Cyber Games",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Activision não organizava mundial de Guitar Hero; o torneio de maior nível do jogo era o World Cyber Games, que o teve como modalidade oficial.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "World Cyber Games",
+          "url": "https://en.wikipedia.org/wiki/World_Cyber_Games"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2009,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Fabio Jardim (caiomenudo13)",
+          "local": "Chengdu, China",
+          "detalhe": "Jogo: Guitar Hero: World Tour.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Cyber Games 2009",
+              "url": "https://en.wikipedia.org/wiki/World_Cyber_Games_2009"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "osu-mania",
+      "secao": "esports",
+      "esporte": "osu!mania (4 teclas)",
+      "competicao": "osu!mania 4K World Cup",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A osu!mania World Cup é o mundial de seleções organizado pela própria equipe do osu!, disputado online em duas categorias, de 4 e de 7 teclas. Os títulos brasileiros são na de 4 teclas.",
+      "nota": "O Brasil foi vice em 2016, 2019 e 2022.",
+      "fontes": [
+        {
+          "titulo": "Tournaments – osu! wiki",
+          "url": "https://osu.ppy.sh/wiki/en/Tournaments"
+        },
+        {
+          "titulo": "osu!mania World Cup – osu! wiki",
+          "url": "https://osu.ppy.sh/wiki/en/Tournaments/MWC"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2020,
+          "genero": "A",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Online",
+          "detalhe": "Na grande final, o Brasil venceu o Japão por 7–2 e, no reset da chave, por 7–3. Equipe: andreymc (capitão), Guilhermeziat, Kyut, Lothus, Remu e SillyFangirl.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "osu!mania World Cup 2020 (4K) – osu! wiki",
+              "url": "https://osu.ppy.sh/wiki/en/Tournaments/MWC/2020_4K"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "A",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Online",
+          "detalhe": "Final: Brasil 7–3 Estados Unidos. Equipe: Amerom (capitão), SillyFangirl, Lothus, Liight00, LeMarcinho e Lenn.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "osu!mania World Cup 2021 (4K) – osu! wiki",
+              "url": "https://osu.ppy.sh/wiki/en/Tournaments/MWC/2021_4K"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "gran-turismo",
+      "secao": "esports",
+      "esporte": "Gran Turismo",
+      "competicao": "FIA Gran Turismo Championships – Nations Cup (final mundial)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Nations Cup, chancelada pela FIA e organizada com a Polyphony Digital, produtora do jogo, é o mundial individual do Gran Turismo desde 2018.",
+      "nota": "O time da Toyota campeão da Manufacturer Series de 2019, com Igor Fraga, tinha pilotos de vários países (ver 'fora').",
+      "fontes": [
+        {
+          "titulo": "Gran Turismo World Series",
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_World_Series"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2018,
+          "genero": "M",
+          "aberta": true,
+          "prova": "",
+          "campeao": "Igor Fraga",
+          "local": "Mônaco",
+          "detalhe": "Final mundial em 25 de novembro. Segundo: Mikail Hizal (Alemanha); terceiro: Cody Nikola Latkovski (Austrália).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil's Igor Fraga (IOF_RACING17) Crowned the First Nations Cup Champion!",
+              "url": "https://www.gran-turismo.com/us/gtsport/livereport/00_1725414.html"
+            },
+            {
+              "titulo": "USF2000 driver Fraga captures world title in Gran Turismo eSports competition",
+              "url": "https://www.indycar.com/news/2018/12/12-18-fraga-wins-gran-turismo-nations-cup"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "dmc-dj",
+      "secao": "premios",
+      "esporte": "Mundial de DJs (DMC)",
+      "competicao": "Discotecagem: DMC World DJ Championships",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O DMC World DJ Championships, disputado desde 1985, é o principal mundial de DJs. Além do título principal (Classic), o evento coroa o campeão da Supremacy, a batalha mano a mano.",
+      "nota": "Nenhum brasileiro venceu o título principal (Classic); Erick Jay foi terceiro em 2019, 2021 e 2023. Os títulos listados são da Supremacy, a batalha mano a mano.",
+      "fontes": [
+        {
+          "titulo": "DMC World DJ Championships – Champions",
+          "url": "https://www.dmcdjchamps.com/champions"
+        },
+        {
+          "titulo": "DMC World DJ Championships",
+          "url": "https://en.wikipedia.org/wiki/DMC_World_DJ_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2016,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Supremacy (batalha)",
+          "campeao": "Erick Jay",
+          "local": "Londres, Inglaterra",
+          "detalhe": "Final em 24 de setembro, no O2 Forum Kentish Town, contra DJ Fummy (Japão).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "DMC World DJ Championships – Champions",
+              "url": "https://www.dmcdjchamps.com/champions"
+            },
+            {
+              "titulo": "NEWS: DJ Yuto Wins The 2016 DMC World Championship",
+              "url": "https://godisinthetvzine.co.uk/2016/10/04/news-dj-yuto-dmc-world-championship"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Supremacy (batalha)",
+          "campeao": "Erick Jay",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "DMC World DJ Championships – Champions",
+              "url": "https://www.dmcdjchamps.com/champions"
+            },
+            {
+              "titulo": "DMC World DJ Championships",
+              "url": "https://virtualdj.com/djs/dmc-championships/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Supremacy (batalha)",
+          "campeao": "DJ Raylan (Raylan Cardoso)",
+          "local": "Tóquio, Japão",
+          "detalhe": "Venceu Nolli na semifinal e K-Swizz (Nova Zelândia) na final, por 3–2 nas bandeiras.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "DMC40 Official Results",
+              "url": "https://www.dmcdjchamps.com/post/dmc40-official-results"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Supremacy (batalha)",
+          "campeao": "DJ Raylan (Raylan Cardoso)",
+          "local": "Londres, Inglaterra",
+          "detalhe": "Final em 14 de novembro, no KOKO. Venceu o brasileiro Shinpa na semifinal e EiON (Japão) na final.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "DMC41 World Finals: Complete Results from Eliminations to the Finals",
+              "url": "https://www.dmcdjchamps.com/post/dmc41-world-finals-complete-results-from-eliminations-to-the-finals"
+            },
+            {
+              "titulo": "Raylan Cardoso conquista bicampeonato mundial de DJs em Londres",
+              "url": "https://catracalivre.com.br/vila-mundo/raylan-cardoso-conquista-bicampeonato-mundial-de-djs-em-londres/"
+            }
+          ],
+          "nota": ""
+        }
+      ],
+      "familia": "musica",
+      "categoria": "premios",
+      "emoji": "🎧"
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Imperial Female, ESL Impact League 2024 (temporadas 5 e 6)",
+      "motivo": "Organização brasileira sem nenhuma jogadora brasileira: o time era da Romênia, da Rússia, da Eslováquia e do Líbano/Suécia."
+    },
+    {
+      "nome": "Esports World Cup (Riade)",
+      "motivo": "Torneio multijogos criado em 2024. Em cada jogo fica abaixo do mundial da produtora, que é o que conta aqui. Brasileiros venceram a PUBG Mobile World Cup de 2024 (Alpha7 Esports) e o Rainbow Six de 2026 (FaZe Clan, time todo brasileiro)."
+    },
+    {
+      "nome": "2Kill, Point Blank World Challenge (2016 e 2018)",
+      "motivo": "Torneio paralelo e menor que o Point Blank International Championship."
+    },
+    {
+      "nome": "Zezinho, FUT Champions Cup 2020",
+      "motivo": "Etapa do circuito da EA, abaixo da FIFA eWorld Cup."
+    },
+    {
+      "nome": "Brasil, Age of Empires II SY Nations Cup 2017",
+      "motivo": "Torneio de seleções organizado pela comunidade, não o mundial de maior nível do jogo."
+    },
+    {
+      "nome": "Carlos Romão (Jaba), Magic Online Championship 2010",
+      "motivo": "Mundial da versão online, abaixo do Campeonato Mundial de Magic."
+    },
+    {
+      "nome": "Erick Jay, DMC Online 2019, DMC All Vinyl 2023 e IDA World Technical 2016",
+      "motivo": "Categorias paralelas do DMC (online e só vinil) e campeonato de outra entidade (IDA), abaixo do título principal e da Supremacy disputados na final mundial."
+    },
+    {
+      "nome": "Igor Fraga e Toyota, Manufacturer Series do Gran Turismo 2019",
+      "motivo": "Título por equipe de fabricante, com pilotos de vários países."
+    },
+    {
+      "nome": "Diegho San, Just Dance no ESWC 2014 e 2015",
+      "motivo": "Venceu o Just Dance no ESWC de 2014 e no da Paris Games Week de 2015, mas não foi confirmado que esse torneio era a final oficial da Ubisoft (Just Dance World Cup). A conferir."
+    }
+  ]
+}

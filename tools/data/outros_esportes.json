@@ -1,0 +1,1057 @@
+{
+  "modalidades": [
+    {
+      "id": "rafting",
+      "secao": "modalidades",
+      "familia": "agua",
+      "categoria": "coletivo",
+      "emoji": "🚣",
+      "esporte": "Rafting",
+      "competicao": "Campeonato Mundial de Rafting (IRF)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "A Federação Internacional de Rafting (IRF) organiza o Campeonato Mundial, a competição de maior nível do esporte. Desde 2010 as edições alternam botes de seis remadores (R6) e de quatro (R4). O título de cada categoria é o da classificação geral, que soma as provas de sprint, confronto direto, slalom e descida.",
+      "nota": "Só entra a categoria adulta (open); sub-19, sub-23 e master ficam fora. Lucas Paulino da Silva, o Core, esteve nos nove títulos masculinos. Faltam conferir os campeões masculinos de 2024 (Banja Luka, Bósnia e Herzegovina) e 2025 (Kampar, Malásia).",
+      "fontes": [
+        {
+          "titulo": "medals top 3 as on website 2022",
+          "url": "https://www.internationalrafting.com/wp-content/uploads/2022/02/medals-top-3-as-on-website-2022.pdf"
+        },
+        {
+          "titulo": "Rafting Champions of the World",
+          "url": "https://internationalrafting.com/?p=54315"
+        },
+        {
+          "titulo": "World Rafting Championship History",
+          "url": "https://internationalrafting.com/?p=632"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Adulto",
+          "campeao": "Seleção Brasileira",
+          "local": "Inje, Coreia do Sul",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Adulto (R6)",
+          "campeao": "Seleção Brasileira",
+          "local": "Rios Vrbas e Tara, Bósnia e Herzegovina e Montenegro",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Adulto (R6)",
+          "campeao": "Seleção Brasileira",
+          "local": "Rotorua, Nova Zelândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Adulto (R4)",
+          "campeao": "Seleção Brasileira",
+          "local": "Foz do Iguaçu, Brasil",
+          "detalhe": "904 pontos, à frente do Japão (871) e da Eslováquia (847).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil dominates the World Rafting Championship",
+              "url": "https://internationalrafting.com/2014/10/brazil-dominates-the-world-rafting-championship/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Adulto (R4)",
+          "campeao": "Seleção Brasileira",
+          "local": "Foz do Iguaçu, Brasil",
+          "detalhe": "888 pontos, à frente da República Tcheca (834) e da Rússia (830).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil dominates the World Rafting Championship",
+              "url": "https://internationalrafting.com/2014/10/brazil-dominates-the-world-rafting-championship/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Adulto (R6)",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio Citarik, Sukabumi, Indonésia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Adulto (R4)",
+          "campeao": "Seleção Brasileira",
+          "local": "Al Ain, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Adulto (R6)",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio Yoshino, Miyoshi, Japão",
+          "detalhe": "Vice: Japão.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Adulto (R6)",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio Tully, Queensland, Austrália",
+          "detalhe": "909 pontos, à frente da Rússia (902).",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Adulto (R4)",
+          "campeao": "Seleção Brasileira",
+          "local": "Rios Vrbas e Tara, Bósnia e Herzegovina",
+          "detalhe": "Vice: Japão.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "patinacao-artistica",
+      "secao": "modalidades",
+      "familia": "rodas",
+      "categoria": "individual",
+      "emoji": "🛼",
+      "esporte": "Patinação artística sobre rodas",
+      "competicao": "Campeonato Mundial de Patinação Artística (World Skate)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A World Skate, federação dos esportes sobre rodas reconhecida pelo COI, organiza o Campeonato Mundial de Patinação Artística, com provas de livre, figuras obrigatórias, combinado (até 2014), dança, pares, inline e equipes de show.",
+      "nota": "Marcel Stürmer, o nome mais conhecido do esporte no Brasil, nunca foi campeão mundial adulto: foi prata no livre em 2011 (Brasília) e 2012 (Auckland) e bronze em 2008 e 2010; venceu os Jogos Mundiais de 2013 e quatro Jogos Pan-Americanos. As equipes de show brasileiras têm pratas e bronzes, sem ouro.",
+      "fontes": [
+        {
+          "titulo": "Artistic Skating World Championships",
+          "url": "https://en.wikipedia.org/wiki/Artistic_Skating_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Inline",
+          "campeao": "Gustavo Casado",
+          "local": "Gold Coast, Austrália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Inline",
+          "campeao": "Gustavo Casado",
+          "local": "Friburgo, Alemanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Livre",
+          "campeao": "Gustavo Casado",
+          "local": "Taipé, Taiwan",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Combinado",
+          "campeao": "Gustavo Casado",
+          "local": "Reus, Espanha",
+          "detalhe": "Última edição da prova de combinado.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Figuras obrigatórias",
+          "campeao": "Felipe Werle",
+          "local": "Nanquim, China",
+          "detalhe": "Disputado nos World Roller Games. 210,70 pontos, à frente do italiano Marco Santucci (208,60) e do argentino Luis De Mattia (205,90).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WRG2017:Artistic Last day for Figures and Inline competitions",
+              "url": "https://www.worldskate.org/artistic/news-artistic/1580-wrg2017-artistic-last-day-for-figures-and-inline-competitions.html"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "patinacao-freestyle",
+      "secao": "modalidades",
+      "familia": "rodas",
+      "categoria": "individual",
+      "emoji": "🛼",
+      "esporte": "Patinação freestyle (roller freestyle)",
+      "competicao": "Campeonato Mundial de Roller Freestyle (World Skate)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A World Skate organiza desde 2017 o Campeonato Mundial de Roller Freestyle, com patins em pistas de park e de street, como no skate. Em 2026 o mundial fez parte dos World Skate Games, em Assunção.",
+      "nota": "",
+      "fontes": [
+        {
+          "titulo": "Roller Freestyle Skating World Championship",
+          "url": "https://en.wikipedia.org/wiki/Roller_Freestyle_Skating_World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Park",
+          "campeao": "Nicolly Machado",
+          "local": "Ostia, Roma, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Roller freestyle Park did a great finals in Ostia",
+              "url": "https://www.worldskate.org/roller-freestyle/news-roller-freestyle/3675-roller-freestyle-park-did-a-great-finals-in-ostia.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Street",
+          "campeao": "Ana Júlia da Silva",
+          "local": "Roma, Itália",
+          "detalhe": "Nicolly Machado foi prata.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Roller Freestyle Street Championships - Colle Oppio Skatepark, Rome",
+              "url": "https://www.worldskate.org/roller-freestyle/news-roller-freestyle/3692-roller-freestyle-street-championships-colle-oppio-skatepark,-rome.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Park",
+          "campeao": "Ana Júlia da Silva",
+          "local": "Sakai, Japão",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil and France dominate as Japan shines at home: 2025 Roller Freestyle World Championships wrap-up",
+              "url": "https://www.worldskate.org/news/46-discipline/roller-freestyle/3827-brazil-and-france-dominate-as-japan-shines-at-home-2025-roller-freestyle-world-championships-wrap-up.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Park",
+          "campeao": "Danilo Senna",
+          "local": "Sakai, Japão",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil and France dominate as Japan shines at home: 2025 Roller Freestyle World Championships wrap-up",
+              "url": "https://www.worldskate.org/news/46-discipline/roller-freestyle/3827-brazil-and-france-dominate-as-japan-shines-at-home-2025-roller-freestyle-world-championships-wrap-up.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Park",
+          "campeao": "Ana Júlia da Silva",
+          "local": "Assunção, Paraguai",
+          "detalhe": "Disputado nos World Skate Games.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "France Sweeps Men's Podium as Brazil Dominates Women's Roller Freestyle Park",
+              "url": "https://www.worldskate.org/roller-freestyle/news-roller-freestyle/3976-france-sweeps-men-s-podium-as-brazil-dominates-women-s-roller-freestyle-park.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Street",
+          "campeao": "Leonardo Cardoso",
+          "local": "Assunção, Paraguai",
+          "detalhe": "Disputado nos World Skate Games. Danilo Senna foi prata.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Skate Games Paraguay 2026: Roller Freestyle Street",
+              "url": "https://www.worldskate.org/roller-freestyle/news-roller-freestyle/3954-world-skate-games-paraguay-2026-roller-freestyle-street.html"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "sumo",
+      "secao": "modalidades",
+      "familia": "lutas",
+      "categoria": "individual",
+      "emoji": "🤼",
+      "esporte": "Sumô",
+      "competicao": "Campeonato Mundial de Sumô (IFS)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O sumô profissional do Japão é uma liga nacional e não tem campeonato mundial. O Mundial da Federação Internacional de Sumô (IFS), disputado desde 1992 por categoria de peso, é a competição entre países de maior nível; o feminino começou em 2001.",
+      "nota": "Só entram as categorias adultas individuais. O Brasil tem muitas pratas e bronzes, entre eles a prata de Luciana Watanabe no peso médio em 2023.",
+      "fontes": [
+        {
+          "titulo": "List of World Sumo Championships medalists (men)",
+          "url": "https://en.wikipedia.org/wiki/List_of_World_Sumo_Championships_medalists_(men)"
+        },
+        {
+          "titulo": "List of World Sumo Championships medalists (women)",
+          "url": "https://en.wikipedia.org/wiki/List_of_World_Sumo_Championships_medalists_(women)"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Peso leve",
+          "campeao": "Cláudio Ikemori",
+          "local": "Wrocław, Polônia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "international sumo federation",
+              "url": "http://www.ifs-sumo.org/19-result-men-i2.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Peso pesado",
+          "campeao": "Fernanda da Costa Pereira",
+          "local": "Riesa, Alemanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "3rd Shinsumo World Championships",
+              "url": "http://www.ifs-sumo.org/pdf/World_Women_3.pdf"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "wushu",
+      "secao": "modalidades",
+      "familia": "lutas",
+      "categoria": "individual",
+      "emoji": "🥋",
+      "esporte": "Wushu (kung fu)",
+      "competicao": "Campeonato Mundial de Wushu (IWUF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Federação Internacional de Wushu (IWUF), reconhecida pelo COI, organiza desde 1991 o Campeonato Mundial, com provas de taolu (formas) e de sanda (combate, antes chamado sanshou).",
+      "nota": "O Brasil sediou a edição de 2025, em Brasília, sem ouro brasileiro.",
+      "fontes": [
+        {
+          "titulo": "World Wushu Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Wushu_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1991,
+          "genero": "M",
+          "prova": "Sanshou até 85 kg",
+          "campeao": "James Ayres",
+          "local": "Pequim, China",
+          "detalhe": "Primeira edição do mundial.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1991 World Wushu Championships",
+              "url": "https://en.wikipedia.org/wiki/1991_World_Wushu_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Sanda até 80 kg",
+          "campeao": "Eduardo Fujihira",
+          "local": "Ierevan, Armênia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2001 World Wushu Championships",
+              "url": "https://en.wikipedia.org/wiki/2001_World_Wushu_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Baguazhang (taolu)",
+          "campeao": "Tania Sakanaka",
+          "local": "Jacarta, Indonésia",
+          "detalhe": "Primeira vez que a prova feminina de baguazhang entrou no mundial.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 World Wushu Championships",
+              "url": "https://en.wikipedia.org/wiki/2015_World_Wushu_Championships"
+            },
+            {
+              "titulo": "Tania Sakanaka",
+              "url": "https://en.wikipedia.org/wiki/Tania_Sakanaka"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "queda-de-braco",
+      "secao": "modalidades",
+      "familia": "outras",
+      "categoria": "individual",
+      "emoji": "💪",
+      "esporte": "Queda de braço",
+      "competicao": "Campeonato Mundial de Queda de Braço (WAF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "A Federação Mundial de Queda de Braço (WAF) organiza o Campeonato Mundial, disputado por categoria de peso e, em cada uma, com a mão direita e com a esquerda: cada mão dá um título.",
+      "nota": "Lista incompleta: foram conferidas só as edições de 1995 e 1998 e, nas demais, apenas a categoria mais pesada. Ficam fora as categorias master, júnior e para atletas com deficiência, em que brasileiros também venceram.",
+      "fontes": [
+        {
+          "titulo": "World Armwrestling Championship",
+          "url": "https://en.wikipedia.org/wiki/World_Armwrestling_Championship"
+        },
+        {
+          "titulo": "1995 WAF World Championships",
+          "url": "https://web.archive.org/web/20170430152504/http://www.cawf.ca/1995worlds.html"
+        },
+        {
+          "titulo": "1998 WAF World Championships",
+          "url": "https://web.archive.org/web/20170429125851/http://www.cawf.ca/1998worlds.html"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1995,
+          "genero": "F",
+          "prova": "Mão direita até 45 kg",
+          "campeao": "Maria Cristina Menendez",
+          "local": "Campinas, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1995,
+          "genero": "M",
+          "prova": "Mão direita acima de 110 kg",
+          "campeao": "Glauco Prior",
+          "local": "Campinas, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Grafado Giacco Prior no resultado da época."
+        },
+        {
+          "ano": 1995,
+          "genero": "M",
+          "prova": "Mão esquerda até 90 kg",
+          "campeao": "Márcio Barbosa",
+          "local": "Campinas, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "F",
+          "prova": "Mão direita até 45 kg",
+          "campeao": "Maria Cristina Menendez",
+          "local": "Thunder Bay, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Grafada Maria Menendes no resultado da época."
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Mão direita acima de 110 kg",
+          "campeao": "Glauco Prior",
+          "local": "Thunder Bay, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Mão direita até 50 kg",
+          "campeao": "Valdomiro Souza",
+          "local": "Thunder Bay, Canadá",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Grafado Valdomino Sousa no resultado; um Valdomiro Souza venceu a categoria para atletas com deficiência no mesmo mundial."
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Mão direita até 65 kg",
+          "campeao": "Alancarter Rodrigues",
+          "local": "Thunder Bay, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Mão direita até 90 kg",
+          "campeao": "Márcio Barbosa",
+          "local": "Thunder Bay, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Mão esquerda acima de 110 kg",
+          "campeao": "Glauco Prior",
+          "local": "Thunder Bay, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Mão esquerda até 90 kg",
+          "campeao": "Márcio Barbosa",
+          "local": "Thunder Bay, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "powerlifting",
+      "secao": "modalidades",
+      "familia": "outras",
+      "categoria": "individual",
+      "esporte": "Powerlifting",
+      "competicao": "Campeonato Mundial de Powerlifting (IPF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "A Federação Internacional de Powerlifting (IPF), que leva o esporte aos Jogos Mundiais, organiza dois mundiais adultos por ano: o equipado, com roupas de apoio, e o clássico, sem elas. Os dois contam, cada um por categoria de peso.",
+      "nota": "O Brasil não tem campeão mundial adulto no masculino; Eric Oishi (2008) e David Coimbra (2017) foram prata. Cicera Tavares foi prata no equipado em 2014, 2016, 2017 e 2025. Falta conferir por completo o equipado feminino de 2022 a 2026.",
+      "fontes": [
+        {
+          "titulo": "List of IPF world champions in powerlifting (equipped)",
+          "url": "https://en.wikipedia.org/wiki/List_of_IPF_world_champions_in_powerlifting_(equipped)"
+        },
+        {
+          "titulo": "List of IPF world champions in powerlifting (classic)",
+          "url": "https://en.wikipedia.org/wiki/List_of_IPF_world_champions_in_powerlifting_(classic)"
+        },
+        {
+          "titulo": "Ana Castellain",
+          "url": "https://goodlift.info/lifter.php?lid=5936"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Equipado até 72 kg",
+          "campeao": "Ana Castellain",
+          "local": "Stavanger, Noruega",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Clássico até 84 kg",
+          "campeao": "Ana Castellain",
+          "local": "Killeen, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Equipado até 72 kg",
+          "campeao": "Ana Castellain",
+          "local": "Orlando, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Clássico até 72 kg",
+          "campeao": "Ana Castellain",
+          "local": "Calgary, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Equipado até 69 kg",
+          "campeao": "Ana Castellain",
+          "local": "Stavanger, Noruega",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ana Castellain",
+              "url": "https://goodlift.info/lifter.php?lid=5936"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "tiro-esportivo",
+      "secao": "modalidades",
+      "familia": "outras",
+      "categoria": "individual",
+      "esporte": "Tiro esportivo",
+      "competicao": "Campeonato Mundial de Tiro (ISSF)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "A Federação Internacional de Tiro Esportivo (ISSF) organiza o Campeonato Mundial, o de maior nível do tiro com carabina, pistola e espingarda. Contam também as provas que não são olímpicas, como a pistola de fogo central, e as provas por equipes.",
+      "nota": "Em 2010 Júlio Almeida também foi prata na prova individual da pistola de fogo central. Brasileiros venceram no júnior (Leonardo Lustoza, fossa olímpica, 2019), que não conta aqui. Não foram conferidos os mundiais de espingarda de 2021 a 2026.",
+      "fontes": [
+        {
+          "titulo": "ISSF 25 meter center-fire pistol",
+          "url": "https://en.wikipedia.org/wiki/ISSF_25_meter_center-fire_pistol"
+        },
+        {
+          "titulo": "ISSF World Shooting Championships",
+          "url": "https://en.wikipedia.org/wiki/ISSF_World_Shooting_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Pistola de fogo central 25 m por equipes",
+          "campeao": "Júlio Almeida, Emerson Duarte e José Carlos Batista",
+          "local": "Munique, Alemanha",
+          "detalhe": "1.748 pontos, à frente da França (1.739) e da Coreia do Sul (1.735).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2010 ISSF World Shooting Championships",
+              "url": "https://en.wikipedia.org/wiki/2010_ISSF_World_Shooting_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Pistola de fogo central 25 m",
+          "campeao": "Júlio Almeida",
+          "local": "Changwon, Coreia do Sul",
+          "detalhe": "591 pontos, à frente do alemão Christian Reitz (588) e do ucraniano Pavlo Korostylov (586).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2018 ISSF World Shooting Championships",
+              "url": "https://en.wikipedia.org/wiki/2018_ISSF_World_Shooting_Championships"
+            },
+            {
+              "titulo": "Júlio Almeida",
+              "url": "https://en.wikipedia.org/wiki/J%C3%BAlio_Almeida"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "tiro-pratico",
+      "secao": "modalidades",
+      "familia": "outras",
+      "categoria": "individual",
+      "esporte": "Tiro prático (IPSC)",
+      "competicao": "World Shoot de espingarda da IPSC",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "A Confederação Internacional de Tiro Prático (IPSC) organiza os World Shoots, campeonatos mundiais de cada arma (pistola, espingarda, carabina e Action Air). Cada divisão de equipamento dá um título, e a categoria geral é aberta a homens e mulheres.",
+      "nota": "Na pistola, o melhor brasileiro na categoria geral foi Augusto Ribas, prata na divisão Modified em 2005. Brasileiros venceram nas categorias júnior e sênior, que não contam aqui. Não foi conferido o World Shoot de espingarda de 2026, em Corinto, na Grécia.",
+      "fontes": [
+        {
+          "titulo": "IPSC Shotgun World Shoots",
+          "url": "https://en.wikipedia.org/wiki/IPSC_Shotgun_World_Shoots"
+        },
+        {
+          "titulo": "IPSC Handgun World Shoots",
+          "url": "https://en.wikipedia.org/wiki/IPSC_Handgun_World_Shoots"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2023,
+          "genero": "M",
+          "aberta": true,
+          "prova": "Espingarda, divisão Standard",
+          "campeao": "Lucas Roth de Oliveira",
+          "local": "Pattaya, Tailândia",
+          "detalhe": "Categoria geral, à frente do finlandês Jani Kössi e do britânico Joshua Kenny. Primeiro brasileiro campeão mundial de IPSC na espingarda.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil no topo do tiro esportivo: Lucas Roth, do Team CBC, é Campeão Mundial de IPSC Shotgun na Tailândia",
+              "url": "https://www.cbc.com.br/brasil-no-topo-do-tiro-esportivo-lucas-roth-do-team-cbc-e-campeao-mundial-de-ipsc-shotgun-na-tailandia"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "aquatlo",
+      "secao": "modalidades",
+      "familia": "pista",
+      "categoria": "individual",
+      "emoji": "🏃",
+      "esporte": "Aquatlo",
+      "competicao": "Campeonato Mundial de Aquatlo (World Triathlon)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "O aquatlo junta corrida, natação e corrida. A World Triathlon (antes ITU), federação do triatlo, organiza o Campeonato Mundial desde 1998; só conta a prova elite.",
+      "nota": "Antônio Mansur venceu aos 40 anos, depois de duas pratas (2007 e 2008), e disse que era a última prova internacional dele.",
+      "fontes": [
+        {
+          "titulo": "World Triathlon Aquathlon Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Triathlon_Aquathlon_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "Elite",
+          "campeao": "Sandra Soldan",
+          "local": "Cancún, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "Elite",
+          "campeao": "Carla Moreno",
+          "local": "Queenstown, Nova Zelândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Elite",
+          "campeao": "Antônio Mansur",
+          "local": "Gold Coast, Austrália",
+          "detalhe": "29min12s.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Warriner and Mansur Crowned ITU Aquathlon World Champions",
+              "url": "https://triathlon.org/news/warriner-and-mansur-crowned-itu-aquathlon-world-champions"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "ultramaratona-100-km",
+      "secao": "modalidades",
+      "familia": "pista",
+      "categoria": "individual",
+      "esporte": "Ultramaratona (100 km)",
+      "competicao": "Campeonato Mundial de 100 km (IAU)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Associação Internacional de Ultracorredores (IAU), ligada à World Athletics, organiza desde 1987 o Mundial de 100 km em estrada, a principal disputa de título mundial da ultramaratona. Nas primeiras edições, a disputa também era chamada de Copa do Mundo.",
+      "nota": "Os mundiais de 50 km e de 24 horas da IAU não têm campeão brasileiro. No feminino, o melhor resultado é o bronze de Maria Venâncio nos 100 km de 1998.",
+      "fontes": [
+        {
+          "titulo": "IAU 100 km World Championships",
+          "url": "https://en.wikipedia.org/wiki/IAU_100_km_World_Championships"
+        },
+        {
+          "titulo": "Valmir Nunes",
+          "url": "https://en.wikipedia.org/wiki/Valmir_Nunes"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1991,
+          "genero": "M",
+          "prova": "100 km",
+          "campeao": "Valmir Nunes",
+          "local": "Faenza, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1995,
+          "genero": "M",
+          "prova": "100 km",
+          "campeao": "Valmir Nunes",
+          "local": "Winschoten, Países Baixos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "skimboard",
+      "secao": "modalidades",
+      "familia": "agua",
+      "categoria": "individual",
+      "emoji": "🏄",
+      "esporte": "Skimboard",
+      "competicao": "Circuito mundial profissional (United Skim Tour)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "O skimboard não tem federação internacional. O título mundial é o do United Skim Tour, que se apresenta como o circuito profissional mundial do esporte e dá o título ao fim de cada temporada.",
+      "nota": "Lucas Fink, do Rio de Janeiro, foi o primeiro campeão do circuito que não era dos EUA. Não foram conferidas as temporadas de 2020 e 2021 nem as campeãs femininas anteriores a 2022.",
+      "fontes": [
+        {
+          "titulo": "United Skim Tour - The World's Professional Skimboard Tour",
+          "url": "https://unitedskimtour.org"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Profissional",
+          "campeao": "Lucas Fink",
+          "local": "",
+          "detalhe": "Título garantido na etapa de Vilano Beach, na Flórida.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazilain Skimboarder Lucas Fink Clinches His First UST Championship Title",
+              "url": "https://unitedskimtour.org/?p=1845"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Profissional",
+          "campeao": "Lucas Fink",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Profissional",
+          "campeao": "Lucas Fink",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Profissional",
+          "campeao": "Lucas Fink",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Profissional",
+          "campeao": "Lucas Fink",
+          "local": "",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Stand up paddle",
+      "motivo": "Há três títulos mundiais em disputa e nenhum claramente acima dos outros: o Mundial da ISA, o da ICF (desde 2019) e o circuito profissional. No Mundial da ISA, brasileiros venceram o SUP surfe (Nicole Pacelli em 2013; Luiz Diniz em 2017, 2018, 2022 e 2025), o sprint (Arthur Carvalho em 2018, David Leão em 2024) e a longa distância (Vinnicius Martins em 2019)."
+    },
+    {
+      "nome": "Patinação de velocidade (World Skate)",
+      "motivo": "Nenhum brasileiro foi campeão mundial adulto."
+    },
+    {
+      "nome": "Futebol freestyle",
+      "motivo": "Não há federação reconhecida, e dois torneios se apresentam como mundiais: o Red Bull Street Style e o Super Ball. Ricardinho (Ricardo Chahini) venceu o Red Bull Street Style em 2019."
+    },
+    {
+      "nome": "Breaking",
+      "motivo": "Neguin venceu o Red Bull BC One em 2010, em Tóquio, mas é um torneio a convite organizado por uma empresa. No Mundial da WDSF, disputado desde 2019, nenhum brasileiro venceu."
+    },
+    {
+      "nome": "Pentatlo moderno",
+      "motivo": "Nenhum título mundial adulto; Yane Marques foi prata em 2013 e bronze em 2015."
+    },
+    {
+      "nome": "Ironman e triatlo de longa distância",
+      "motivo": "Nenhum título. Fernanda Keller foi bronze seis vezes no Mundial de Ironman, em Kona (1994, 1995, 1997, 1998, 1999 e 2000); Reinaldo Colucci foi bronze no Mundial de Longa Distância da World Triathlon em 2021."
+    },
+    {
+      "nome": "BMX",
+      "motivo": "Nenhum título mundial elite da UCI; o melhor resultado é o bronze de Anderson de Souza na corrida em 2018."
+    },
+    {
+      "nome": "Va'a (canoa polinésia)",
+      "motivo": "Nos mundiais da IVF disputados no Brasil (Rio de Janeiro, 2014, e Niterói, 2025), os ouros brasileiros vieram de categorias de base, que não contam aqui."
+    },
+    {
+      "nome": "Muay thai (IFMA)",
+      "motivo": "Não encontramos brasileiro campeão no Mundial adulto da IFMA."
+    },
+    {
+      "nome": "Kendo",
+      "motivo": "O Brasil tem pratas e bronzes no Mundial da Federação Internacional de Kendo, mas nenhum ouro."
+    },
+    {
+      "nome": "Parapente",
+      "motivo": "Nenhum título mundial da FAI; Frank Brown foi vice-campeão em 2003."
+    },
+    {
+      "nome": "Surdolimpíadas e mundiais para surdos (ICSD)",
+      "motivo": "Esporte para surdos, fora do movimento paralímpico, como o futsal de surdos. O primeiro ouro do Brasil nas Surdolimpíadas foi o de Guilherme Maia nos 200 m livre, em Samsun, na Turquia, em 2017."
+    }
+  ]
+}

@@ -1,0 +1,1531 @@
+{
+  "modalidades": [
+    {
+      "id": "atletismo-paralimpico",
+      "secao": "modalidades",
+      "esporte": "Atletismo paralímpico",
+      "competicao": "Campeonato Mundial de Atletismo Paralímpico (World Para Athletics)",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "parcial",
+      "porque": "É o campeonato de maior nível do atletismo paralímpico fora dos Jogos Paralímpicos, organizado pelo Comitê Paralímpico Internacional (IPC) por meio do World Para Athletics. Existe desde 1994 (Berlim); chamou-se IPC Athletics World Championships até 2015 e World Para Athletics Championships a partir de 2017.",
+      "nota": "Ouros por edição, conferidos com o quadro de medalhas oficial: 2006: 4; 2011: 12; 2013: 16; 2015: 8; 2017: 8; 2019: 14; 2023: 14; 2024: 19; 2025: 15 (todas as contagens batem). Edições sem quadro de medalhas disponível: 1994 (Berlim): 6 vitórias achadas na súmula oficial digitalizada, lida por OCR e conferida página a página nas vitórias, sem garantia de que a busca pegou tudo; 1998 (Birmingham): nenhuma fonte com resultados encontrada, edição não listada; 2002 (Villeneuve-d'Ascq): 6 ouros no livro de resultados, que não traz os revezamentos nem o quadro de medalhas. Em 2024 e 2025, as listas de medalhistas e os resultados vêm dos livros oficiais de resultados. Até 2011 os guias de atletas T11/T12 não recebiam medalha; nas edições antigas o guia só aparece quando a súmula o registra.",
+      "fontes": [
+        {
+          "titulo": "Medal Standings – IPC Athletics World Championships Christchurch 2011",
+          "url": "https://web.archive.org/web/20110206034630/http://202.50.239.38/results/AT000000000000000..C95.ENG.11.0.pdf"
+        },
+        {
+          "titulo": "2011 IPC Athletics World Championships",
+          "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships"
+        },
+        {
+          "titulo": "Medallists by Event – Lyon 2013 IPC Athletics World Championships",
+          "url": "https://www.paralympic.org/static/info/lyon/resIPC/pdf/LY2013/AT/LY2013_AT_C93_AT0000000.pdf"
+        },
+        {
+          "titulo": "Medal Standings – Lyon 2013 IPC Athletics World Championships",
+          "url": "https://www.paralympic.org/static/info/lyon/resIPC/pdf/LY2013/AT/LY2013_AT_C95_AT0000000.pdf"
+        },
+        {
+          "titulo": "2013 IPC Athletics World Championships Lyon – Results Book",
+          "url": "https://www.paralympic.org/sites/default/files/2025-05/130805143217096_Final_ResultsBook_AT_4.pdf"
+        },
+        {
+          "titulo": "Medallists by Event – Doha 2015 IPC Athletics World Championships",
+          "url": "https://www.paralympic.org/static/info/doha-2015/resIPC/pdf/QA2015/AT/QA2015_AT_C93_AT0000000.pdf"
+        },
+        {
+          "titulo": "Medal Standings – Doha 2015 IPC Athletics World Championships",
+          "url": "https://www.paralympic.org/static/info/doha-2015/resIPC/pdf/QA2015/AT/QA2015_AT_C95_AT0000000.pdf"
+        },
+        {
+          "titulo": "Doha 2015 IPC Athletics World Championships – Results Book",
+          "url": "https://www.paralympic.org/sites/default/files/2025-04/151109135241427_2015_11_09_ResultBook_WPA_Doha_2015_WCH_1.pdf"
+        },
+        {
+          "titulo": "Medallists by Event – London 2017 World Para Athletics Championships",
+          "url": "https://www.paralympic.org/static/info/resLO2017/pdf/LO2017/AT/LO2017_AT_C93_AT0000000.pdf"
+        },
+        {
+          "titulo": "Medal Standings – London 2017 World Para Athletics Championships",
+          "url": "https://www.paralympic.org/static/info/resLO2017/pdf/LO2017/AT/LO2017_AT_C95_AT0000000.pdf"
+        },
+        {
+          "titulo": "London 2017 World Para Athletics Championships – Results Book",
+          "url": "https://www.paralympic.org/sites/default/files/2024-07/170728152220883_ResultBook_London2017.pdf"
+        },
+        {
+          "titulo": "Medallists by Event – Dubai 2019 World Para Athletics Championships",
+          "url": "https://www.paralympic.org/static/info/resATDU19/pdf/ATDU19/AT/ATDU19_AT_C93_AT0000000.pdf"
+        },
+        {
+          "titulo": "Medal Standings – Dubai 2019 World Para Athletics Championships",
+          "url": "https://www.paralympic.org/static/info/resATDU19/pdf/ATDU19/AT/ATDU19_AT_C95_AT0000000.pdf"
+        },
+        {
+          "titulo": "Dubai 2019 World Para Athletics Championships – Results Book",
+          "url": "https://www.paralympic.org/sites/default/files/2024-07/World_Para_Athletics_Championships_Dubai2019_compressed.pdf"
+        },
+        {
+          "titulo": "Medallists by Event – Paris 2023 Para Athletics World Championships",
+          "url": "https://www.paralympic.org/static/info/resATHD23/pdf/ATHD23/AT/ATHD23_AT_C93_AT0000000.pdf"
+        },
+        {
+          "titulo": "Medal Standings – Paris 2023 Para Athletics World Championships",
+          "url": "https://www.paralympic.org/static/info/resATHD23/pdf/ATHD23/AT/ATHD23_AT_C95_AT0000000.pdf"
+        },
+        {
+          "titulo": "Official Results Book – Paris 2023 Para Athletics World Championships",
+          "url": "https://www.paralympic.org/sites/default/files/2024-07/Official%20Results%20Book%20Paris%202023%20Para%20Athletics%20World%20Chamionships_2.0.pdf"
+        },
+        {
+          "titulo": "Results Book – Kobe 2024 Para Athletics World Championships",
+          "url": "https://www.paralympic.org/sites/default/files/2024-06/Results%20Book%20Kobe%202024_v2.0_compressed.pdf"
+        },
+        {
+          "titulo": "Results Book – New Delhi 2025 World Para Athletics Championships",
+          "url": "https://www.paralympic.org/sites/default/files/2025-10/WPA%20-%20New%20Delhi%202025%20Results%20Book.pdf"
+        },
+        {
+          "titulo": "2025 World Para Athletics Championships",
+          "url": "https://en.wikipedia.org/wiki/2025_World_Para_Athletics_Championships"
+        },
+        {
+          "titulo": "Result Book – IPC Athletics World Championships Assen 2006",
+          "url": "https://web.archive.org/web/20160922145849/http://www.jobosport.nl/userfiles/documents/30.pdf"
+        },
+        {
+          "titulo": "Medaillenspiegel der Leichtathletik-Weltmeisterschaften der Behinderten 2006",
+          "url": "https://de.wikipedia.org/wiki/Leichtathletik-Weltmeisterschaften_der_Behinderten_2006/Medaillenspiegel"
+        },
+        {
+          "titulo": "Résultats – IPC Athletics World Championships Villeneuve d'Ascq 2002",
+          "url": "https://web.archive.org/web/20210826201316/http://www.jobosport.nl/userfiles/documents/35.pdf"
+        },
+        {
+          "titulo": "Results List – IPC Athletics World Championships Berlin 1994",
+          "url": "https://web.archive.org/web/20210826201001/http://www.jobosport.nl/userfiles/documents/28.pdf"
+        },
+        {
+          "titulo": "World Para Athletics Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Para_Athletics_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "100 m T50",
+          "campeao": "Miracema Ferraz",
+          "local": "Berlim, Alemanha",
+          "detalhe": "35,80 s",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Só duas atletas na final; não foi possível confirmar se houve entrega de medalha."
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "400 m T50",
+          "campeao": "Miracema Ferraz",
+          "local": "Berlim, Alemanha",
+          "detalhe": "2:17,23",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "Só duas atletas na final; não foi possível confirmar se houve entrega de medalha."
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "Arremesso de peso F55",
+          "campeao": "Suely Guimarães",
+          "local": "Berlim, Alemanha",
+          "detalhe": "6,96 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Final com três atletas."
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "Lançamento de dardo F42",
+          "campeao": "Elessandra Oliveira",
+          "local": "Berlim, Alemanha",
+          "detalhe": "26,78 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "Lançamento de dardo F55",
+          "campeao": "Suely Guimarães",
+          "local": "Berlim, Alemanha",
+          "detalhe": "16,24 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Final com três atletas."
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "Lançamento de disco F55",
+          "campeao": "Suely Guimarães",
+          "local": "Berlim, Alemanha",
+          "detalhe": "22,06 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Final com três atletas."
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "100 m T13",
+          "campeao": "André Andrade",
+          "local": "Villeneuve-d'Ascq (Lille), França",
+          "detalhe": "11,05 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "100 m T46",
+          "campeao": "Antônio Delfino",
+          "local": "Villeneuve-d'Ascq (Lille), França",
+          "detalhe": "10,99 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "200 m T13",
+          "campeao": "André Andrade",
+          "local": "Villeneuve-d'Ascq (Lille), França",
+          "detalhe": "22,37 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "400 m T13",
+          "campeao": "André Andrade",
+          "local": "Villeneuve-d'Ascq (Lille), França",
+          "detalhe": "49,46 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "400 m T46",
+          "campeao": "Antônio Delfino",
+          "local": "Villeneuve-d'Ascq (Lille), França",
+          "detalhe": "49,04 s (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "Lançamento de disco F57",
+          "campeao": "Suely Guimarães",
+          "local": "Villeneuve-d'Ascq (Lille), França",
+          "detalhe": "23,58 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Ádria Santos",
+          "local": "Assen, Países Baixos",
+          "detalhe": "12,70 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia não listado nos resultados oficiais."
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Assen, Países Baixos",
+          "detalhe": "26,32 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia não listado nos resultados oficiais. A chinesa Wu Chunmiao, segunda, fez o mesmo tempo."
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "1.500 m T12",
+          "campeao": "Odair Santos",
+          "local": "Assen, Países Baixos",
+          "detalhe": "3:50,66 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Prova T12; nenhum guia listado nos resultados oficiais."
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Maratona T46",
+          "campeao": "Tito Sena",
+          "local": "Assen, Países Baixos",
+          "detalhe": "2:33:31",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Women's 100 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Women%27s_100_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "100 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "11,38 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Men's 100 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Men%27s_100_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "100 m T46",
+          "campeao": "Yohansson Nascimento",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "11,01 s (recorde mundial da classe T45)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Men's 100 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Men%27s_100_metres"
+            }
+          ],
+          "nota": "Atleta da classe T45."
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Women's 200 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Women%27s_200_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "200 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "22,97 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Men's 200 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Men%27s_200_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "400 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Women's 400 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Women%27s_400_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "400 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "51,19 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Men's 400 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Men%27s_400_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Odair Santos",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "4:04,70 (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Men's 1500 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Men%27s_1500_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "5.000 m T11",
+          "campeao": "Odair Santos",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "15:16,87 (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Men's 5000 metres",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Men%27s_5000_metres"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "10.000 m T11",
+          "campeao": "Odair Santos",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "32:13,02 (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Odair Santos",
+              "url": "https://en.wikipedia.org/wiki/Odair_Santos"
+            },
+            {
+              "titulo": "2013 IPC Athletics World Championships Lyon – Results Book",
+              "url": "https://www.paralympic.org/sites/default/files/2025-05/130805143217096_Final_ResultsBook_AT_4.pdf"
+            }
+          ],
+          "nota": "A página da prova na Wikipédia só lista a classe T54; o ouro consta na página do atleta e o recorde do campeonato (32:13,02, Christchurch, 23/01/2011) aparece no livro oficial de resultados de Lyon 2013. Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Lançamento de dardo F38",
+          "campeao": "Shirlene Coelho",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "32,85 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Women's javelin throw",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Women%27s_javelin_throw"
+            }
+          ],
+          "nota": "Shirlene é da classe F37."
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Revezamento 4x100 m T11-13",
+          "campeao": "Ádria Santos, Ana Tércia Soares, Jerusa Geber e Terezinha Guilhermina",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 IPC Athletics World Championships – Women's 4 × 100 metres relay",
+              "url": "https://en.wikipedia.org/wiki/2011_IPC_Athletics_World_Championships_%E2%80%93_Women%27s_4_%C3%97_100_metres_relay"
+            }
+          ],
+          "nota": "Guia não identificado nas fontes consultadas (em 2011 os guias não recebiam medalha)."
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Lyon, França",
+          "detalhe": "12,16 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Guilherme Santana."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "100 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Lyon, França",
+          "detalhe": "11,45 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Laércio Alves Martins (grafado 'Lorenzo Alves Martins' na lista oficial de medalhistas e na súmula dos 100 m; a súmula dos 200 m traz 'Laercio Martins', com a mesma data de nascimento)."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "100 m T43",
+          "campeao": "Alan Fonteles",
+          "local": "Lyon, França",
+          "detalhe": "10,80 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Lyon, França",
+          "detalhe": "24,74 s (igualou o recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Guilherme Santana."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "200 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Lyon, França",
+          "detalhe": "22,55 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Laércio Alves Martins (grafado 'Lorenzo Alves Martins' na lista oficial de medalhistas)."
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "200 m T38",
+          "campeao": "Verônica Hipólito",
+          "local": "Lyon, França",
+          "detalhe": "27,49 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "200 m T43",
+          "campeao": "Alan Fonteles",
+          "local": "Lyon, França",
+          "detalhe": "20,66 s (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "200 m T46",
+          "campeao": "Yohansson Nascimento",
+          "local": "Lyon, França",
+          "detalhe": "21,91 s (recorde mundial da classe T45)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Atleta da classe T45."
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "400 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Lyon, França",
+          "detalhe": "56,56 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Guilherme Santana."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "400 m T11",
+          "campeao": "Daniel Silva",
+          "local": "Lyon, França",
+          "detalhe": "50,38 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Wendell Souza."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "400 m T44",
+          "campeao": "Alan Fonteles",
+          "local": "Lyon, França",
+          "detalhe": "48,58 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Atleta da classe T43."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "800 m T11",
+          "campeao": "Odair Santos",
+          "local": "Lyon, França",
+          "detalhe": "2:00,50 (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Carlos Antônio dos Santos."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Odair Santos",
+          "local": "Lyon, França",
+          "detalhe": "4:06,51",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Carlos Antônio dos Santos."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "5.000 m T11",
+          "campeao": "Odair Santos",
+          "local": "Lyon, França",
+          "detalhe": "15:33,37",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guias: Carlos Antônio dos Santos e Samuel Nascimento."
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Lançamento de disco F41",
+          "campeao": "Jonathan Santos",
+          "local": "Lyon, França",
+          "detalhe": "43,11 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Salto em distância T11",
+          "campeao": "Lorena Spoladore",
+          "local": "Lyon, França",
+          "detalhe": "4,37 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Nenhum guia listado nos resultados oficiais."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "200 m T11",
+          "campeao": "Felipe Gomes",
+          "local": "Doha, Catar",
+          "detalhe": "22,83 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Jorge Augusto Pereira Borges."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "200 m T47",
+          "campeao": "Yohansson Nascimento",
+          "local": "Doha, Catar",
+          "detalhe": "21,90 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Atleta da classe T46 nos resultados oficiais."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "400 m T11",
+          "campeao": "Daniel Silva",
+          "local": "Doha, Catar",
+          "detalhe": "50,95 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Heitor de Oliveira Sales."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "400 m T20",
+          "campeao": "Daniel Martins",
+          "local": "Doha, Catar",
+          "detalhe": "48,27 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "800 m T11",
+          "campeao": "Renata Teixeira",
+          "local": "Doha, Catar",
+          "detalhe": "2:24,31",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Fernando Ribeiro Júnior."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Odair Santos",
+          "local": "Doha, Catar",
+          "detalhe": "4:08,48",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Carlos Antônio dos Santos."
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Lançamento de dardo F37",
+          "campeao": "Shirlene Coelho",
+          "local": "Doha, Catar",
+          "detalhe": "37,03 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Salto em distância T11",
+          "campeao": "Silvânia Costa",
+          "local": "Doha, Catar",
+          "detalhe": "5,04 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Nenhum guia listado nos resultados oficiais."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m T37",
+          "campeao": "Mateus Evangelista",
+          "local": "Londres, Reino Unido",
+          "detalhe": "11,48 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Londres, Reino Unido",
+          "detalhe": "10,53 s (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "200 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Londres, Reino Unido",
+          "detalhe": "21,21 s (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "400 m T20",
+          "campeao": "Daniel Martins",
+          "local": "Londres, Reino Unido",
+          "detalhe": "47,66 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Arremesso de peso F57",
+          "campeao": "Thiago Paulino",
+          "local": "Londres, Reino Unido",
+          "detalhe": "14,31 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Lançamento de disco F11",
+          "campeao": "Alessandro Silva",
+          "local": "Londres, Reino Unido",
+          "detalhe": "43,32 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Lançamento de disco F52",
+          "campeao": "André Rocha",
+          "local": "Londres, Reino Unido",
+          "detalhe": "23,80 m (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Lançamento de disco F57",
+          "campeao": "Thiago Paulino",
+          "local": "Londres, Reino Unido",
+          "detalhe": "46,58 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "11,80 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Gabriel Aparecido dos Santos Garcia."
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "100 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "10,95 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Anderson Machado dos Santos."
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "10,44 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "400 m T11",
+          "campeao": "Thalita Simplício",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "56,85 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Felipe Veloso da Silva."
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "400 m T13",
+          "campeao": "Rayane Soares",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "57,30 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "400 m T20",
+          "campeao": "Daniel Martins",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "47,62 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "400 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "47,87 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Júlio César Agripino",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "4:07,02",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Lutimar Abreu Paes."
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Arremesso de peso F57",
+          "campeao": "Thiago Paulino",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "14,68 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Lançamento de dardo F57",
+          "campeao": "Cícero Nobre",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "49,26 m (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Lançamento de disco F11",
+          "campeao": "Alessandro Silva",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "46,10 m (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Lançamento de disco F37",
+          "campeao": "João Victor Teixeira",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "52,76 m (recorde das Américas)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Lançamento de disco F53",
+          "campeao": "Elizabeth Gomes",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "16,89 m (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Atleta da classe F52 nos resultados oficiais."
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Lançamento de disco F56",
+          "campeao": "Claudiney Batista",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "45,92 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Paris, França",
+          "detalhe": "11,86 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Gabriel Aparecido dos Santos Garcia."
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "100 m T37",
+          "campeao": "Ricardo Mendonça",
+          "local": "Paris, França",
+          "detalhe": "11,21 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Paris, França",
+          "detalhe": "10,37 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Paris, França",
+          "detalhe": "24,63 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Gabriel Aparecido dos Santos Garcia."
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "200 m T37",
+          "campeao": "Ricardo Mendonça",
+          "local": "Paris, França",
+          "detalhe": "22,59 s (igualou o recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "400 m T11",
+          "campeao": "Thalita Simplício",
+          "local": "Paris, França",
+          "detalhe": "56,60 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Felipe Veloso da Silva."
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "400 m T11",
+          "campeao": "Felipe Gomes",
+          "local": "Paris, França",
+          "detalhe": "51,00 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Jonas de Lima Silva."
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "400 m T20",
+          "campeao": "Samuel Oliveira",
+          "local": "Paris, França",
+          "detalhe": "47,20 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "400 m T47",
+          "campeao": "Fernanda Yara",
+          "local": "Paris, França",
+          "detalhe": "57,30 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Yeltsin Jacques",
+          "local": "Paris, França",
+          "detalhe": "4:03,83 (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Edelson de Ávila."
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Arremesso de peso F54",
+          "campeao": "Elizabeth Gomes",
+          "local": "Paris, França",
+          "detalhe": "7,75 m (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Atleta da classe F53."
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Lançamento de disco F11",
+          "campeao": "Alessandro Silva",
+          "local": "Paris, França",
+          "detalhe": "45,30 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Lançamento de disco F53",
+          "campeao": "Elizabeth Gomes",
+          "local": "Paris, França",
+          "detalhe": "17,12 m (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Lançamento de disco F56",
+          "campeao": "Claudiney Batista",
+          "local": "Paris, França",
+          "detalhe": "46,07 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Kobe, Japão",
+          "detalhe": "11,93 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Gabriel Aparecido dos Santos Garcia."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "100 m T37",
+          "campeao": "Ricardo Mendonça",
+          "local": "Kobe, Japão",
+          "detalhe": "11,30 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Kobe, Japão",
+          "detalhe": "10,83 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "200 m T13",
+          "campeao": "Rayane Soares",
+          "local": "Kobe, Japão",
+          "detalhe": "24,89 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "200 m T64",
+          "campeao": "Wallison Fortes",
+          "local": "Kobe, Japão",
+          "detalhe": "23,11 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "400 m T11",
+          "campeao": "Thalita Simplício",
+          "local": "Kobe, Japão",
+          "detalhe": "57,45 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Felipe Veloso da Silva."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "400 m T20",
+          "campeao": "Samuel Oliveira",
+          "local": "Kobe, Japão",
+          "detalhe": "47,73 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "400 m T37",
+          "campeao": "Bartolomeu Chaves",
+          "local": "Kobe, Japão",
+          "detalhe": "50,74 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "400 m T47",
+          "campeao": "Fernanda Yara",
+          "local": "Kobe, Japão",
+          "detalhe": "57,35 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Júlio César Agripino",
+          "local": "Kobe, Japão",
+          "detalhe": "4:02,23 (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Micael Batista dos Santos."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "5.000 m T11",
+          "campeao": "Yeltsin Jacques",
+          "local": "Kobe, Japão",
+          "detalhe": "14:53,97 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Antônio Henrique Barreto Lima."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Arremesso de peso F32",
+          "campeao": "Wanna Brito",
+          "local": "Kobe, Japão",
+          "detalhe": "7,74 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Lançamento de club F32",
+          "campeao": "Wanna Brito",
+          "local": "Kobe, Japão",
+          "detalhe": "26,66 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Lançamento de dardo F56",
+          "campeao": "Raíssa Machado",
+          "local": "Kobe, Japão",
+          "detalhe": "24,22 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Lançamento de dardo F57",
+          "campeao": "Cícero Nobre",
+          "local": "Kobe, Japão",
+          "detalhe": "50,18 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Lançamento de disco F52",
+          "campeao": "André Rocha",
+          "local": "Kobe, Japão",
+          "detalhe": "20,72 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Lançamento de disco F53",
+          "campeao": "Elizabeth Gomes",
+          "local": "Kobe, Japão",
+          "detalhe": "17,22 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Lançamento de disco F56",
+          "campeao": "Claudiney Batista",
+          "local": "Kobe, Japão",
+          "detalhe": "45,14 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Salto em distância T20",
+          "campeao": "Zileide Cassiano",
+          "local": "Kobe, Japão",
+          "detalhe": "5,80 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "11,81 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Gabriel Aparecido dos Santos Garcia."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "100 m T37",
+          "campeao": "Ricardo Mendonça",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "11,16 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "10,66 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "24,88 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Gabriel Aparecido dos Santos Garcia."
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "200 m T12",
+          "campeao": "Clara Barros",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "24,42 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Igor Clemente Medeiros."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "200 m T37",
+          "campeao": "Ricardo Mendonça",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "22,77 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "400 m T11",
+          "campeao": "Thalita Simplício",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "59,76 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Felipe Veloso da Silva."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "400 m T37",
+          "campeao": "Bartolomeu Chaves",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "50,13 s (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "400 m T47",
+          "campeao": "Maria Clara Augusto",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "56,17 s",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Yeltsin Jacques",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "4:02,02 (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Guia: Maurinaldo dos Santos."
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "1.500 m T20",
+          "campeao": "Antônia Keyla",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "4:19,22 (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Arremesso de peso F32",
+          "campeao": "Wanna Brito",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "8,49 m (recorde mundial)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Lançamento de disco F53",
+          "campeao": "Elizabeth Gomes",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "17,35 m (recorde do campeonato)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Lançamento de disco F56",
+          "campeao": "Claudiney Batista",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "45,67 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Salto em distância T20",
+          "campeao": "Zileide Cassiano",
+          "local": "Nova Délhi, Índia",
+          "detalhe": "5,88 m",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Grand Prix de Atletismo Paralímpico (World Para Athletics Grand Prix)",
+      "motivo": "Circuito de etapas abaixo do Campeonato Mundial."
+    }
+  ]
+}

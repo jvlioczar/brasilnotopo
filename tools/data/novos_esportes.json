@@ -1,0 +1,131 @@
+{
+  "modalidades": [
+    {
+      "id": "kings-league",
+      "secao": "copas",
+      "esporte": "Kings League",
+      "competicao": "Kings World Cup (seleções e clubes)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "categoria": "coletivo",
+      "emoji": "👑",
+      "porque": "A Kings League é futebol de 7 contra 7 com regras próprias, lançada na Espanha em 2023, com Gerard Piqué entre os criadores. A Kings World Cup é o mundial da modalidade, organizado pela própria liga, com uma edição de seleções (Nations) e outra de clubes (Clubs).",
+      "nota": "Torneio sem federação, organizado pela liga, como os mundiais dos esports e do Magic. O Brasil venceu as duas primeiras Kings World Cup Nations, e o G3X FC foi o primeiro clube de fora da Espanha a vencer a Kings World Cup Clubs.",
+      "fontes": [
+        {
+          "titulo": "Kings World Cup Nations – Kings League",
+          "url": "https://kingsleague.pro/en/kwc-nations/news/brazil-champions-kings-world-cup-nations-2025"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Seleções (Nations)",
+          "campeao": "Seleção Brasileira",
+          "local": "Turim, Itália",
+          "detalhe": "Final em 12 de janeiro, no Allianz Stadium: Brasil 6 × 2 Colômbia. Kelvin Oliveira foi o artilheiro e o melhor jogador do torneio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil, champions of the Kings World Cup Nations 2025",
+              "url": "https://kingsleague.pro/en/kwc-nations/news/brazil-champions-kings-world-cup-nations-2025"
+            },
+            {
+              "titulo": "Histórico! K9 marca cinco, e Brasil é campeão da primeira Kings League World Cup",
+              "url": "https://www.lance.com.br/fora-de-campo/historico-k9-marca-cinco-e-brasil-e-campeao-da-primeira-kings-league-world-cup.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Seleções (Nations)",
+          "campeao": "Seleção Brasileira",
+          "local": "São Paulo, Brasil",
+          "detalhe": "Final em 17 de janeiro, no Allianz Parque, diante de 41.316 pessoas: Brasil 6 × 2 Chile. Bicampeonato.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil reign in the rain and conquer the Kings World Cup Nations Brazil 2026",
+              "url": "https://kingsleague.pro/en/kwc-nations/news/brazil-champions-kwc-nations-brazil-2026"
+            },
+            {
+              "titulo": "Chile vs. Brasil: final de la Kings World Cup Nations 2026",
+              "url": "https://espndeportes.espn.com/futbol/nota/_/id/16193634/chile-vs-brasil-final-kings-world-cup-nations-2026"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Clubes (Clubs)",
+          "campeao": "G3X FC",
+          "local": "Milão, Itália",
+          "detalhe": "Final em 1º de agosto: G3X FC 9 × 5 Alpak FC (Itália), a final com mais gols da competição. Andreas Vaz foi o melhor jogador e Kelvin Oliveira, o artilheiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "G3X FC makes history in Milan and is crowned KWC Clubs 2026 champion",
+              "url": "https://kingsleague.pro/en/world-cup/news/g3x-fc-kwc-clubs-2026-champions-final-alpak"
+            },
+            {
+              "titulo": "G3X FC se corona campeón en la Kings World Cup Clubs 2026",
+              "url": "https://www.mediotiempo.com/futbol/g3x-fc-se-corona-campeon-en-la-kings-world-cup-clubs-2026-torneo-deja-numeros-historicos"
+            }
+          ],
+          "nota": "Primeiro título de um clube de fora da Espanha."
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Pega-pega: World Chase Tag",
+      "motivo": "Liga privada criada em Londres em 2016, sem federação internacional. Nenhuma equipe brasileira venceu o mundial (os campeões foram Marrero Gang, United, Apex ETH, Hollywood Freerunners e Rooftop Kings), e não encontramos Copa do Mundo de seleções."
+    },
+    {
+      "nome": "Corrida de drones: Mundial da FAI e Drone Racing League",
+      "motivo": "O Mundial da FAI, federação internacional dos esportes aéreos, disputado desde 2018, é o campeonato oficial e fica acima da Drone Racing League, liga privada dos EUA com temporadas desde 2016 e hoje parada. Nenhum brasileiro venceu um ou outro: os campeões mundiais da FAI são da Austrália (2018), da Coreia do Sul (2019 e 2023) e do Japão (2024)."
+    },
+    {
+      "nome": "Ninja (percurso de obstáculos no estilo Ninja Warrior)",
+      "motivo": "Não há um mundial único consolidado: a World Ninja League e a National Ninja League são ligas dos EUA, e a FISO (World Obstacle) está passando o esporte de obstáculos à UIPM, que faz o Mundial de Obstáculos desde 2025. Não encontramos brasileiro campeão em nenhum desses torneios."
+    },
+    {
+      "nome": "Xadrez de mergulho (diving chess)",
+      "motivo": "Xadrez jogado no fundo de uma piscina, com um mundial de organizadores privados ligado à Mind Sports Olympiad, sem federação. Não encontramos brasileiro entre os campeões; os de 2025 e 2026 foram o holandês Zyon Kollen e o lituano Paulius Pultinevičius."
+    },
+    {
+      "nome": "Hyrox: Mundial (Elite 15)",
+      "motivo": "É o topo da modalidade, disputado desde a temporada 2018–19 pela empresa que criou a Hyrox, mas nenhum brasileiro ou brasileira venceu o Elite 15 nem as duplas de elite; os campeões do Elite 15 são dos EUA, da Alemanha e da Áustria."
+    },
+    {
+      "nome": "HADO: Copa do Mundo",
+      "motivo": "Queimada com realidade aumentada criada pela empresa japonesa Meleap, com Copa do Mundo desde 2016. Nenhum time brasileiro venceu; o domínio é de times do Japão."
+    },
+    {
+      "nome": "Pogo radical: Pogopalooza",
+      "motivo": "Evento anual da empresa Xpogo, chamado de Mundial do pogo, sem federação. Nenhum brasileiro aparece entre os campeões das provas (big air, best trick, salto em altura e tech)."
+    },
+    {
+      "nome": "Pebolim: Mundial e Copa do Mundo da ITSF",
+      "motivo": "Nenhum brasileiro ou seleção brasileira venceu os torneios da Federação Internacional de Pebolim (ITSF), dominados por seleções europeias; o Brasil é só membro associado."
+    },
+    {
+      "nome": "Sinuca, snooker, pool e carambola",
+      "motivo": "Nenhum brasileiro venceu o Mundial de snooker da WST, o Mundial amador da IBSF, o Mundial de bola 9 da WPA ou o Mundial de três tabelas da UMB. Igor Figueiredo foi vice do Mundial da IBSF em 2009 e venceu o World Seniors Championship em 2024, categoria de veteranos, que não conta."
+    },
+    {
+      "nome": "Futebol de mesa (futebol de botão)",
+      "motivo": "Cada regra tem o seu torneio. Na regra 12 toques, a Seleção Brasileira venceu as seis Copas do Mundo da International Table Football Confederation (ITFC): Budapeste 2009, Rio de Janeiro 2012, Debrecen 2015, Lisboa 2018, São Paulo 2022 e Budapeste 2026 (4 × 0 na Itália na final). Fica fora porque não localizamos site nem registro oficial da ITFC (os resultados vêm de clubes e da imprensa) e o torneio reúne poucos países (dez em 2026). Na regra Subbuteo (FISTF) e no sectorball húngaro, não encontramos título brasileiro."
+    },
+    {
+      "nome": "Futmesa e foot table",
+      "motivo": "O futmesa é uma versão brasileira do teqball, e não encontramos mundial de federação internacional. O foot table, variante em mesa octogonal, teve o primeiro Mundial em São Paulo, em julho de 2025, com o Brasil vencendo as cinco categorias segundo a imprensa, mas a federação é nova e pequena. O teqball, da FITEQ, já está no site."
+    }
+  ]
+}

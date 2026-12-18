@@ -1,0 +1,93 @@
+{
+  "modalidades": [],
+  "fora": [
+    {
+      "nome": "Pôquer: Main Event da WSOP",
+      "motivo": "É o campeonato de maior nível do pôquer, disputado desde 1970 em Las Vegas, mas nenhum brasileiro o venceu até 2026; o de 2026 foi do americano Lucas Jumalon."
+    },
+    {
+      "nome": "Pôquer: braceletes da WSOP em eventos paralelos",
+      "motivo": "Cada bracelete vem de um dos dezenas de torneios da série, abaixo do Main Event. Brasileiros já ganharam vários: Alexandre Gomes foi o primeiro, em 2008, e Yuri Dzivielevski chegou ao sétimo em dezembro de 2026."
+    },
+    {
+      "nome": "Pôquer: torneios de seleções (Nations Cup da IFMP e World Cup of Poker)",
+      "motivo": "Torneios por países menores que o Main Event da WSOP, e o Brasil nunca venceu: a Nations Cup de match poker ficou com Alemanha (2011), Irlanda (2017) e Ucrânia (2019 e 2020); a World Cup of Poker da PokerStars (2004–2014), com Costa Rica, Polônia, EUA, Alemanha, Taiwan, Itália, Peru, Rússia e Espanha."
+    },
+    {
+      "nome": "Truco",
+      "motivo": "Não há campeonato mundial de truco organizado por federação internacional. Os torneios entre países são regionais, como o Mercosul do Truco (18ª edição em Santa Rosa, RS, em 2026, com duplas do Brasil, da Argentina e do Paraguai), e o Truco Masters (2025) é nacional."
+    },
+    {
+      "nome": "Paciência",
+      "motivo": "Não há campeonato mundial de federação. O primeiro World Solitaire Championship, evento da empresa de aplicativos Papaya Gaming em Miami, em 2026, foi vencido pelo americano Sidney Ha."
+    },
+    {
+      "nome": "War e Risk",
+      "motivo": "Não encontramos campeonato mundial oficial nem do War (versão brasileira da Grow) nem do Risk (Hasbro)."
+    },
+    {
+      "nome": "Xadrez: Campeonato Mundial da FIDE",
+      "motivo": "Nenhum brasileiro venceu o Mundial absoluto ou o feminino. Rafael Leitão foi campeão mundial sub-12 (1991) e sub-18 (1996), categorias de base, que não contam."
+    },
+    {
+      "nome": "Xadrez para cegos e deficientes visuais: Mundial da IBCA",
+      "motivo": "Não encontramos brasileiro entre os campeões do Mundial Individual da Associação Internacional de Xadrez em Braille (IBCA); os últimos foram Predrag Nikač (Montenegro, 2019) e Marcin Tazbir (Polônia, 2023)."
+    },
+    {
+      "nome": "Xadrez por correspondência: Mundial da ICCF",
+      "motivo": "Nenhum brasileiro entre os campeões do Mundial por correspondência da ICCF (desde 1950) nem do Mundial feminino (desde 1968)."
+    },
+    {
+      "nome": "Damas internacionais (100 casas): Mundial da FMJD",
+      "motivo": "Nenhum brasileiro venceu o Mundial da Federação Mundial de Damas (FMJD); o Brasil só sediou a edição de 1982, em São Paulo, vencida pelo holandês Jannes van der Wal."
+    },
+    {
+      "nome": "Damas brasileiras e russas (64 casas): Mundial da FMJD e da IDF",
+      "motivo": "Nenhum brasileiro ou brasileira venceu, nem na variante brasileira, ganha desde 1985 por jogadores da antiga União Soviética. A Wikipédia em inglês chama Lourival Mendes França de campeão mundial em 1993, mas a tabela da competição dá o título daquele ano (Águas de Lindóia) a Alexander Schwarzman; fica fora até haver fonte da federação."
+    },
+    {
+      "nome": "Gamão",
+      "motivo": "Nenhum brasileiro venceu o Campeonato Mundial de Monte Carlo (desde 1979) nem o Mundial da Federação Mundial de Gamão (WBGF, desde 2017)."
+    },
+    {
+      "nome": "Go",
+      "motivo": "Nenhum brasileiro venceu os grandes torneios mundiais profissionais (Copa Ing, Copa LG, Copa Samsung); o Mundial Amador de Go é só para amadores."
+    },
+    {
+      "nome": "Dominó",
+      "motivo": "O Brasil disputa o Mundial da Federação Internacional de Dominó (FID), mas não encontramos título brasileiro; no 22º Mundial (Salou, Espanha, 2026), a Venezuela venceu o individual e as duplas mistas, e o México, por equipes."
+    },
+    {
+      "nome": "Scrabble",
+      "motivo": "Nenhum brasileiro venceu o Campeonato Mundial de Scrabble em inglês (desde 1991)."
+    },
+    {
+      "nome": "Sudoku e quebra-cabeças lógicos (WPF)",
+      "motivo": "Nenhum brasileiro venceu o Campeonato Mundial de Sudoku (desde 2006) nem o Campeonato Mundial de Quebra-Cabeças (desde 1992) da World Puzzle Federation até 2025; o Rio de Janeiro sediou o de quebra-cabeças em 2007."
+    },
+    {
+      "nome": "Cubo mágico: Campeonato Mundial da WCA",
+      "motivo": "Nenhum brasileiro venceu a prova principal (3x3x3). No Mundial de 2015, em São Paulo, brasileiros venceram provas paralelas: Gabriel Pereira Campanha (3x3x3 com os pés), Gabriel Dechichi Barbar (vários cubos às cegas) e João Pedro Batista Ribeiro Costa (menor número de movimentos)."
+    },
+    {
+      "nome": "Pokémon TCG: Campeonato Mundial (categoria Masters)",
+      "motivo": "Nenhum brasileiro venceu na categoria Masters, a adulta. Gustavo Wada foi campeão mundial na Junior (2011) e Gabriel Fernandez na Senior (2023), categorias por idade, que não contam."
+    },
+    {
+      "nome": "Pokémon VGC: Campeonato Mundial (categoria Masters)",
+      "motivo": "Nenhum brasileiro venceu o Mundial do videogame na categoria Masters (desde 2010)."
+    },
+    {
+      "nome": "Yu-Gi-Oh!: Campeonato Mundial da Konami",
+      "motivo": "Não encontramos brasileiro entre os campeões mundiais do jogo de cartas; os dois últimos foram Julien Kehon (2025) e o canadense Mario Angelo De Micco (2026)."
+    },
+    {
+      "nome": "Buraco e canastra",
+      "motivo": "Não encontramos campeonato mundial organizado por federação internacional."
+    },
+    {
+      "nome": "Mahjong",
+      "motivo": "Nenhum brasileiro venceu o Campeonato Mundial de Riichi (desde 2014, só com campeões japoneses) nem o Mundial de Mahjong de regras chinesas (MCR)."
+    }
+  ]
+}

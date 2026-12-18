@@ -1,0 +1,1077 @@
+{
+  "modalidades": [
+    {
+      "id": "volei",
+      "secao": "modalidades",
+      "esporte": "Vôlei",
+      "competicao": "Campeonato Mundial de Vôlei (FIVB)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "É o principal torneio de seleções da FIVB, disputado desde 1949 no masculino e desde 1952 no feminino; ficou acima da Copa do Mundo, da Liga Mundial e da Liga das Nações. Foi quadrienal por décadas e passou a ser bienal a partir de 2025.",
+      "nota": "O Brasil nunca venceu o Mundial feminino: foi vice em 1994, 2006, 2010 e 2022 e terceiro em 2014 e 2025. No masculino, foi vice em 1982, 2014 e 2018.",
+      "fontes": [
+        {
+          "titulo": "FIVB Men's Volleyball World Championship",
+          "url": "https://en.wikipedia.org/wiki/FIVB_Men%27s_Volleyball_World_Championship"
+        },
+        {
+          "titulo": "FIVB Women's Volleyball World Championship",
+          "url": "https://en.wikipedia.org/wiki/FIVB_Women%27s_Volleyball_World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Buenos Aires, Argentina",
+          "detalhe": "Final contra a Rússia no Luna Park: 3–2 (23–25, 27–25, 25–20, 23–25, 15–13). Técnico: Bernardinho. Capitão: Nalbert.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil vence Rússia e é campeão mundial de vôlei",
+              "url": "https://www.tribunapr.com.br/noticias/brasil-vence-russia-e-e-campeao-mundial-de-volei/"
+            },
+            {
+              "titulo": "2002 FIVB Men's Volleyball World Championship",
+              "url": "https://en.wikipedia.org/wiki/2002_FIVB_Men%27s_Volleyball_World_Championship"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final contra a Polônia: 3–0 (25–12, 25–22, 25–17). Técnico: Bernardinho. Capitão: Ricardinho. Giba foi eleito o melhor jogador.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2006 FIVB Men's Volleyball World Championship",
+              "url": "https://en.wikipedia.org/wiki/2006_FIVB_Men%27s_Volleyball_World_Championship"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Roma, Itália",
+          "detalhe": "Final contra Cuba: 3–0 (25–22, 25–14, 25–22). Técnico: Bernardinho. Capitão: Giba. Murilo foi eleito o melhor jogador.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2010 FIVB Men's Volleyball World Championship",
+              "url": "https://en.wikipedia.org/wiki/2010_FIVB_Men%27s_Volleyball_World_Championship"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "volei-clubes",
+      "secao": "modalidades",
+      "esporte": "Vôlei (clubes)",
+      "competicao": "Campeonato Mundial de Clubes de Vôlei (FIVB)",
+      "tipo": "clube",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "É o mundial de clubes da FIVB, que reúne os campeões continentais. O masculino foi disputado de 1989 a 1992 e volta a ser realizado todo ano desde 2009; o feminino, em 1991, 1992 e 1994 e todo ano desde 2010.",
+      "nota": "A edição masculina de 2026 (Polônia, 15 a 20 de dezembro) estava em andamento na data desta pesquisa (18/12/2026), com Sada Cruzeiro e Campinas na disputa; conferir o resultado. Clubes brasileiros também foram vice várias vezes (Banespa em 1990 e 1991, Minas, Rio de Janeiro e Osasco no feminino, entre outros).",
+      "fontes": [
+        {
+          "titulo": "FIVB Volleyball Men's Club World Championship",
+          "url": "https://en.wikipedia.org/wiki/FIVB_Volleyball_Men%27s_Club_World_Championship"
+        },
+        {
+          "titulo": "FIVB Volleyball Women's Club World Championship",
+          "url": "https://en.wikipedia.org/wiki/FIVB_Volleyball_Women%27s_Club_World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1991,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Sadia",
+          "local": "São Paulo, Brasil",
+          "detalhe": "Final contra o São Caetano: 3–0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Leite Moça (Sorocaba)",
+          "local": "São Paulo, Brasil",
+          "detalhe": "Final contra o Matera (Itália): 3–0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Sollys/Nestlé Osasco",
+          "local": "Doha, Catar",
+          "detalhe": "Final contra o Rabita Baku (Azerbaijão): 3–0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sada Cruzeiro",
+          "local": "Betim, Brasil",
+          "detalhe": "Final contra o Lokomotiv Novosibirsk (Rússia): 3–0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sada Cruzeiro",
+          "local": "Betim, Brasil",
+          "detalhe": "Final contra o Zenit Kazan (Rússia): 3–1.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sada Cruzeiro",
+          "local": "Betim, Brasil",
+          "detalhe": "Final contra o Zenit Kazan (Rússia): 3–0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sada Cruzeiro",
+          "local": "Betim, Brasil",
+          "detalhe": "Final contra o Lube Civitanova (Itália): 3–0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sada Cruzeiro",
+          "local": "Uberlândia, Brasil",
+          "detalhe": "Final contra o Itas Trentino (Itália): 3–1.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "volei-de-praia",
+      "secao": "modalidades",
+      "esporte": "Vôlei de praia",
+      "competicao": "Campeonato Mundial de Vôlei de Praia (FIVB)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Organizado pela FIVB desde 1997, a cada dois anos, é o principal torneio de duplas fora das Olimpíadas e está acima do Circuito Mundial. Os dez torneios chamados de Mundial disputados no Rio de Janeiro entre 1987 e 1996 não eram organizados pela FIVB e são tratados como não oficiais; por isso a lista começa em 1997.",
+      "nota": "Edições de 2019 em diante: 2019, 2022, 2023 e 2025, sem título brasileiro em 2019, 2023 e 2025. Em 2022, Renato e Vitor Felipe perderam a final masculina para a Noruega.",
+      "fontes": [
+        {
+          "titulo": "Beach Volleyball World Championships",
+          "url": "https://en.wikipedia.org/wiki/Beach_Volleyball_World_Championships"
+        },
+        {
+          "titulo": "1997 Beach Volleyball World Championships",
+          "url": "https://en.wikipedia.org/wiki/1997_Beach_Volleyball_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1997,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Jackie Silva e Sandra Pires",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "Final contra Lisa Arce e Holly McPeak (EUA). Primeiro Mundial oficial da FIVB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Para e Guilherme",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "Final contra Canyon Ceman e Mike Whitmarsh (EUA). Primeiro Mundial oficial da FIVB.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Para é Rogério Ferreira; Guilherme é Guilherme Marques."
+        },
+        {
+          "ano": 1999,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Adriana Behar e Shelda",
+          "local": "Marselha, França",
+          "detalhe": "Final contra Annett Davis e Jenny Johnson Jordan (EUA).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1999 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/1999_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Emanuel e Loiola",
+          "local": "Marselha, França",
+          "detalhe": "Final contra os irmãos Martin e Paul Laciga (Suíça).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1999 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/1999_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Adriana Behar e Shelda",
+          "local": "Klagenfurt, Áustria",
+          "detalhe": "Final brasileira contra Tatiana Minello e Sandra Pires.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2001 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2001_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Ricardo e Emanuel",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra Dax Holdren e Stein Metzger (EUA).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2003 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2003_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Márcio e Fábio Luiz",
+          "local": "Berlim, Alemanha",
+          "detalhe": "Final contra Sascha Heyer e Paul Laciga (Suíça).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2005 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2005_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Larissa e Juliana",
+          "local": "Roma, Itália",
+          "detalhe": "Final contra Misty May-Treanor e Kerri Walsh (EUA).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2011_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Emanuel e Alison",
+          "local": "Roma, Itália",
+          "detalhe": "Final brasileira contra Márcio e Ricardo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2011 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2011_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Ágatha e Bárbara Seixas",
+          "local": "Haia, Países Baixos",
+          "detalhe": "Final brasileira contra Fernanda Berti e Taiana. O pódio foi todo brasileiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2015_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Alison e Bruno Schmidt",
+          "local": "Haia, Países Baixos",
+          "detalhe": "Final contra Reinder Nummerdor e Christiaan Varenhorst (Países Baixos).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2015 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2015_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Evandro e André",
+          "local": "Viena, Áustria",
+          "detalhe": "Final contra Clemens Doppler e Alexander Horst (Áustria).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2017 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2017_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": "André é André Stein (André Loyola)."
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Duda e Ana Patrícia",
+          "local": "Roma, Itália",
+          "detalhe": "Final contra Sophie Bukovec e Brandie Wilkerson (Canadá).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2022 Beach Volleyball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2022_Beach_Volleyball_World_Championships"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "basquete",
+      "secao": "copas",
+      "esporte": "Basquete",
+      "competicao": "Copa do Mundo de Basquete (FIBA)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "É o principal torneio de seleções da FIBA, disputado desde 1950 no masculino e desde 1953 no feminino. Chamava-se Campeonato Mundial; o masculino passou a se chamar Copa do Mundo em 2014. Até 1974 (masculino) e 1979 (feminino) o título era decidido em fase final de pontos corridos, sem jogo final.",
+      "nota": "O masculino ainda foi vice em 1954 e 1970.",
+      "fontes": [
+        {
+          "titulo": "FIBA Basketball World Cup",
+          "url": "https://en.wikipedia.org/wiki/FIBA_Basketball_World_Cup"
+        },
+        {
+          "titulo": "FIBA Women's Basketball World Cup",
+          "url": "https://en.wikipedia.org/wiki/FIBA_Women%27s_Basketball_World_Cup"
+        },
+        {
+          "titulo": "Kanela",
+          "url": "https://en.wikipedia.org/wiki/Kanela"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1959,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Santiago, Chile",
+          "detalhe": "Fase final em turno único: 5 vitórias e 1 derrota, à frente dos EUA. Técnico: Kanela. Amaury Pasos foi eleito o melhor jogador.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1959 FIBA World Championship",
+              "url": "https://en.wikipedia.org/wiki/1959_FIBA_World_Championship"
+            }
+          ],
+          "nota": "A União Soviética teve a mesma campanha, mas foi rebaixada pela FIBA por se recusar a enfrentar Formosa."
+        },
+        {
+          "ano": 1963,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Fase final em turno único no Maracanãzinho: 6 vitórias em 6 jogos, à frente da Iugoslávia. Técnico: Kanela. Wlamir Marques foi eleito o melhor jogador.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1963 FIBA World Championship",
+              "url": "https://en.wikipedia.org/wiki/1963_FIBA_World_Championship"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1994,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Sydney, Austrália",
+          "detalhe": "Final contra a China: 96–87. Na semifinal, 110–107 sobre os EUA. Técnico: Miguel Ângelo da Luz.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1994 FIBA World Championship for Women",
+              "url": "https://en.wikipedia.org/wiki/1994_FIBA_World_Championship_for_Women"
+            },
+            {
+              "titulo": "Há 25 anos, Brasil conquistava o título do Mundial feminino de basquete",
+              "url": "https://www.tribunapr.com.br/esportes/ha-25-anos-brasil-conquistava-o-titulo-do-mundial-feminino-de-basquete/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "basquete-clubes",
+      "secao": "modalidades",
+      "esporte": "Basquete (clubes)",
+      "competicao": "Copa Intercontinental (FIBA)",
+      "tipo": "clube",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "É o mundial de clubes da FIBA, que reúne campeões continentais. Disputada desde 1966, com longas interrupções, voltou em 2013 e é anual desde então.",
+      "nota": "Clubes brasileiros também foram vice: Corinthians (1966), Sírio (1981), Monte Líbano (1985), Pinheiros (2013), Bauru (2015), Flamengo (2019) e São Paulo (fevereiro de 2023).",
+      "fontes": [
+        {
+          "titulo": "FIBA Intercontinental Cup",
+          "url": "https://en.wikipedia.org/wiki/FIBA_Intercontinental_Cup"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1979,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sírio",
+          "local": "São Paulo, Brasil",
+          "detalhe": "Turno único com cinco clubes no Ginásio do Ibirapuera: 3 vitórias e 1 derrota, com 100–98 sobre o Bosna (Iugoslávia) no último jogo. Oscar Schmidt foi o cestinha.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1979 FIBA Intercontinental Cup",
+              "url": "https://en.wikipedia.org/wiki/1979_FIBA_Intercontinental_Cup"
+            }
+          ],
+          "nota": "Sírio e Bosna terminaram com a mesma campanha; o confronto direto deu o título ao Sírio."
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Flamengo",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Dois jogos contra o Maccabi Tel Aviv (Israel): 66–69 e 90–77, 156–146 no agregado. Técnico: José Neto.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2014 FIBA Intercontinental Cup",
+              "url": "https://en.wikipedia.org/wiki/2014_FIBA_Intercontinental_Cup"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Flamengo",
+          "local": "Cairo, Egito",
+          "detalhe": "Final contra o San Pablo Burgos (Espanha): 75–62.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazilian pride is back: Flamengo dethrone Burgos to claim second Intercontinental Cup crown",
+              "url": "https://www.fiba.basketball/en/news/intercontinentalcup-2022-news-brazilian-pride-is-back-flamengo-dethrone-burgos-to-claim-second-intercontintal-cup-crown"
+            }
+          ],
+          "nota": "Disputada em fevereiro de 2022."
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Sesi Franca",
+          "local": "Singapura",
+          "detalhe": "Final contra o Telekom Baskets Bonn (Alemanha): 70–69, com cesta de Lucas Dias no último segundo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil's Sesi Franca clinch historic FIBA Intercontinental Cup title after instant classic final in Singapore",
+              "url": "https://www.fiba.basketball/en/news/intercontinentalcup-2023-singapore-news-brazil-s-sesi-franca-clinch-historic-fiba-intercontinental-cup-title-after-instant-classic-final-in-singapore"
+            }
+          ],
+          "nota": "Houve duas edições em 2023: a de fevereiro, em Tenerife, vencida pelo Lenovo Tenerife sobre o São Paulo, e a de setembro, em Singapura."
+        }
+      ]
+    },
+    {
+      "id": "handebol",
+      "secao": "modalidades",
+      "esporte": "Handebol",
+      "competicao": "Campeonato Mundial de Handebol (IHF)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "É o principal torneio de seleções da Federação Internacional de Handebol (IHF), disputado desde 1938 no masculino e desde 1957 no feminino, hoje a cada dois anos.",
+      "nota": "A seleção masculina nunca foi campeã. Nenhum clube brasileiro venceu o Super Globo da IHF (mundial de clubes); a melhor campanha é o 3º lugar do Metodista/São Bernardo em 2002.",
+      "fontes": [
+        {
+          "titulo": "Brazil World Champions for the first time",
+          "url": "https://www.ihf.info/node/1987"
+        },
+        {
+          "titulo": "2013 World Women's Handball Championship",
+          "url": "https://en.wikipedia.org/wiki/2013_World_Women%27s_Handball_Championship"
+        },
+        {
+          "titulo": "IHF Super Globe",
+          "url": "https://en.wikipedia.org/wiki/IHF_Super_Globe"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Belgrado, Sérvia",
+          "detalhe": "Final contra a Sérvia na Kombank Arena: 22–20. Técnico: Morten Soubak. Eduarda Amorim foi eleita a melhor jogadora.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Campeonato Mundial de Handebol Feminino de 2013",
+              "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Handebol_Feminino_de_2013"
+            }
+          ],
+          "nota": "Primeiro título mundial de uma seleção das Américas no handebol."
+        }
+      ]
+    },
+    {
+      "id": "handebol-de-praia",
+      "secao": "modalidades",
+      "esporte": "Handebol de praia",
+      "competicao": "Campeonato Mundial de Handebol de Praia (IHF)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Organizado pela IHF desde 2004, a cada dois anos, é o principal torneio de seleções da modalidade.",
+      "nota": "O masculino ainda foi vice em 2008, 2016 e 2026; o feminino, em 2016. A edição de 2020 foi cancelada.",
+      "fontes": [
+        {
+          "titulo": "IHF Beach Handball World Championships",
+          "url": "https://en.wikipedia.org/wiki/Beach_Handball_World_Championships"
+        },
+        {
+          "titulo": "Most wins of the beach handball World Championships (male)",
+          "url": "https://www.guinnessworldrecords.com/world-records/85013-most-wins-of-the-beach-handball-world-championships-male"
+        },
+        {
+          "titulo": "Men's and Women's Beach Handball World Championships",
+          "url": "https://archive.ihf.info/en-us/ihfcompetitions/competitionsarchive/menandwomenbeachhandballworldchampionshi.aspx"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra a Alemanha: 2 sets a 0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final contra a Turquia: 2 sets a 0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Antália, Turquia",
+          "detalhe": "Final contra a Hungria: 2 sets a 0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Mascate, Omã",
+          "detalhe": "Final contra a Dinamarca: 2 sets a 0.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2012 Beach Handball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2012_Beach_Handball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Mascate, Omã",
+          "detalhe": "Final contra a Ucrânia: 2 sets a 1.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2012 Beach Handball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2012_Beach_Handball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Recife, Brasil",
+          "detalhe": "Final contra a Hungria: 2 sets a 0.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2014 Beach Handball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2014_Beach_Handball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Recife, Brasil",
+          "detalhe": "Final contra a Croácia: 2 sets a 1.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2014 Beach Handball World Championships",
+              "url": "https://en.wikipedia.org/wiki/2014_Beach_Handball_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Kazan, Rússia",
+          "detalhe": "Final contra a Croácia: 2 sets a 0.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Quinto título masculino, recorde da competição."
+        }
+      ]
+    },
+    {
+      "id": "goalball",
+      "secao": "modalidades",
+      "esporte": "Goalball",
+      "competicao": "Campeonato Mundial de Goalball (IBSA)",
+      "tipo": "selecao",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "Organizado pela Federação Internacional de Esportes para Cegos (IBSA) desde 1978 no masculino e desde 1982 no feminino, de quatro em quatro anos, é o principal torneio da modalidade fora dos Jogos Paralímpicos.",
+      "nota": "A seleção feminina nunca foi campeã (bronze em 2018). Em 2026, em Hangzhou (China), o masculino ficou com o bronze.",
+      "fontes": [
+        {
+          "titulo": "Goalball World Championships",
+          "url": "https://en.wikipedia.org/wiki/Goalball_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Espoo, Finlândia",
+          "detalhe": "Final contra a Finlândia, dona da casa: 9–1.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "No. 27 Brazil win historic goalball gold",
+              "url": "https://www.paralympic.org/feature/no-27-brazil-win-historic-goalball-gold"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Malmö, Suécia",
+          "detalhe": "Final contra a Alemanha: 8–3.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Malmo 2018: Brazil and Russia win world titles",
+              "url": "https://www.paralympic.org/news/malmo-2018-brazil-and-russia-win-world-titles"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Matosinhos, Portugal",
+          "detalhe": "Final contra a China: 6–5, de virada. Técnico: Jônatas Castro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil vence de virada e conquista o tricampeonato mundial de goalball",
+              "url": "https://www.jb.com.br/esportes/2022/12/1041242-brasil-vence-de-virada-e-conquista-o-tricampeonato-mundial-de-goalball.html"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "volei-sentado",
+      "secao": "modalidades",
+      "esporte": "Vôlei sentado",
+      "competicao": "Campeonato Mundial de Vôlei Sentado (World ParaVolley)",
+      "tipo": "selecao",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "Organizado pela World ParaVolley, com masculino desde 1983 e feminino desde 1994, é o principal torneio da modalidade fora dos Jogos Paralímpicos.",
+      "nota": "O masculino foi vice em 2014. Em 2026, em Hangzhou (China), o feminino perdeu a final para os EUA e o masculino ficou em 4º.",
+      "fontes": [
+        {
+          "titulo": "2022 Sitting Volleyball World Championships – Women's event",
+          "url": "https://en.wikipedia.org/wiki/2022_Sitting_Volleyball_World_Championships_%E2%80%93_Women%27s_event"
+        },
+        {
+          "titulo": "Irán y Estados Unidos se coronan campeones del mundo de vóleibol sentado",
+          "url": "https://www.paralympic.org/es/news/iran-usa-sitting-volleyball-world-champions-2026"
+        },
+        {
+          "titulo": "World ParaVolley Sitting Volleyball World Championships history",
+          "url": "https://worldparavolley.org/world-paravolley-sitting-volleyball-world-championships-history/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Sarajevo, Bósnia e Herzegovina",
+          "detalhe": "Final contra o Canadá: 3–2 (25–23, 18–25, 21–25, 25–17, 15–6). Técnico: Fernando Guimarães.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Seleção feminina conquista título mundial inédito no vôlei sentado",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2022-11/selecao-feminina-conquista-titulo-mundial-inedito-no-volei-sentado"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "handebol-cadeira-de-rodas",
+      "secao": "modalidades",
+      "esporte": "Handebol em cadeira de rodas",
+      "competicao": "Campeonato Mundial de Handebol em Cadeira de Rodas 4x4 (IHF)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A IHF organiza Mundiais de handebol em cadeira de rodas em dois formatos desde 2022: 4x4 (2022, 2024 e 2026) e 6x6. O Brasil venceu a primeira edição do 4x4; no 6x6, o campeão de 2022 foi Portugal.",
+      "nota": "Esporte para pessoas com deficiência, mas fora do programa paralímpico. As equipes são mistas, com pelo menos duas mulheres no elenco. Só seis seleções disputaram a edição de 2022.",
+      "fontes": [
+        {
+          "titulo": "IHF Wheelchair Handball World Championship",
+          "url": "https://en.wikipedia.org/wiki/IHF_Wheelchair_Handball_World_Championship"
+        },
+        {
+          "titulo": "2022 Wheelchair Handball World Championship",
+          "url": "https://en.wikipedia.org/wiki/2022_Wheelchair_Handball_World_Championship"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2022,
+          "genero": "X",
+          "prova": "4x4",
+          "campeao": "Seleção Brasileira",
+          "local": "Cidade 6 de Outubro, Egito",
+          "detalhe": "Final contra o Egito: 2 sets a 1 (8–3, 6–7 e desempate decidido nos tiros livres).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil wins first wheelchair handball world cup",
+              "url": "https://agenciabrasil.ebc.com.br/en/esportes/noticia/2022-09/brazil-wins-first-wheelchair-handball-world-cup"
+            }
+          ],
+          "nota": "A cidade fica na região metropolitana do Cairo."
+        }
+      ],
+      "adaptado": true
+    },
+    {
+      "id": "punhobol",
+      "secao": "modalidades",
+      "esporte": "Punhobol",
+      "competicao": "Campeonato Mundial de Punhobol (IFA)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "parcial",
+      "porque": "Disputado pelas seleções filiadas à Associação Internacional de Punhobol (IFA), desde 1968 no masculino e desde 1994 no feminino, é o principal torneio de seleções da modalidade.",
+      "nota": "Falta confirmar o Mundial feminino de 2026, marcado para Llanquihue (Chile) entre o fim de outubro e o início de novembro; nenhuma fonte com o resultado foi encontrada. O masculino tem a próxima edição em 2027, em Novo Hamburgo.",
+      "fontes": [
+        {
+          "titulo": "Fistball World Championships",
+          "url": "https://en.wikipedia.org/wiki/Fistball_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Olten, Suíça",
+          "detalhe": "Vice: Alemanha. Primeiro título que não ficou com os alemães.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Porto Alegre, Brasil",
+          "detalhe": "Vice: Alemanha.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Santiago, Chile",
+          "detalhe": "Vice: Alemanha.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Montecarlo, Argentina",
+          "detalhe": "Vice: Alemanha, que tinha vencido os quatro Mundiais anteriores.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "teqball",
+      "secao": "modalidades",
+      "esporte": "Teqball",
+      "competicao": "Campeonato Mundial de Teqball (FITEQ)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Organizado pela Federação Internacional de Teqball (FITEQ) desde 2017, quase sempre todo ano, é a principal competição da modalidade, com provas de simples, duplas e duplas mistas.",
+      "nota": "A lista inclui o título de simples para reunir todos os títulos mundiais brasileiros do teqball num só lugar.",
+      "fontes": [
+        {
+          "titulo": "Teqball World Championships",
+          "url": "https://en.wikipedia.org/wiki/Teqball_World_Championships"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2019,
+          "genero": "X",
+          "prova": "Duplas mistas",
+          "campeao": "Natália Guitler e Marcos Vieira",
+          "local": "Budapeste, Hungria",
+          "detalhe": "Final contra Csaba Bányik e Zsanett Janicsek (Hungria): 2–1 (20–15, 19–20, 20–14). Primeira edição da prova.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Teqball World Championships 2019",
+              "url": "https://fiteq.org/news/449"
+            }
+          ],
+          "nota": "A FITEQ grafa o nome dele como Marcos Viera."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Duplas femininas",
+          "campeao": "Natália Guitler e Rafaella Fontes",
+          "local": "Gliwice, Polônia",
+          "detalhe": "Final contra Carolyn Greco e Margaret Osmundson (EUA): 2–1 (12–3, 6–12, 12–9).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Teqball World Championships Day 4 : Teqball’s geographical strength on display",
+              "url": "https://www.fiteq.org/news/153"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Simples feminino",
+          "campeao": "Rafaella Fontes",
+          "local": "Bangkok, Tailândia",
+          "detalhe": "Final contra Jutatip Kuntatong (Tailândia): 2–0.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Teqball Championship 2023",
+              "url": "https://aims.sport/?p=15182"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Copa do Mundo de Vôlei (FIVB)",
+      "motivo": "Abaixo do Campeonato Mundial; o Brasil venceu no masculino em 2003, 2007 e 2019."
+    },
+    {
+      "nome": "Liga Mundial de Vôlei (FIVB)",
+      "motivo": "Torneio anual abaixo do Campeonato Mundial; o Brasil tem nove títulos (1993, 2001, 2003, 2004, 2005, 2006, 2007, 2009 e 2010)."
+    },
+    {
+      "nome": "Liga das Nações de Vôlei (FIVB)",
+      "motivo": "Sucessora da Liga Mundial e do Grand Prix, abaixo do Campeonato Mundial; o Brasil venceu no masculino em 2021."
+    },
+    {
+      "nome": "Grand Prix de Vôlei (FIVB)",
+      "motivo": "Torneio anual feminino abaixo do Campeonato Mundial; o Brasil tem 12 títulos (1994, 1996, 1998, 2004, 2005, 2006, 2008, 2009, 2013, 2014, 2016 e 2017)."
+    },
+    {
+      "nome": "Circuito Mundial de vôlei de praia (FIVB World Tour e Beach Pro Tour)",
+      "motivo": "Títulos de temporada do circuito ficam abaixo do Campeonato Mundial, que é um torneio único."
+    },
+    {
+      "nome": "Mundiais de vôlei de praia no Rio de Janeiro (1987–1996)",
+      "motivo": "Dez torneios chamados de Campeonato Mundial, não organizados pela FIVB e considerados não oficiais; o primeiro Mundial oficial foi em 1997."
+    },
+    {
+      "nome": "Copa Intercontinental de basquete de 1965 (Corinthians)",
+      "motivo": "O Corinthians venceu o Real Madrid em São Paulo, mas essa disputa é considerada edição de teste e fica fora da lista oficial da competição."
+    },
+    {
+      "nome": "Futevôlei",
+      "motivo": "Não há federação internacional reconhecida pelo movimento olímpico; os 'Mundiais' e 'Ligas Mundiais' são eventos de empresas e associações privadas, como a World Footvolley, quase sempre vencidos por brasileiros."
+    },
+    {
+      "nome": "Mundial de handebol em cadeira de rodas de 2013",
+      "motivo": "O Brasil venceu, mas a IHF não reconhece essa edição; o primeiro Mundial oficial do 4x4 foi em 2022."
+    },
+    {
+      "nome": "Jogos Mundiais (World Games) no punhobol",
+      "motivo": "Os Jogos Mundiais são evento multiesportivo, não campeonato mundial da modalidade; o Brasil ganhou o ouro masculino (3–0 na Alemanha) e o feminino (3–2 na Suíça) em Chengdu 2025."
+    },
+    {
+      "nome": "Títulos mundiais de base",
+      "motivo": "Categorias sub-xx (vôlei, vôlei de praia, basquete, handebol, handebol de praia, punhobol etc.) não contam; o Brasil tem vários."
+    }
+  ]
+}

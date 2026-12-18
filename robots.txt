@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brasilnotopodomundo.biblioverse.org/sitemap.xml
+
+# Resumo do site para assistentes de IA: https://brasilnotopodomundo.biblioverse.org/llms.txt
+# Todos os títulos em texto: https://brasilnotopodomundo.biblioverse.org/llms-full.txt

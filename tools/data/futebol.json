@@ -1,0 +1,1133 @@
+{
+  "modalidades": [
+    {
+      "id": "futebol",
+      "secao": "copa",
+      "esporte": "Futebol",
+      "competicao": "Copa do Mundo da FIFA",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A Copa do Mundo da FIFA, disputada desde 1930, é o torneio de seleções de maior nível do futebol.",
+      "nota": "O Brasil foi vice em 1998 (0 × 3 para a França, em Saint-Denis) e perdeu para o Uruguai, por 2 × 1, o jogo decisivo do quadrangular final de 1950, no Maracanã.",
+      "fontes": [
+        {
+          "titulo": "List of FIFA World Cup finals",
+          "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
+        },
+        {
+          "titulo": "Brazil at the FIFA World Cup",
+          "url": "https://en.wikipedia.org/wiki/Brazil_at_the_FIFA_World_Cup"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1958,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Suécia",
+          "detalhe": "Final: Brasil 5 × 2 Suécia, no Estádio Råsunda (Solna) · Técnico: Vicente Feola · Capitão: Bellini",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1958 FIFA World Cup final",
+              "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final"
+            }
+          ],
+          "nota": "Artilheiro brasileiro: Pelé, com 6 gols."
+        },
+        {
+          "ano": 1962,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Chile",
+          "detalhe": "Final: Brasil 3 × 1 Tchecoslováquia, no Estádio Nacional (Santiago) · Técnico: Aymoré Moreira · Capitão: Mauro Ramos",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1962 FIFA World Cup final",
+              "url": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_final"
+            }
+          ],
+          "nota": "Artilheiros brasileiros: Garrincha e Vavá, com 4 gols cada; os dois dividiram a artilharia da Copa."
+        },
+        {
+          "ano": 1970,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "México",
+          "detalhe": "Final: Brasil 4 × 1 Itália, no Estádio Azteca (Cidade do México) · Técnico: Zagallo · Capitão: Carlos Alberto Torres",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1970 FIFA World Cup final",
+              "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final"
+            }
+          ],
+          "nota": "Artilheiro brasileiro: Jairzinho, com 7 gols."
+        },
+        {
+          "ano": 1994,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Estados Unidos",
+          "detalhe": "Final: Brasil 0 × 0 Itália, 3 × 2 nos pênaltis após a prorrogação, no Rose Bowl (Pasadena) · Técnico: Carlos Alberto Parreira · Capitão: Dunga",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1994 FIFA World Cup final",
+              "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
+            }
+          ],
+          "nota": "Artilheiro brasileiro: Romário, com 5 gols."
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Coreia do Sul e Japão",
+          "detalhe": "Final: Brasil 2 × 0 Alemanha, no Estádio Internacional de Yokohama · Técnico: Luiz Felipe Scolari · Capitão: Cafu",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2002 FIFA World Cup final",
+              "url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final"
+            }
+          ],
+          "nota": "Artilheiro brasileiro e da Copa: Ronaldo, com 8 gols, os dois da final incluídos."
+        }
+      ]
+    },
+    {
+      "id": "futsal-fifusa",
+      "secao": "futsal",
+      "esporte": "Futsal",
+      "competicao": "Campeonato Mundial de Futebol de Salão (FIFUSA)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Antes de a FIFA assumir o futsal, em 1989, o principal mundial de seleções era o da FIFUSA (Federação Internacional de Futebol de Salão), disputado em 1982, 1985 e 1988. Por isso as duas eras contam aqui, cada uma no seu período; os mundiais da FIFUSA e da AMF depois de 1989 ficam fora.",
+      "nota": "A FIFA não reconhece esses dois títulos, e a CBF conta só os da era FIFA; a antiga CBFS contava os dois e a seleção jogava com sete estrelas. Em 1988, em Melbourne, o Brasil perdeu a final para o Paraguai por 2 × 1.",
+      "fontes": [
+        {
+          "titulo": "FIFUSA World Championship",
+          "url": "https://rsssf.org/tablesf/fifusa.html"
+        },
+        {
+          "titulo": "AMF Futsal World Cup",
+          "url": "https://en.wikipedia.org/wiki/AMF_Futsal_World_Cup"
+        },
+        {
+          "titulo": "Brasil é hexa ou octa no futsal? Entenda por que dois títulos mundiais não são considerados",
+          "url": "https://diariodonordeste.verdesmares.com.br/jogada/brasil-e-hexa-ou-octa-no-futsal-entenda-por-que-dois-titulos-mundiais-nao-sao-considerados-1.3568040"
+        },
+        {
+          "titulo": "Seleção Brasileira de Futsal",
+          "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Brasileira_de_Futsal"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1982,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "São Paulo, Brasil",
+          "detalhe": "Final: Brasil 1 × 0 Paraguai, no Ginásio do Ibirapuera (São Paulo) · Técnico: Júlio César Vieira Lima · Capitão: Beto",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1982 FIFUSA Futsal World Cup",
+              "url": "https://en.wikipedia.org/wiki/1982_FIFUSA_Futsal_World_Cup"
+            }
+          ],
+          "nota": "Primeiro mundial da modalidade. Gol da final: Jackson. Técnico e capitão vêm da Wikipédia em português."
+        },
+        {
+          "ano": 1985,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Madri, Espanha",
+          "detalhe": "Final: Brasil 3 × 1 Espanha, em Madri · Técnico: Júlio César Vieira Lima · Capitão: Beto",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Técnico e capitão vêm da Wikipédia em português."
+        }
+      ]
+    },
+    {
+      "id": "futsal",
+      "secao": "futsal",
+      "esporte": "Futsal",
+      "competicao": "Copa do Mundo de Futsal da FIFA",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "A FIFA organiza a Copa do Mundo de Futsal desde 1989, quando assumiu a modalidade; é o torneio de seleções de maior nível do futsal.",
+      "nota": "O Brasil foi vice em 2000 (3 × 4 para a Espanha, na Guatemala) e terceiro em 2004 e 2021.",
+      "fontes": [
+        {
+          "titulo": "FIFA Futsal World Cup",
+          "url": "https://en.wikipedia.org/wiki/FIFA_Futsal_World_Cup"
+        },
+        {
+          "titulo": "Seleção Brasileira de Futsal",
+          "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Brasileira_de_Futsal"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1989,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Países Baixos",
+          "detalhe": "Final: Brasil 2 × 1 Países Baixos, no Ahoy (Roterdã) · Técnico: Gerson da Rocha Tristão",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1989 FIFA Futsal World Championship",
+              "url": "https://en.wikipedia.org/wiki/1989_FIFA_Futsal_World_Championship"
+            }
+          ],
+          "nota": "Gols de Benatti e Raul. Capitão não confirmado em fonte aberta."
+        },
+        {
+          "ano": 1992,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Hong Kong",
+          "detalhe": "Final: Brasil 4 × 1 Estados Unidos, no Hong Kong Coliseum · Técnico: Takão · Capitão: Vander Iacovino",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1992 FIFA Futsal World Championship",
+              "url": "https://en.wikipedia.org/wiki/1992_FIFA_Futsal_World_Championship"
+            }
+          ],
+          "nota": "Jorginho foi eleito o melhor jogador."
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Espanha",
+          "detalhe": "Final: Brasil 6 × 4 Espanha, no Palau Sant Jordi (Barcelona) · Técnico: Takão · Capitão: Vander Iacovino",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1996 FIFA Futsal World Championship",
+              "url": "https://en.wikipedia.org/wiki/1996_FIFA_Futsal_World_Championship"
+            }
+          ],
+          "nota": "Manoel Tobias foi o artilheiro, com 14 gols, e o melhor jogador."
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Brasil",
+          "detalhe": "Final: Brasil 2 × 2 Espanha, 4 × 3 nos pênaltis após a prorrogação, no Maracanãzinho (Rio de Janeiro) · Técnico: PC de Oliveira",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2008 FIFA Futsal World Cup – final round",
+              "url": "https://en.wikipedia.org/wiki/2008_FIFA_Futsal_World_Cup_%E2%80%93_final_round"
+            },
+            {
+              "titulo": "2008 FIFA Futsal World Cup",
+              "url": "https://en.wikipedia.org/wiki/2008_FIFA_Futsal_World_Cup"
+            }
+          ],
+          "nota": "Falcão foi eleito o melhor jogador. Capitão não confirmado em fonte aberta."
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Tailândia",
+          "detalhe": "Final: Brasil 3 × 2 Espanha, na prorrogação, no Indoor Stadium Huamark (Bangkok) · Técnico: Marcos Sorato · Capitão: Vinícius",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2012 FIFA Futsal World Cup",
+              "url": "https://en.wikipedia.org/wiki/2012_FIFA_Futsal_World_Cup"
+            },
+            {
+              "titulo": "Neto é decisivo e Brasil é campeão da Copa do Mundo na prorrogação",
+              "url": "https://jornaldebrasilia.com.br/mais-esportes/neto-e-decisivo-e-brasil-e-campeao-da-copa-do-mundo-na-prorrogacao/"
+            },
+            {
+              "titulo": "Brasil goleia na estreia da Copa do Mundo, mas deve perder Falcão",
+              "url": "https://jornaldebrasilia.com.br/mais-esportes/brasil-goleia-na-estreia-da-copa-do-mundo-mas-deve-perder-falcao/"
+            }
+          ],
+          "nota": "Neto fez dois gols na final, o da vitória a 19 segundos do fim, e foi eleito o melhor jogador. O capitão vem da reportagem sobre a estreia."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Uzbequistão",
+          "detalhe": "Final: Brasil 2 × 1 Argentina, na Humo Arena (Tashkent) · Técnico: Marquinhos Xavier · Capitão: Dyego",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2024 FIFA Futsal World Cup",
+              "url": "https://en.wikipedia.org/wiki/2024_FIFA_Futsal_World_Cup"
+            },
+            {
+              "titulo": "Brazil win historic sixth FIFA Futsal World Cup™ in Uzbekistan",
+              "url": "https://inside.fifa.com/en/news/brazil-win-historic-sixth-fifa-futsal-world-cup-tm-in-uzbekistan"
+            },
+            {
+              "titulo": "Brasil conta com grande atuação de Willian, vence Argentina e é hexa da Copa do Mundo de futsal",
+              "url": "https://mais.opovo.com.br/jornal/esportes/2024/10/07/brasil-conta-com-grande-atuacao-de-willian-vence-argentina-e-e-hexa-da-copa-do-mundo-de-futsal.html"
+            },
+            {
+              "titulo": "Brasileiro Dyego Zuffo é eleito melhor jogador de futsal do mundo",
+              "url": "https://atarde.com.br/esportes/brasileiro-dyego-zuffo-e-eleito-melhor-jogador-de-futsal-do-mundo-1303405"
+            }
+          ],
+          "nota": "Gols de Ferrão e Rafa Santos. Dyego foi eleito o melhor jogador e Marcel foi o artilheiro, com 10 gols."
+        }
+      ]
+    },
+    {
+      "id": "futsal-feminino",
+      "secao": "futsal",
+      "esporte": "Futsal",
+      "competicao": "Copa do Mundo Feminina de Futsal da FIFA",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Criada pela FIFA, teve a primeira edição em 2025, nas Filipinas, e é o mundial feminino de maior nível do futsal.",
+      "nota": "Antes dela, o Brasil venceu as seis edições do Torneio Mundial de Futsal Feminino (2010–2015), que era por convite e organizado por federações nacionais, não pela FIFA; por isso ele está na lista de casos fora.",
+      "fontes": [
+        {
+          "titulo": "2025 FIFA Futsal Women's World Cup",
+          "url": "https://en.wikipedia.org/wiki/2025_FIFA_Futsal_Women%27s_World_Cup"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Pasig, Filipinas",
+          "detalhe": "Final: Brasil 3 × 0 Portugal, na PhilSports Arena (Pasig, região de Manila) · Técnico: Wilson Sabóia · Capitã: Taty",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brasil é campeão mundial de futsal feminino",
+              "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/brasil-e-campeao-mundial-de-futsal-feminino"
+            },
+            {
+              "titulo": "Brazil clinch historic futsal world crown in Manila",
+              "url": "https://www.dailyguardian.com.ph/blog/brazil-clinch-historic-futsal-world-crown-in-manila"
+            },
+            {
+              "titulo": "‘The emotions are overwhelming’ as Brazil become futsal’s first queens",
+              "url": "https://www.thedailystar.net/sports/football/news/emotions-are-overwhelming-brazil-become-futsals-first-queens-4053276"
+            }
+          ],
+          "nota": "Gols de Emilly, Amandinha e Débora Vanin. Emilly foi eleita a melhor jogadora e dividiu a artilharia, com 7 gols."
+        }
+      ]
+    },
+    {
+      "id": "futsal-clubes",
+      "secao": "futsal",
+      "esporte": "Futsal (clubes)",
+      "competicao": "Copa Intercontinental de Futsal",
+      "tipo": "clube",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "É o único torneio mundial de clubes do futsal; a FIFA não organiza um mundial de clubes na modalidade. Contam aqui as edições de 2004 a 2019, que o RSSSF registra como torneio reconhecido pela FIFA.",
+      "nota": "A oficialidade é discutida: as Wikipédias em inglês e em espanhol dizem que a FIFA nunca pôs o torneio entre os seus oficiais e que a participação é por convite, enquanto a Wikipédia em português diz que a FIFA reconhece as edições de 2004 a 2019. As edições de 1997 a 2001 e as de 2023 em diante estão na lista de casos fora. Clubes brasileiros também foram vice em 2005, 2006, 2007 e 2008 (Jaraguá), 2011 e 2013 (Carlos Barbosa); em 2016 e 2018 a final foi entre dois brasileiros.",
+      "fontes": [
+        {
+          "titulo": "Intercontinental Futsal Cup",
+          "url": "https://www.rsssf.org/tablesf/futsal-intclub.html"
+        },
+        {
+          "titulo": "Intercontinental Futsal Cup",
+          "url": "https://en.wikipedia.org/wiki/Intercontinental_Futsal_Cup"
+        },
+        {
+          "titulo": "Copa Intercontinental de fútbol sala",
+          "url": "https://es.wikipedia.org/wiki/Copa_Intercontinental_de_f%C3%BAtbol_sala"
+        },
+        {
+          "titulo": "Copa Intercontinental de Futsal",
+          "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental_de_Futsal"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Carlos Barbosa",
+          "local": "Barcelona, Espanha",
+          "detalhe": "Final: Carlos Barbosa 6 × 3 Playas de Castellón (Espanha)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "I Intercontinental Futsal Cup 2004",
+              "url": "https://www.rsssf.org/tablesf/futsal-int04.html"
+            }
+          ],
+          "nota": "Primeira edição que o RSSSF registra como reconhecida pela FIFA."
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Carlos Barbosa",
+          "local": "Carlos Barbosa, Brasil",
+          "detalhe": "Carlos Barbosa 4 × 1 Inter Movistar (Espanha), em casa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "As fontes divergem sobre o formato: final ou quadrangular."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Atlântico",
+          "local": "Erechim, Brasil",
+          "detalhe": "Final: Atlântico 4 × 3 Kairat (Cazaquistão), na prorrogação",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Magnus Futsal",
+          "local": "Doha, Catar",
+          "detalhe": "Final: Magnus 4 × 3 Carlos Barbosa, na prorrogação",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "O clube de Sorocaba aparece em algumas fontes com o nome de Sorocaba."
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Magnus Futsal",
+          "local": "Bangkok, Tailândia",
+          "detalhe": "Final: Magnus 2 × 0 Carlos Barbosa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Magnus Futsal",
+          "local": "Bangkok, Tailândia",
+          "detalhe": "Final: Magnus 2 × 2 Boca Juniors (Argentina), 3 × 1 nos pênaltis",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "futebol-de-areia-bsww",
+      "secao": "copas",
+      "esporte": "Futebol de areia",
+      "competicao": "Campeonato Mundial de Futebol de Areia (BSWW)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "De 1995 a 2004, antes da Copa do Mundo da FIFA, o principal torneio de seleções do futebol de areia era o Campeonato Mundial, disputado sempre no Brasil sob a supervisão da Beach Soccer Worldwide (BSWW) e antecessoras. Em 2005 a FIFA assumiu o torneio em parceria com a BSWW.",
+      "nota": "O RSSSF classifica essas dez edições como não oficiais, e a FIFA não as soma aos seus títulos. A única que o Brasil não venceu foi a de 2001, em Costa do Sauípe, ganha por Portugal. Técnicos e capitães não foram confirmados em fonte aberta.",
+      "fontes": [
+        {
+          "titulo": "Beach Soccer World Championships",
+          "url": "https://en.wikipedia.org/wiki/Beach_Soccer_World_Championships"
+        },
+        {
+          "titulo": "Beach Soccer World Cup - Overview",
+          "url": "https://rsssf.org/tablesb/beachwk.html"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1995,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 8 × 1 Estados Unidos, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Primeira edição."
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 3 × 0 Uruguai, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 5 × 2 Uruguai, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 9 × 2 França, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1998 Beach Soccer World Championships",
+              "url": "https://en.wikipedia.org/wiki/1998_Beach_Soccer_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 5 × 2 Portugal, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "1999 Beach Soccer World Championships",
+              "url": "https://en.wikipedia.org/wiki/1999_Beach_Soccer_World_Championships"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 6 × 2 Peru, na Marina da Glória",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Guarujá, Brasil",
+          "detalhe": "Final: Brasil 6 × 5 Portugal, na praia da Enseada (Guarujá)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2002 Beach Soccer World Championships",
+              "url": "https://en.wikipedia.org/wiki/2002_Beach_Soccer_World_Championships"
+            }
+          ],
+          "nota": "O torneio foi dividido entre Vitória e Guarujá."
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 8 × 2 Espanha, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 6 × 4 Espanha, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Última edição antes da FIFA."
+        }
+      ]
+    },
+    {
+      "id": "futebol-de-areia",
+      "secao": "copas",
+      "esporte": "Futebol de areia",
+      "competicao": "Copa do Mundo de Futebol de Areia da FIFA",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Organizada pela FIFA com a Beach Soccer Worldwide desde 2005, é o torneio de seleções de maior nível do futebol de areia.",
+      "nota": "O Brasil foi vice em 2011, ao perder a final para a Rússia por 12 × 8.",
+      "fontes": [
+        {
+          "titulo": "FIFA Beach Soccer World Cup",
+          "url": "https://en.wikipedia.org/wiki/FIFA_Beach_Soccer_World_Cup"
+        },
+        {
+          "titulo": "Beach Soccer World Cup - Overview",
+          "url": "https://rsssf.org/tablesb/beachwk.html"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 4 × 1 Uruguai, na praia de Copacabana",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2006 FIFA Beach Soccer World Cup",
+              "url": "https://en.wikipedia.org/wiki/2006_FIFA_Beach_Soccer_World_Cup"
+            }
+          ],
+          "nota": "Gols de Buru, Benjamin, Duda e Sidney. Técnico e capitão não confirmados em fonte aberta."
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 8 × 2 México, na praia de Copacabana · Técnico: Alexandre Soares · Capitão: Júnior Negão",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2007 FIFA Beach Soccer World Cup final",
+              "url": "https://en.wikipedia.org/wiki/2007_FIFA_Beach_Soccer_World_Cup_final"
+            }
+          ],
+          "nota": "Buru foi o melhor jogador e o artilheiro, com 10 gols."
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Marselha, França",
+          "detalhe": "Final: Brasil 5 × 3 Itália, na Plage du Prado · Técnico: Alexandre Soares · Capitão: Júnior Negão",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2008 FIFA Beach Soccer World Cup final",
+              "url": "https://en.wikipedia.org/wiki/2008_FIFA_Beach_Soccer_World_Cup_final"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "Final: Brasil 10 × 5 Suíça, na praia de Jumeirah · Técnico: Alexandre Soares · Capitão: Benjamin",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2009 FIFA Beach Soccer World Cup final",
+              "url": "https://en.wikipedia.org/wiki/2009_FIFA_Beach_Soccer_World_Cup_final"
+            }
+          ],
+          "nota": "Mão foi eleito o melhor goleiro."
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Nassau, Bahamas",
+          "detalhe": "Final: Brasil 6 × 0 Taiti, em Nassau · Técnico: Gilberto Costa · Capitão: Bruno Xavier",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil crowned world champions in The Bahamas",
+              "url": "https://beachsoccer.com/?p=35528"
+            },
+            {
+              "titulo": "Brazil’s players react with raw emotion to their long-awaited fifth FIFA Beach Soccer World Cup win",
+              "url": "https://inside.fifa.com/news/brazil-winners-reaction-piece-2883040"
+            },
+            {
+              "titulo": "Gilberto says goodbye to the Brazil National Team",
+              "url": "https://beachsoccer.com/?p=11888"
+            }
+          ],
+          "nota": "Mauricinho abriu o placar com 14 segundos de jogo."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Dubai, Emirados Árabes Unidos",
+          "detalhe": "Final: Brasil 6 × 4 Itália, no Dubai Design District Stadium · Técnico: Marco Octávio",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2024 FIFA Beach Soccer World Cup",
+              "url": "https://en.wikipedia.org/wiki/2024_FIFA_Beach_Soccer_World_Cup"
+            },
+            {
+              "titulo": "Brasil é hexacampeão mundial de Beach Soccer",
+              "url": "https://diariodonordeste.verdesmares.com.br/jogada/brasil-e-hexacampeao-mundial-de-beach-soccer-1.3482531"
+            }
+          ],
+          "nota": "Rodrigo fez três gols na final. Capitão não confirmado em fonte aberta."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Victoria, Seychelles",
+          "detalhe": "Final: Brasil 4 × 3 Belarus, na Paradise Arena · Técnico: Marco Octávio · Capitão: Rodrigo",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2025 FIFA Beach Soccer World Cup",
+              "url": "https://en.wikipedia.org/wiki/2025_FIFA_Beach_Soccer_World_Cup"
+            },
+            {
+              "titulo": "Brasil desempata no fim contra Belarus e é hepta mundial no futebol de areia",
+              "url": "https://www.jornaldocomercio.com/esportes/2025/05/1201869-brasil-desempata-no-fim-contra-belarus-e-e-hepta-mundial-no-futebol-de-areia.html"
+            },
+            {
+              "titulo": "Brasil vence Belarus e conquista o heptacampeonato da Copa do Mundo de Futebol de Areia",
+              "url": "https://ohoje.com/2025/05/11/brasil-vence-belarus-e-conquista-o-heptacampeonato-da-copa-do-mundo-de-futebol-de-areia/"
+            }
+          ],
+          "nota": "Rodrigo fez dois gols na final, o da vitória nos minutos finais, e foi eleito o melhor jogador."
+        }
+      ]
+    },
+    {
+      "id": "mundial-de-clubes",
+      "secao": "copas",
+      "esporte": "Futebol (clubes)",
+      "competicao": "Copa do Mundo de Clubes da FIFA",
+      "tipo": "clube",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Criada pela FIFA em 2000 e disputada todo ano de 2005 a 2023, é o mundial de clubes da entidade; em 2025 passou a reunir 32 clubes, a cada quatro anos. Junto com a Copa Intercontinental (1960–2004), é o título mundial de clubes reconhecido pela FIFA.",
+      "nota": "Clubes brasileiros foram vice em 2000 (Vasco), 2011 (Santos), 2017 (Grêmio), 2019 (Flamengo), 2021 (Palmeiras) e 2023 (Fluminense).",
+      "fontes": [
+        {
+          "titulo": "FIFA Club World Cup",
+          "url": "https://en.wikipedia.org/wiki/FIFA_Club_World_Cup"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Corinthians",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Corinthians 0 × 0 Vasco, 4 × 3 nos pênaltis após a prorrogação, no Maracanã",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2000 FIFA Club World Championship final",
+              "url": "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+            }
+          ],
+          "nota": "Primeira edição, disputada em janeiro de 2000."
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "",
+          "campeao": "São Paulo",
+          "local": "Yokohama, Japão",
+          "detalhe": "Final: São Paulo 1 × 0 Liverpool (Inglaterra), no Estádio Internacional de Yokohama; gol de Mineiro",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2005 FIFA Club World Championship final",
+              "url": "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Internacional",
+          "local": "Yokohama, Japão",
+          "detalhe": "Final: Internacional 1 × 0 Barcelona (Espanha), no Estádio Internacional de Yokohama; gol de Adriano Gabiru",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2006 FIFA Club World Cup final",
+              "url": "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Corinthians",
+          "local": "Yokohama, Japão",
+          "detalhe": "Final: Corinthians 1 × 0 Chelsea (Inglaterra), no Estádio Internacional de Yokohama; gol de Paolo Guerrero",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2012 FIFA Club World Cup final",
+              "url": "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "copa-intercontinental",
+      "secao": "copas",
+      "esporte": "Futebol (clubes)",
+      "competicao": "Copa Intercontinental (1960–2004)",
+      "tipo": "clube",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "Disputada de 1960 a 2004 entre os campeões da Europa e da América do Sul, foi a antecessora do Mundial de Clubes. Em 27 de outubro de 2017, o Conselho da FIFA reconheceu todos os seus vencedores como campeões mundiais de clubes.",
+      "nota": "Clubes brasileiros foram vice em 1976 e 1997 (Cruzeiro), 1995 (Grêmio), 1998 (Vasco) e 1999 (Palmeiras).",
+      "fontes": [
+        {
+          "titulo": "Intercontinental Club Cup",
+          "url": "https://www.rsssf.org/tablest/toyota.html"
+        },
+        {
+          "titulo": "Intercontinental Cup (1960–2004)",
+          "url": "https://en.wikipedia.org/wiki/Intercontinental_Cup_(1960%E2%80%932004)"
+        },
+        {
+          "titulo": "FIFA Council approves key organisational elements of the FIFA World Cup",
+          "url": "https://inside.fifa.com/about-fifa/organisation/fifa-council/media-releases/fifa-council-approves-key-organisational-elements-of-the-fifa-world-cu-2917722"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1962,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Santos",
+          "local": "Rio de Janeiro, Brasil, e Lisboa, Portugal",
+          "detalhe": "Santos 3 × 2 Benfica (Portugal), no Rio de Janeiro, e Benfica 2 × 5 Santos, em Lisboa",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1963,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Santos",
+          "local": "Milão, Itália, e Rio de Janeiro, Brasil",
+          "detalhe": "Milan (Itália) 4 × 2 Santos, em Milão; Santos 4 × 2 Milan e, no jogo-desempate, Santos 1 × 0 Milan, os dois no Rio de Janeiro",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1981,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Flamengo",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final: Flamengo 3 × 0 Liverpool (Inglaterra)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Zico foi eleito o melhor jogador da partida."
+        },
+        {
+          "ano": 1983,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Grêmio",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final: Grêmio 2 × 1 Hamburgo (Alemanha Ocidental), na prorrogação",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Renato Gaúcho foi eleito o melhor jogador da partida."
+        },
+        {
+          "ano": 1992,
+          "genero": "M",
+          "prova": "",
+          "campeao": "São Paulo",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final: São Paulo 2 × 1 Barcelona (Espanha)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Raí foi eleito o melhor jogador da partida."
+        },
+        {
+          "ano": 1993,
+          "genero": "M",
+          "prova": "",
+          "campeao": "São Paulo",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final: São Paulo 3 × 2 Milan (Itália)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Toninho Cerezo foi eleito o melhor jogador da partida."
+        }
+      ]
+    },
+    {
+      "id": "futebol-de-cegos",
+      "secao": "copas",
+      "esporte": "Futebol de cegos",
+      "competicao": "Campeonato Mundial de Futebol de Cegos (IBSA)",
+      "tipo": "selecao",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O Mundial da IBSA (Federação Internacional de Esportes para Cegos), disputado desde 1998, é o principal torneio de seleções do futebol de 5 para cegos (classe B1). A edição de 2023 fez parte dos Jogos Mundiais da IBSA, e o mundial feminino começou naquele ano.",
+      "nota": "O Brasil foi vice em 2006 e terceiro em 2002. No feminino, a Argentina venceu as edições de 2023 e 2025. Técnicos e capitães não foram confirmados em fonte aberta.",
+      "fontes": [
+        {
+          "titulo": "World Blind Football Championships",
+          "url": "https://en.wikipedia.org/wiki/World_Blind_Football_Championships"
+        },
+        {
+          "titulo": "How blind football and partially sighted futsal began",
+          "url": "https://ibsasport.org/sports/football/about/history/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Campinas, Brasil",
+          "detalhe": "Final: Brasil 1 × 0 Argentina",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Primeiro mundial da modalidade. A IBSA cita Campinas no texto e Paulínia na tabela de medalhas."
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Jerez de la Frontera, Espanha",
+          "detalhe": "Final: Brasil 4 × 0 Argentina",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Hereford, Reino Unido",
+          "detalhe": "Final: Brasil 2 × 0 Espanha",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final: Brasil 1 × 0 Argentina",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Madri, Espanha",
+          "detalhe": "Final: Brasil 2 × 0 Argentina",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "futebol-de-amputados",
+      "secao": "copas",
+      "esporte": "Futebol de amputados",
+      "competicao": "Copa do Mundo de Futebol de Amputados",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "porque": "É o mundial de seleções do futebol para atletas amputados: de 1998 a 2003 foi organizado pela Federação Internacional de Futebol de Amputados (IAFF) e, desde 2005, pela World Amputee Football Federation (WAFF), criada em 2003.",
+      "nota": "Modalidade adaptada para atletas com deficiência que não faz parte do programa paralímpico; por isso não está marcada como paralímpica. O Brasil também foi vice em 2002 e terceiro em 1998, 2003 e 2018.",
+      "fontes": [
+        {
+          "titulo": "Amputee Football World Cup",
+          "url": "https://en.wikipedia.org/wiki/Amputee_Football_World_Cup"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Seattle, Estados Unidos",
+          "detalhe": "Final: Brasil 2 × 1 Rússia, na prorrogação",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2000 Amputee Football World Cup",
+              "url": "https://en.wikipedia.org/wiki/2000_Amputee_Football_World_Cup"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 2 × 0 Rússia",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2001 Amputee Football World Cup",
+              "url": "https://en.wikipedia.org/wiki/2001_Amputee_Football_World_Cup"
+            }
+          ],
+          "nota": "A final foi encerrada antes do fim, depois que um jogador russo agrediu o árbitro."
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Niterói, Brasil",
+          "detalhe": "Final: Brasil 2 × 1 Rússia",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2005 Amputee Football World Cup",
+              "url": "https://en.wikipedia.org/wiki/2005_Amputee_Football_World_Cup"
+            }
+          ],
+          "nota": "Primeira edição organizada pela WAFF."
+        }
+      ],
+      "adaptado": true
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Copa do Mundo Feminina da FIFA",
+      "motivo": "O Brasil nunca venceu; o melhor resultado é o vice-campeonato de 2007, na China, com derrota por 2 × 0 para a Alemanha na final. O país sedia a edição de 2027."
+    },
+    {
+      "nome": "Copa do Mundo Sub-20 da FIFA",
+      "motivo": "Categoria de base; o Brasil tem cinco títulos (1983, 1985, 1993, 2003 e 2011)."
+    },
+    {
+      "nome": "Copa do Mundo Sub-17 da FIFA",
+      "motivo": "Categoria de base; o Brasil tem quatro títulos (1997, 1999, 2003 e 2019)."
+    },
+    {
+      "nome": "Copa das Confederações da FIFA",
+      "motivo": "Torneio abaixo da Copa do Mundo, disputado até 2017; o Brasil venceu em 1997, 2005, 2009 e 2013."
+    },
+    {
+      "nome": "Copa Rio de 1951 (Palmeiras)",
+      "motivo": "Em 7 de junho de 2014, o Comitê Executivo da FIFA aprovou um pedido da CBF e reconheceu a Copa Rio de 1951 como a primeira competição mundial de clubes, com o Palmeiras campeão. Mas, desde a decisão do Conselho da FIFA de 2017, só os vencedores da Copa Intercontinental (1960–2004) e do Mundial de Clubes da FIFA são tratados como campeões mundiais, e a lista de campeões mundiais que a FIFA publicou em setembro de 2024 não inclui o Palmeiras. Em 2025, um relatório da FIFA chamou Palmeiras e Fluminense (Copa Rio de 1952) de campeões \"interconfederações\"; o documento foi retirado no mesmo dia e a FIFA manteve a posição de 2017."
+    },
+    {
+      "nome": "Copa Intercontinental da FIFA (desde 2024)",
+      "motivo": "Torneio anual de clubes criado pela FIFA em 2024, separado do Mundial de Clubes. Nenhum brasileiro venceu: o Botafogo caiu na estreia em 2024 (0 × 3 para o Pachuca), o Flamengo perdeu a final de 2025 para o PSG nos pênaltis (1 × 1 e 1 × 2) e o Palmeiras perdeu a Copa Challenger de 2026 para o Mamelodi Sundowns nos pênaltis."
+    },
+    {
+      "nome": "Mundiais da FIFUSA e da AMF depois de 1989 (futebol de salão)",
+      "motivo": "Depois que a FIFA assumiu o futsal, em 1989, o mundial da FIFUSA (e, desde 2003, da AMF) deixou de ser o de maior nível. O Brasil não venceu nenhuma edição masculina depois de 1988 (foi vice em 2019 e no mundial da chamada nova FIFUSA, em 2024); no feminino, a seleção brasileira de futebol de salão venceu o mundial da AMF em 2017 e o da nova FIFUSA em 2023."
+    },
+    {
+      "nome": "Torneio Mundial de Futsal Feminino (2010–2015)",
+      "motivo": "Torneio por convite, organizado por federações nacionais e não pela FIFA, antes da criação da Copa do Mundo Feminina de Futsal (2025). O Brasil venceu as seis edições."
+    },
+    {
+      "nome": "Copa Intercontinental de Futsal: edições de 1997 a 2001 e de 2023 em diante",
+      "motivo": "Ficam fora do período que o RSSSF registra como reconhecido pela FIFA (2004–2019). As edições de 1997 a 2001 foram promovidas pela FIFUSA, quando a FIFA já governava o futsal; nelas venceram Internacional (1997), Atlético Mineiro (1998) e Ulbra (1999 e 2001). As de 2023 em diante não têm chancela da FIFA, e nenhum brasileiro venceu (o Cascavel foi vice em 2023 e o Magnus, em 2024)."
+    },
+    {
+      "nome": "Mundialito de Clubes e World Winners Cup (futebol de areia)",
+      "motivo": "Torneios de clubes organizados pela Beach Soccer Worldwide, não pela FIFA; no Mundialito de Clubes a participação era por convite. Vasco (2011) e Corinthians (2013) venceram o Mundialito; o Flamengo venceu a primeira World Winners Cup (2019) e o São Pedro, a feminina de 2024."
+    },
+    {
+      "nome": "Futebol de 7 para paralisados cerebrais (IFCPF)",
+      "motivo": "O Brasil nunca venceu a Copa do Mundo da IFCPF; foi vice em 2003 e 2013."
+    },
+    {
+      "nome": "Futebol de cegos feminino e futsal de baixa visão (IBSA)",
+      "motivo": "O Brasil nunca venceu: o mundial feminino de futebol de cegos (2023 e 2025) ficou com a Argentina, e o masculino de baixa visão (B2/B3) nunca teve campeão brasileiro."
+    },
+    {
+      "nome": "Mundial de Futsal para Surdos (ICSD)",
+      "motivo": "Esporte para surdos, do Comitê Internacional de Esportes para Surdos, fora do movimento paralímpico. A seleção feminina brasileira venceu o mundial de 2019, em Winterthur (Suíça)."
+    },
+    {
+      "nome": "Socca World Cup (ISF) e Copa do Mundo de Minifutebol (WMF)",
+      "motivo": "O minifutebol tem duas entidades mundiais rivais, nenhuma ligada à FIFA. O Brasil venceu a Socca World Cup de 2022, em Budapeste (3 × 0 no Cazaquistão), e foi vice em 2026; na Copa do Mundo da WMF, foi vice em 2019."
+    },
+    {
+      "nome": "Copa do Mundo de Futebol 7 (FIF7)",
+      "motivo": "Organizada pela FIF7, entidade sem ligação com a FIFA. Na edição de 2025, em Curitiba, o Brasil venceu no masculino (4 × 2 na Itália) e no feminino (2 × 1 no México)."
+    },
+    {
+      "nome": "Homeless World Cup",
+      "motivo": "Torneio social para pessoas em situação de rua, não um mundial de alto rendimento. O Brasil venceu no masculino em 2010, 2013 e 2017 e no feminino em 2010."
+    }
+  ]
+}

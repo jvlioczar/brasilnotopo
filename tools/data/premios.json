@@ -1,0 +1,898 @@
+{
+  "modalidades": [
+    {
+      "id": "oscar",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "cinema",
+      "esporte": "Oscar",
+      "competicao": "Academia de Artes e Ciências Cinematográficas",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🎬",
+      "porque": "Entregue desde 1929 pela Academia de Artes e Ciências Cinematográficas, dos Estados Unidos, o Oscar é o prêmio de cinema mais conhecido do mundo. Conta a vitória em categoria competitiva de um filme inscrito pelo Brasil ou de um profissional brasileiro.",
+      "nota": "Até a 98ª cerimônia (15 de março de 2026), o Brasil tem uma estatueta. Em 2026, O Agente Secreto concorreu a Melhor Filme, Filme Internacional, Ator (Wagner Moura) e Seleção de Elenco (Gabriel Domingues), e Adolpho Veloso concorreu a Fotografia por Sonhos de Trem; nenhum venceu. O ano é o da cerimônia; o do filme está no detalhe.",
+      "fontes": [
+        {
+          "titulo": "List of Brazilian Academy Award winners and nominees – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Brazilian_Academy_Award_winners_and_nominees"
+        },
+        {
+          "titulo": "The 98th Academy Awards | 2026",
+          "url": "https://www.oscars.org/oscars/ceremonies/2026"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "Melhor Filme Internacional",
+          "campeao": "Ainda Estou Aqui",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "97ª cerimônia, em 2 de março de 2025, no Dolby Theatre. Filme de 2024 dirigido por Walter Salles, que recebeu a estatueta, com Fernanda Torres no papel de Eunice Paiva. Primeiro Oscar de uma produção brasileira; o filme também concorreu a Melhor Filme e a Melhor Atriz.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Academy Awards Acceptance Speeches – 97th Academy Awards, International Feature Film",
+              "url": "https://aaspeechesdb.oscars.org/link/097-13/"
+            },
+            {
+              "titulo": "97th Academy Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/97th_Academy_Awards"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "festival-de-cannes",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "cinema",
+      "esporte": "Festival de Cannes",
+      "competicao": "Competição oficial: Palma de Ouro e prêmios de direção, atuação e roteiro",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🌴",
+      "porque": "Criado em 1946, na França, o Festival de Cannes é o festival de cinema de maior prestígio do mundo. A Palma de Ouro (o Grande Prêmio, até 1954) é o prêmio máximo da competição oficial, e o mesmo júri premia direção, atuação e roteiro.",
+      "nota": "Contam a Palma de Ouro (longa e curta) e os prêmios individuais da competição oficial. O Brasil nunca venceu a Palma de Ouro de curta nem o prêmio de roteiro. Até a 79ª edição (maio de 2026).",
+      "fontes": [
+        {
+          "titulo": "Festival de Cannes: veja as participações do Brasil no festival e as premiações conquistadas",
+          "url": "https://www.oliberal.com/cultura/festival-de-cannes-veja-as-participacoes-do-brasil-no-festival-e-as-premiacoes-conquistadas-1.957100"
+        },
+        {
+          "titulo": "Short Film Palme d'Or – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Short_Film_Palme_d%27Or"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1962,
+          "genero": "A",
+          "prova": "Palma de Ouro",
+          "campeao": "O Pagador de Promessas",
+          "local": "Cannes, França",
+          "detalhe": "Filme de Anselmo Duarte, com Leonardo Villar como Zé do Burro. Único longa brasileiro a vencer a Palma de Ouro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Retrospective 1962: Awards – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/retrospective/1962/awards/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1969,
+          "genero": "M",
+          "prova": "Melhor Direção",
+          "campeao": "Glauber Rocha",
+          "local": "Cannes, França",
+          "detalhe": "Por O Dragão da Maldade contra o Santo Guerreiro (Antonio das Mortes). Prêmio dividido com o tchecoslovaco Vojtěch Jasný.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Retrospective 1969: Awards – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/retrospective/1969/awards/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1986,
+          "genero": "F",
+          "prova": "Melhor Atriz",
+          "campeao": "Fernanda Torres",
+          "local": "Cannes, França",
+          "detalhe": "Por Eu Sei que Vou te Amar, de Arnaldo Jabor. Prêmio dividido com a alemã Barbara Sukowa, por Rosa Luxemburgo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Retrospective 1986: Awards – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/retrospective/1986/awards/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Melhor Atriz",
+          "campeao": "Sandra Corveloni",
+          "local": "Cannes, França",
+          "detalhe": "Por Linha de Passe, de Walter Salles e Daniela Thomas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Retrospective 2008: Awards – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/retrospective/2008/awards/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Melhor Ator",
+          "campeao": "Wagner Moura",
+          "local": "Cannes, França",
+          "detalhe": "Por O Agente Secreto, de Kleber Mendonça Filho. Primeiro brasileiro premiado como ator em Cannes; Moura estava em Londres, e Kleber recebeu o prêmio por ele.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Retrospective 2025: Awards – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/retrospective/2025/awards/"
+            },
+            {
+              "titulo": "The 78th Festival de Cannes winners' list – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/press/press-releases/the-78th-festival-de-cannes-winners-list/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Melhor Direção",
+          "campeao": "Kleber Mendonça Filho",
+          "local": "Cannes, França",
+          "detalhe": "Por O Agente Secreto, que levou dois prêmios na mesma noite. Primeiro prêmio de direção do Brasil desde Glauber Rocha, em 1969.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Retrospective 2025: Awards – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/retrospective/2025/awards/"
+            },
+            {
+              "titulo": "The 78th Festival de Cannes winners' list – Festival de Cannes",
+              "url": "https://www.festival-cannes.com/en/press/press-releases/the-78th-festival-de-cannes-winners-list/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "cannes-lions",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "publicidade",
+      "esporte": "Cannes Lions",
+      "competicao": "Festival Internacional de Criatividade: Grand Prix e Agência do Ano",
+      "tipo": "time",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🦁",
+      "porque": "Criado em 1954, o Cannes Lions, Festival Internacional de Criatividade, é o maior prêmio da publicidade no mundo. Em cada categoria (Lion), o júri pode dar um Grand Prix, acima dos Leões de Ouro, Prata e Bronze; o Titanium premia o trabalho mais inovador do ano, e a Agência do Ano é a agência com mais pontos no festival inteiro.",
+      "nota": "Contam o Grand Prix de qualquer Lion (inclusive Titanium) vencido por agência com sede no Brasil e o título de Agência do Ano. A lista segue a contagem da Meio & Mensagem (25 Grand Prix até 2025, mais 3 em 2026), conferida com os resultados oficiais do festival. O Brasil não teve Grand Prix em 2016, 2017 e 2022, e não houve festival em 2020 (a edição de 2021 julgou trabalhos dos dois anos). Grand Prix divididos com escritórios de outros países estão indicados.",
+      "fontes": [
+        {
+          "titulo": "Relembre os 25 Grand Prix do Brasil em Cannes",
+          "url": "https://www.meioemensagem.com.br/cannes/relembre-os-25-grand-prix-do-brasil-em-cannes"
+        },
+        {
+          "titulo": "Festival Internacional de Publicidade de Cannes – Wikipédia",
+          "url": "https://pt.wikipedia.org/wiki/Festival_Internacional_de_Publicidade_de_Cannes"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1993,
+          "genero": "A",
+          "prova": "Press & Poster",
+          "campeao": "DM9",
+          "local": "Cannes, França",
+          "detalhe": "Anúncio “Umbigo”, para o Guaraná Antarctica Diet. Primeiro Grand Prix do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Festival Internacional de Publicidade de Cannes – Wikipédia",
+              "url": "https://pt.wikipedia.org/wiki/Festival_Internacional_de_Publicidade_de_Cannes"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "DM9DDB",
+          "local": "Cannes, França",
+          "detalhe": "Primeira agência brasileira eleita Agência do Ano em Cannes.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Festival Internacional de Publicidade de Cannes – Wikipédia",
+              "url": "https://pt.wikipedia.org/wiki/Festival_Internacional_de_Publicidade_de_Cannes"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "DM9DDB",
+          "local": "Cannes, França",
+          "detalhe": "Segundo título seguido da agência.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Festival Internacional de Publicidade de Cannes – Wikipédia",
+              "url": "https://pt.wikipedia.org/wiki/Festival_Internacional_de_Publicidade_de_Cannes"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "AlmapBBDO",
+          "local": "Cannes, França",
+          "detalhe": "A primeira das quatro vezes da agência como Agência do Ano.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Chat Room: Marcello Serpa",
+              "url": "https://shootonline.com/?p=20919"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "A",
+          "prova": "Cyber",
+          "campeao": "AgênciaClick",
+          "local": "Cannes, França",
+          "detalhe": "Banner “Braille”, para o Banco de Olhos de São Paulo. Um dos dois Grand Prix de Cyber do ano; o outro foi para a Framfab, da Dinamarca.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cyber-Lions: Scholz & Volkmer holt sich zwei Auszeichnungen",
+              "url": "https://www.horizont.net/medien/nachrichten/-Cyber-Lions-Scholz--Volkmer-holt-sich-zwei-Auszeichnungen-23051"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "F/Nazca Saatchi & Saatchi",
+          "local": "Cannes, França",
+          "detalhe": "Agência mais premiada do festival, com nove Leões.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "F/Nazca Saatchi & Saatchi – Wikipédia",
+              "url": "https://pt.wikipedia.org/wiki/F/Nazca_Saatchi_%26_Saatchi"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "A",
+          "prova": "Cyber",
+          "campeao": "DM9DDB (DDB Brasil)",
+          "local": "Cannes, França",
+          "detalhe": "Site “Reality Advertising”, para a cola Super Bonder (Henkel): uma webcam mostrava ao vivo um monitor colado na parede. Um dos dois Grand Prix de Cyber do ano, ao lado da Crispin Porter + Bogusky.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "CP+B, DDB Win Top Cyber Prizes",
+              "url": "https://www.adweek.com/brand-marketing/cpb-ddb-win-top-cyber-prizes-80245/"
+            }
+          ],
+          "nota": "As fontes da época chamam a agência de DDB Brasil, nome internacional da DM9DDB; a Meio & Mensagem credita o prêmio à DM9DDB."
+        },
+        {
+          "ano": 2009,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "DM9DDB (DDB Brasil)",
+          "local": "Cannes, França",
+          "detalhe": "Terceiro título de Agência do Ano da agência.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Titanium & Integrated Gold Lion for TBWA",
+              "url": "https://bizcommunity.com/Article/196/12/37352.html"
+            }
+          ],
+          "nota": "O festival registrou a agência como DDB Brasil, São Paulo."
+        },
+        {
+          "ano": 2010,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "AlmapBBDO",
+          "local": "Cannes, França",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Five For Five: BBDO Wins Network of The Year at Cannes for 5th Year in a Row",
+              "url": "https://prnewswire.com/news-releases/five-for-five-bbdo-wins-network-of-the-year-at-cannes-for-5th-year-in-a-row-124563568.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "A",
+          "prova": "Press",
+          "campeao": "AlmapBBDO",
+          "local": "Cannes, França",
+          "detalhe": "Campanha “Música. Entenda do que é feita”, para a revista Billboard. O júri tinha dado o Grand Prix à Ogilvy México (Scrabble), desclassificada porque a campanha já tinha sido inscrita no ano anterior.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Original Press Lions Grand Prix winner disqualified",
+              "url": "https://www.campaignindia.in/article/original-press-lions-grand-prix-winner-disqualified/412261"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "AlmapBBDO",
+          "local": "Cannes, França",
+          "detalhe": "Segundo título seguido; à frente da Wieden+Kennedy Portland e da BBDO Nova York.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Five For Five: BBDO Wins Network of The Year at Cannes for 5th Year in a Row",
+              "url": "https://prnewswire.com/news-releases/five-for-five-bbdo-wins-network-of-the-year-at-cannes-for-5th-year-in-a-row-124563568.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "A",
+          "prova": "Radio",
+          "campeao": "Talent",
+          "local": "Cannes, França",
+          "detalhe": "“Rádio Repelente”, para a revista Go Outside: uma rádio transmitiu um som inaudível para pessoas que espanta mosquitos.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Only two Radio Lions for Aus, Grand Prix winner 'inspirational'",
+              "url": "https://www.adnews.com.au/adnews/only-two-radio-lions-for-aus-grand-prix-winner-inspirational"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "Ogilvy Brasil",
+          "local": "Cannes, França",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ogilvy & Mather se convierte en la Agencia del Año en Cannes Lions 2013",
+              "url": "https://www.reasonwhy.es/actualidad/sector/ogilvy-mather-se-convierte-en-la-agencia-del-ano-en-cannes-lions-2013-2013-06-24"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "A",
+          "prova": "Promo & Activation",
+          "campeao": "Ogilvy Brasil",
+          "local": "Cannes, França",
+          "detalhe": "“Immortal Fans”, para o Sport Club do Recife: campanha que levou torcedores a se cadastrar como doadores de órgãos.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ogilvy & Mather Brasil arrasa en Cannes Lions 2013",
+              "url": "https://www.reasonwhy.es/actualidad/sector/ogilvy-mather-brasil-arrasa-en-cannes-lions-2013"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "A",
+          "prova": "Titanium",
+          "campeao": "Ogilvy Brasil",
+          "local": "Cannes, França",
+          "detalhe": "“Retratos da Real Beleza” (Real Beauty Sketches), para Dove (Unilever). Único Titanium Grand Prix do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Dove's 'Real Beauty Sketches' Earns Ogilvy Brazil the Titanium Grand Prix",
+              "url": "https://www.adweek.com/brand-marketing/doves-real-beauty-sketches-earns-ogilvy-brazil-titanium-grand-prix-150587/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "A",
+          "prova": "Mobile",
+          "campeao": "FCB Brasil",
+          "local": "Cannes, França",
+          "detalhe": "“Protection Ad”, para Nivea Sun Kids: anúncio de revista com uma pulseira destacável ligada a um aplicativo, para os pais acompanharem as crianças na praia.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Mobile Lions: Silber und Bronze für Deutschland, FCB Brasil holt für Nivea den Grand Prix",
+              "url": "https://www.horizont.net/agenturen/nachrichten/Mobile-Lions-Silber-und-Bronze-fuer-Deutschland--FCB-Brasil-holt-fuer-Nivea-den-Grand-Prix-120976"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "A",
+          "prova": "Film",
+          "campeao": "F/Nazca Saatchi & Saatchi",
+          "local": "Cannes, França",
+          "detalhe": "Filme “100”, para a Leica Gallery São Paulo, sobre os cem anos da primeira câmera Leica. Um dos dois Grand Prix de Film do ano, ao lado de “Unskippable”, da Geico; primeiro Grand Prix de filme do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Dual Cannes Grand Prix Honors In Film: GEICO's 'Unskippable'; Saatchi's 'Leica 100'",
+              "url": "https://shootonline.com/article/dual-cannes-grand-prix-honors-film-geicos-unskippable-saatchis-leica-100"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "A",
+          "prova": "Agência do Ano",
+          "campeao": "AlmapBBDO",
+          "local": "Cannes, França",
+          "detalhe": "Quarto título de Agência do Ano da agência, recorde entre as brasileiras.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazilian agency forced to hand back ‘scammy’ Lion wins Cannes Agency of the Year",
+              "url": "https://mumbrella.com.au/new-zealand-takes-two-four-titanium-grand-prix-cannes-lions-wraps-376419"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "A",
+          "prova": "Mobile",
+          "campeao": "Grey Brasil",
+          "local": "Cannes, França",
+          "detalhe": "“Detector de Corrupção”, para o Reclame Aqui.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions 2018: View all the Grand Prix winners",
+              "url": "https://www.campaignindia.in/article/cannes-lions-2018-view-all-the-grand-prix-winners/445539"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "A",
+          "prova": "Print & Publishing",
+          "campeao": "Africa",
+          "local": "Cannes, França",
+          "detalhe": "“Tagwords”, para Budweiser (AB InBev).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions 2018: View all the Grand Prix winners",
+              "url": "https://www.campaignindia.in/article/cannes-lions-2018-view-all-the-grand-prix-winners/445539"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "A",
+          "prova": "Entertainment Lions for Music",
+          "campeao": "AKQA São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Bluesman”, para o rapper Baco Exu do Blues, com a Stink. Um dos dois Grand Prix da categoria no primeiro ano dela.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions 2019: Grand Prix winners",
+              "url": "https://www.campaignindia.in/article/cannes-lions-2019-grand-prix-winners/452724"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "A",
+          "prova": "Media",
+          "campeao": "AKQA São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Air Max Graffiti Stores”, para a Nike.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions 2019: Grand Prix winners",
+              "url": "https://www.campaignindia.in/article/cannes-lions-2019-grand-prix-winners/452724"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "A",
+          "prova": "Entertainment Lions for Music",
+          "campeao": "Gut São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Parada no Feed”, para o Mercado Livre. Primeiro Grand Prix da Gut.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Check Out All the Campaigns That Won Top Honors at Cannes Lions 2021",
+              "url": "https://www.adweek.com/creativity/check-out-all-the-campaigns-that-won-top-honors-at-cannes-lions-2021/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "A",
+          "prova": "Entertainment Lions for Sport",
+          "campeao": "Africa",
+          "local": "Cannes, França",
+          "detalhe": "“Salla 2032”, para a House of Lapland: a cidade finlandesa de Salla se candidatou à Olimpíada de verão de 2032 para alertar sobre o aquecimento global.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Check Out All the Campaigns That Won Top Honors at Cannes Lions 2021",
+              "url": "https://www.adweek.com/creativity/check-out-all-the-campaigns-that-won-top-honors-at-cannes-lions-2021/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "A",
+          "prova": "Glass",
+          "campeao": "VMLY&R Brasil",
+          "local": "Cannes, França",
+          "detalhe": "“Eu Sou” (I Am), para a Starbucks. Primeiro Glass Grand Prix do Brasil.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Check Out All the Campaigns That Won Top Honors at Cannes Lions 2021",
+              "url": "https://www.adweek.com/creativity/check-out-all-the-campaigns-that-won-top-honors-at-cannes-lions-2021/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "A",
+          "prova": "Creative B2B",
+          "campeao": "AlmapBBDO",
+          "local": "Cannes, França",
+          "detalhe": "“Eart4” (TERR4), para a B3 e o Pacto Global da ONU.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Further winners announced on day three of the Cannes Lions International Festival of Creativity",
+              "url": "https://www.canneslions.com/news/further-winners-announced-on-day-three-of-the-cannes-lions-international"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "A",
+          "prova": "Digital Craft",
+          "campeao": "AKQA São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Never Done Evolving feat. Serena”, para a Nike.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions announces winners across the Lions in the Entertainment Lions and Craft Lions Tracks",
+              "url": "https://www.canneslions.com/news/winners-in-the-entertainment-lions-and-craft-lions-tracks"
+            }
+          ],
+          "nota": "Prêmio creditado em conjunto aos escritórios da AKQA em São Paulo, Portland e Melbourne."
+        },
+        {
+          "ano": 2024,
+          "genero": "A",
+          "prova": "Entertainment Lions for Music",
+          "campeao": "AlmapBBDO",
+          "local": "Cannes, França",
+          "detalhe": "“Errata at 88”, para Johnnie Walker (Diageo).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions International Festival of Creativity announces winners across the Lions in the Entertainment and Craft Tracks",
+              "url": "https://www.canneslions.com/news/cannes-lions-announces-winners-across-entertainment-and-craft-tracks"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "A",
+          "prova": "Media",
+          "campeao": "Gut São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Handshake Hunt” (Tá na Mão), para o Mercado Livre, na Black Friday de 2023.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Further winners announced on day three of the Cannes Lions International Festival of Creativity",
+              "url": "https://www.canneslions.com/news/further-winners-announced-on-day-three-of-cannes-lions"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "Audio & Radio",
+          "campeao": "Africa Creative DDB",
+          "local": "Cannes, França",
+          "detalhe": "“One Second Ads”, para Budweiser.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "First winners announced at the 72nd Cannes Lions International Festival of Creativity",
+              "url": "https://www.canneslions.com/news/first-winners-announced-at-the-72nd-cannes-lions-international-festival"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "Entertainment Lions for Gaming",
+          "campeao": "Gut São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Call of Discounts”, para o Mercado Livre. Primeiro Grand Prix do Brasil nessa categoria.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions announces winners across the Lions in the Entertainment and Craft Tracks (2025)",
+              "url": "https://www.canneslions.com/news/cannes-lions-announces-2025-winners-across-entertainment-and-craft-tracks"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "Industry Craft",
+          "campeao": "Artplan",
+          "local": "Cannes, França",
+          "detalhe": "“Nigrum Corpus”, para a Idomed (Yduqs): livro de medicina que trata o racismo como doença.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions announces winners across the Lions in the Entertainment and Craft Tracks (2025)",
+              "url": "https://www.canneslions.com/news/cannes-lions-announces-2025-winners-across-entertainment-and-craft-tracks"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "Media",
+          "campeao": "Droga5 São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "Case para Dove (Unilever) sobre os 20 anos do movimento Real Beleza, feito com a Mindshare Nova York.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Festival volta atrás e concede GP para Droga5 em Media Lions",
+              "url": "https://propmark.com.br/cannes-lions/festival-volta-atras-e-concede-gp-para-droga5/"
+            },
+            {
+              "titulo": "Winners of the Creative Data, Direct, Media, PR and Social & Creator Lions announced on day three",
+              "url": "https://www.canneslions.com/news/winners-of-the-creative-data-direct-media-pr-and-social-and-creator-lions-announced"
+            }
+          ],
+          "nota": "O festival anunciou o prêmio só para a Mindshare Nova York, que inscreveu o trabalho; em 20 de junho de 2025, depois de pedido das duas agências, passou a creditar a Droga5 São Paulo (ex-Soko) pela criação da ideia."
+        },
+        {
+          "ano": 2025,
+          "genero": "A",
+          "prova": "Sustainable Development Goals",
+          "campeao": "Africa Creative DDB",
+          "local": "Cannes, França",
+          "detalhe": "“Inventário Verde” (The Amazon Greenventory), para a Natura. Primeiro Grand Prix do Brasil nessa categoria. Ano recorde: cinco Grand Prix brasileiros.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Cannes Lions announces 2025 final winners",
+              "url": "https://www.canneslions.com/news/cannes-lions-announces-2025-final-winners"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "A",
+          "prova": "Glass",
+          "campeao": "Artplan",
+          "local": "Cannes, França",
+          "detalhe": "“Nigrum Corpus”, para a Idomed e o Instituto Yduqs, o mesmo trabalho que venceu Industry Craft em 2025.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Final winners announced for 2026",
+              "url": "https://www.canneslions.com/news/final-winners-announced-for-2026"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "A",
+          "prova": "Outdoor",
+          "campeao": "Gut São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Field Barcode”, para o Mercado Livre: o gramado do Pacaembu virou um código de barras de 104 metros.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "73rd Cannes Lions International Festival of Creativity announces first winners",
+              "url": "https://www.canneslions.com/news/73rd-cannes-lions-international-festival-of-creativity-announces-first-winners"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "A",
+          "prova": "Social & Creator",
+          "campeao": "LePub São Paulo",
+          "local": "Cannes, França",
+          "detalhe": "“Podia Ser uma Heineken” (Could Have Been a Heineken), para a Heineken, com a LePub Milão. Campanha mais premiada do festival, com nove Leões.",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "Brasil conquista oito Leões em Social & Creator, incluindo GP da LePub",
+              "url": "https://propmark.com.br/cannes-lions/social-creator/brasil-conquista-oito-leoes-em-social-creator-incluindo-gp-da-lepub/"
+            }
+          ],
+          "nota": "O comunicado do festival no dia do prêmio cita só a LePub Milão; a imprensa brasileira credita as duas agências."
+        }
+      ]
+    },
+    {
+      "id": "miss-universo",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "beleza",
+      "esporte": "Miss Universo",
+      "competicao": "Miss Universe Organization",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "👑",
+      "porque": "Criado em 1952, nos Estados Unidos, o Miss Universo é o concurso de beleza mais conhecido do mundo e o principal dos quatro grandes concursos femininos, ao lado de Miss Mundo, Miss Internacional e Miss Terra.",
+      "nota": "Até a 75ª edição, em San Juan, Porto Rico, em 24 de novembro de 2026, vencida por Jennifer Barreto, de Porto Rico. O Brasil tem dois títulos.",
+      "fontes": [
+        {
+          "titulo": "List of Miss Universe titleholders – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Miss_Universe_titleholders"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1963,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Ieda Maria Vargas",
+          "local": "Miami Beach, Estados Unidos",
+          "detalhe": "Final em 20 de julho, no Miami Beach Auditorium, entre 50 candidatas. Gaúcha de Porto Alegre, foi a primeira brasileira Miss Universo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Miss Universe 1963 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Miss_Universe_1963"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1968,
+          "genero": "F",
+          "prova": "",
+          "campeao": "Martha Vasconcellos",
+          "local": "Miami Beach, Estados Unidos",
+          "detalhe": "Final em 13 de julho, no Miami Beach Auditorium, com candidatas de 65 países e territórios. Baiana de Salvador.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Miss Universe 1968 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Miss_Universe_1968"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Oscar: Orfeu Negro (1960)",
+      "motivo": "Venceu o Oscar de Filme Estrangeiro na 32ª cerimônia, em 1960, mas foi inscrito pela França. É uma coprodução França–Brasil–Itália do diretor francês Marcel Camus, rodada no Rio de Janeiro e falada em português."
+    },
+    {
+      "nome": "Oscar: Luciana Arrighi (Direção de Arte, 1993)",
+      "motivo": "Nasceu no Rio de Janeiro, filha de um diplomata italiano, e ganhou o Oscar de Direção de Arte por Retorno a Howards End na 65ª cerimônia, em 1993, mas tem cidadania italiana e australiana, não brasileira."
+    },
+    {
+      "nome": "Oscar: coproduções com o Brasil premiadas",
+      "motivo": "Três filmes com produção brasileira ganharam Oscar para profissionais de outros países: O Beijo da Mulher Aranha (Ator, William Hurt, cerimônia de 1986), Diários de Motocicleta (Canção Original, Jorge Drexler, 2005) e Me Chame pelo Seu Nome (Roteiro Adaptado, James Ivory, 2018)."
+    },
+    {
+      "nome": "Oscar: indicações e prêmios honorários",
+      "motivo": "Indicação não conta. O Brasil foi indicado várias vezes sem vencer, como com O Pagador de Promessas (1963), O Quatrilho (1996), O Que É Isso, Companheiro? (1998), Central do Brasil (1999, também com Fernanda Montenegro em Melhor Atriz), Cidade de Deus (2004, quatro indicações) e O Agente Secreto (2026, quatro indicações). Nenhum brasileiro recebeu Oscar honorário nem prêmio técnico-científico."
+    },
+    {
+      "nome": "Festival de Cannes: Orfeu Negro (Palma de Ouro de 1959)",
+      "motivo": "Venceu a Palma de Ouro de 1959, mas é um filme francês, de Marcel Camus, em coprodução com Brasil e Itália."
+    },
+    {
+      "nome": "Festival de Cannes: outros prêmios de filmes brasileiros",
+      "motivo": "Ficam fora o Grande Prêmio, o Prêmio do Júri, a Câmera de Ouro, a mostra Um Certo Olhar e as mostras paralelas. Prêmios brasileiros nesse grupo: Prêmio Internacional do Filme de Aventura para O Cangaceiro, de Lima Barreto (1953); Prêmio Especial do Júri de curta para Di Cavalcanti, de Glauber Rocha (1977); Prêmio do Júri de curta de animação para Meow, de Marcos Magalhães (1982); menção especial de curta para A Moça que Dançou com o Diabo, de João Paulo Miranda Maria (2016); Prêmio do Júri para Bacurau, de Kleber Mendonça Filho e Juliano Dornelles (2019, dividido com Os Miseráveis); prêmio Um Certo Olhar para A Vida Invisível, de Karim Aïnouz (2019); primeiro prêmio da La Cinef, mostra de escolas de cinema, para Laser-Gato, de Lucas Acher (2026). O Brasil nunca venceu o Grande Prêmio nem a Câmera de Ouro."
+    },
+    {
+      "nome": "Cannes Lions: Leões de Ouro, Prata e Bronze",
+      "motivo": "Ficam abaixo do Grand Prix e não contam. O primeiro Leão de Ouro brasileiro foi em 1974, para o filme “Homem com mais de 40 anos”, de Washington Olivetto; em 2025, o Brasil levou 107 Leões, recorde do país."
+    },
+    {
+      "nome": "Cannes Lions: Grand Prix retirado da DM9 (2025)",
+      "motivo": "A DM9 venceu o Grand Prix de Creative Data de 2025 com um case para a Consul, mas os prêmios foram retirados depois de denúncias de que o vídeo do case tinha imagens manipuladas, inclusive trechos alterados de reportagens da CNN Brasil."
+    },
+    {
+      "nome": "Cannes Lions: prêmios de agência por trilha e de agência independente",
+      "motivo": "Ficam abaixo da Agência do Ano geral. Em 2025, por exemplo, a Africa Creative DDB foi vice-campeã da Agência do Ano e venceu as trilhas Classic e Good; a Gut venceu Engagement, a DM9 venceu Experience e a Artplan foi a Agência Independente do Ano em Health."
+    },
+    {
+      "nome": "Cannes Lions: brasileiros em agências de fora",
+      "motivo": "Trabalhos de equipes brasileiras em agências de outros países contam para o país da agência, como “Lil Sugar”, da Area 23, de Nova York, Grand Prix for Good do Lions Health em 2022."
+    }
+  ]
+}

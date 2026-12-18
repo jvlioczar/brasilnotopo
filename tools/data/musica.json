@@ -1,0 +1,1046 @@
+{
+  "modalidades": [
+    {
+      "id": "grammy",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "musica",
+      "esporte": "Grammy",
+      "competicao": "Recording Academy (Grammy Awards)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🎵",
+      "porque": "Entregue desde 1959 pela Recording Academy, dos Estados Unidos, o Grammy é o prêmio mais importante da indústria da música. Os vencedores saem do voto dos membros da academia, que são músicos, produtores e técnicos de gravação.",
+      "nota": "Até a 68ª cerimônia, em fevereiro de 2026, em Los Angeles. Conta cada categoria vencida por um disco ou gravação em que o Grammy.com credita pelo menos um brasileiro, seja artista, integrante de grupo, produtor, arranjador ou engenheiro de som; o ano é o da cerimônia. Prêmios honorários não contam. A lista de brasileiros premiados da Wikipedia em inglês está incompleta e tem erros.",
+      "fontes": [
+        {
+          "titulo": "List of Brazilian Grammy Award winners and nominees – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Brazilian_Grammy_Award_winners_and_nominees"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1961,
+          "genero": "M",
+          "prova": "Melhor Interpretação Clássica de Música de Câmara",
+          "campeao": "Laurindo Almeida",
+          "local": "Los Angeles e Nova York, Estados Unidos",
+          "detalhe": "3ª cerimônia. Pelo álbum Conversations With The Guitar (em inglês, Best Classical Performance – Vocal Or Instrumental – Chamber Music). Violonista paulista, Almeida ganhou duas categorias na mesma noite: foram os primeiros Grammys de um brasileiro.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Classical Performance – Vocal Or Instrumental – Chamber Music 1961 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-classical-performance-vocal-or-instrumental-chamber-music/1961/"
+            },
+            {
+              "titulo": "Laurindo Almeida: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/laurindo-almeida/1627/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1961,
+          "genero": "M",
+          "prova": "Melhor Interpretação Clássica Instrumental Solo ou em Duo (sem orquestra)",
+          "campeao": "Laurindo Almeida",
+          "local": "Los Angeles e Nova York, Estados Unidos",
+          "detalhe": "3ª cerimônia. Pelo álbum The Spanish Guitars of Laurindo Almeida (em inglês, Best Classical Performance – Instrumental Soloist Or Duo, Other Than With Orchestral Accompaniment).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Classical Performance – Instrumental Soloist Or Duo (Other Than With Orchestral Accompaniment) 1961 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-classical-performance-instrumental-soloist-or-duo-other-than-with-orchestral-accompaniment/1961/"
+            },
+            {
+              "titulo": "Laurindo Almeida: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/laurindo-almeida/1627/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1962,
+          "genero": "M",
+          "prova": "Melhor Composição Clássica Contemporânea",
+          "campeao": "Laurindo Almeida",
+          "local": "Chicago, Los Angeles e Nova York, Estados Unidos",
+          "detalhe": "4ª cerimônia. Pela peça Discantus, de sua autoria (em inglês, Best Contemporary Classical Composition).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Contemporary Classical Composition 1962 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-contemporary-classical-composition/1962/"
+            },
+            {
+              "titulo": "Laurindo Almeida: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/laurindo-almeida/1627/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1962,
+          "genero": "M",
+          "prova": "Melhor Interpretação Clássica Instrumental Solo ou em Duo (sem orquestra)",
+          "campeao": "Laurindo Almeida",
+          "local": "Chicago, Los Angeles e Nova York, Estados Unidos",
+          "detalhe": "4ª cerimônia. Pelo álbum Reverie for Spanish Guitar (em inglês, Best Classical Performance – Instrumental Soloist Or Duo, Without Orchestra).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Classical Performance – Instrumental Soloist Or Duo (Without Orchestra) 1962 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-classical-performance-instrumental-soloist-or-duo-without-orchestra/1962/"
+            },
+            {
+              "titulo": "Laurindo Almeida: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/laurindo-almeida/1627/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1965,
+          "genero": "M",
+          "prova": "Álbum do Ano",
+          "campeao": "João Gilberto",
+          "local": "Beverly Hills, Estados Unidos",
+          "detalhe": "7ª cerimônia. O disco Getz/Gilberto é creditado em conjunto a Stan Getz, saxofonista americano, e João Gilberto, e o Grammy.com lista os dois como vencedores. Tom Jobim, que tocou piano e assinou a maioria das canções, não aparece nos créditos do prêmio. Foi o primeiro álbum de fora dos Estados Unidos a vencer Álbum do Ano (Album of the Year).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Album Of The Year 1965 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/album-of-the-year/1965/"
+            },
+            {
+              "titulo": "Getz/Gilberto – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Getz/Gilberto"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1965,
+          "genero": "F",
+          "prova": "Gravação do Ano",
+          "campeao": "Astrud Gilberto",
+          "local": "Beverly Hills, Estados Unidos",
+          "detalhe": "7ª cerimônia. Por “The Girl From Ipanema”, versão de “Garota de Ipanema” do disco Getz/Gilberto, creditada a Stan Getz e Astrud Gilberto (em inglês, Record of the Year). Astrud não tinha carreira profissional de cantora antes do disco.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Record Of The Year 1965 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/record-of-the-year/1965/"
+            },
+            {
+              "titulo": "Getz/Gilberto – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Getz/Gilberto"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1965,
+          "genero": "M",
+          "prova": "Melhor Interpretação de Jazz Instrumental com Grupo Grande",
+          "campeao": "Laurindo Almeida",
+          "local": "Beverly Hills, Estados Unidos",
+          "detalhe": "7ª cerimônia. Pelo álbum Guitar From Ipanema (em inglês, Best Instrumental Jazz Performance, Large Group Or Soloist With Large Group). Quinto e último Grammy de Almeida.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Instrumental Jazz Performance, Large Group Or Soloist With Large Group 1965 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-instrumental-jazz-performance-large-group-or-soloist-with-large-group/1965/"
+            },
+            {
+              "titulo": "Laurindo Almeida: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/laurindo-almeida/1627/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1974,
+          "genero": "M",
+          "prova": "Melhor Interpretação Pop Instrumental",
+          "campeao": "Eumir Deodato",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "16ª cerimônia. Pela versão de “Also Sprach Zarathustra (2001)”, de Richard Strauss (em inglês, Best Pop Instrumental Performance).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Pop Instrumental Performance 1974 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-pop-instrumental-performance/1974/"
+            },
+            {
+              "titulo": "Eumir Deodato: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/eumir-deodato/1973/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1989,
+          "genero": "M",
+          "prova": "Melhor Interpretação de Pop Latino",
+          "campeao": "Roberto Carlos",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "31ª cerimônia. Pelo álbum Roberto Carlos, de 1988 (em inglês, Best Latin Pop Performance).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Latin Pop Performance 1989 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-latin-pop-performance/1989/"
+            },
+            {
+              "titulo": "Roberto Carlos: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/roberto-carlos/1398/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1990,
+          "genero": "M",
+          "prova": "Melhor Interpretação de Jazz Fusion",
+          "campeao": "Armando Marçal",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "32ª cerimônia. Pelo álbum Letter From Home, do Pat Metheny Group (em inglês, Best Jazz Fusion Performance). Percussionista brasileiro do grupo, Marçal está entre os músicos que o Grammy.com credita como vencedores.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Jazz Fusion Performance 1990 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-jazz-fusion-performance/1990/"
+            },
+            {
+              "titulo": "Armando Marcal: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/armando-marcal/4349/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1993,
+          "genero": "M",
+          "prova": "Melhor Álbum de World Music",
+          "campeao": "Sérgio Mendes",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "35ª cerimônia. Pelo álbum Brasileiro (em inglês, Best World Music Album).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best World Music Album 1993 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-world-music-album/1993/"
+            },
+            {
+              "titulo": "Sergio Mendes: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/sergio-mendes/5010/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1994,
+          "genero": "M",
+          "prova": "Melhor Interpretação de Jazz Contemporâneo (instrumental)",
+          "campeao": "Armando Marçal",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "36ª cerimônia. Pelo álbum The Road To You, do Pat Metheny Group, gravado ao vivo (em inglês, Best Contemporary Jazz Performance, Instrumental). Segundo Grammy de Marçal com o grupo.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Contemporary Jazz Performance (Instrumental) 1994 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-contemporary-jazz-performance-instrumental/1994/"
+            },
+            {
+              "titulo": "Armando Marcal: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/armando-marcal/4349/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Melhor Interpretação de Jazz Latino",
+          "campeao": "Tom Jobim e Paulo Jobim",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "38ª cerimônia. Pelo álbum Antonio Brasileiro, lançado em dezembro de 1994, dias depois da morte de Tom Jobim: prêmio póstumo (em inglês, Best Latin Jazz Performance). O Grammy.com credita o prêmio a Jobim e lista também o filho Paulo Jobim.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Latin Jazz Performance 1996 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-latin-jazz-performance/1996/"
+            },
+            {
+              "titulo": "Antonio Carlos Jobim: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/antonio-carlos-jobim/16894/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Melhor Álbum de World Music",
+          "campeao": "Milton Nascimento",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "40ª cerimônia. Pelo álbum Nascimento (em inglês, Best World Music Album).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best World Music Album 1998 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-world-music-album/1998/"
+            },
+            {
+              "titulo": "Milton Nascimento: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/milton-nascimento/4781/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Melhor Álbum de World Music",
+          "campeao": "Gilberto Gil",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "41ª cerimônia. Pelo álbum Quanta Live (em inglês, Best World Music Album).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best World Music Album 1999 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-world-music-album/1999/"
+            },
+            {
+              "titulo": "Gilberto Gil: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/gilberto-gil/2879/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Melhor Álbum de World Music",
+          "campeao": "Caetano Veloso",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "42ª cerimônia. Pelo álbum Livro (em inglês, Best World Music Album).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best World Music Album 2000 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-world-music-album/2000/"
+            },
+            {
+              "titulo": "Caetano Veloso: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/caetano-veloso/12725/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Melhor Álbum de World Music",
+          "campeao": "João Gilberto",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "43ª cerimônia. Pelo álbum João Voz e Violão (em inglês, Best World Music Album). Caetano Veloso, produtor do disco, e Moogie Canazio, produtor e engenheiro de som, também receberam o prêmio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best World Music Album 2001 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-world-music-album/2001/"
+            },
+            {
+              "titulo": "João Gilberto: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/joao-gilberto/2861/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Melhor Interpretação de Solista Instrumental com Orquestra",
+          "campeao": "Alex Klein",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "44ª cerimônia. Pelo álbum Strauss Wind Concertos – Horn Concerto; Oboe Concerto, com a Orquestra Sinfônica de Chicago (em inglês, Best Instrumental Soloist(s) Performance, with Orchestra). Oboísta gaúcho de Porto Alegre, Klein era o primeiro oboé da orquestra; dividiu o prêmio com o regente Daniel Barenboim e os solistas Dale Clevenger, Larry Combs e David McGill.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Instrumental Soloist(s) Performance (with Orchestra) 2002 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-instrumental-soloists-performance-with-orchestra/2002/"
+            },
+            {
+              "titulo": "Alex Klein: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/alex-klein/3791/"
+            },
+            {
+              "titulo": "Alex Klein – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alex_Klein"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Melhor Álbum de World Music Contemporânea",
+          "campeao": "Gilberto Gil",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "48ª cerimônia. Pelo álbum Eletracústico (em inglês, Best Contemporary World Music Album). O Grammy.com lista também o produtor Liminha e Vitor Farias nos créditos do prêmio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Contemporary World Music Album 2006 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-contemporary-world-music-album/2006/"
+            },
+            {
+              "titulo": "Gilberto Gil: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/gilberto-gil/2879/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Melhor Arranjo Instrumental para Acompanhamento Vocal",
+          "campeao": "Heitor Pereira",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "48ª cerimônia. Pelo arranjo de “What Are You Doing The Rest Of Your Life?”, gravada por Chris Botti e Sting (em inglês, Best Instrumental Arrangement Accompanying Vocalist(s)). Prêmio dividido com os arranjadores americanos Billy Childs e Gil Goldstein.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Instrumental Arrangement Accompanying Vocalist(s) 2006 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-instrumental-arrangement-accompanying-vocalists/2006/"
+            },
+            {
+              "titulo": "Heitor Pereira: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/heitor-pereira/15772/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Álbum do Ano",
+          "campeao": "Luciana Souza",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "50ª cerimônia. Pelo álbum River: The Joni Letters, de Herbie Hancock (em inglês, Album of the Year). A cantora paulistana é creditada como artista convidada, ao lado de Leonard Cohen, Norah Jones, Joni Mitchell, Corinne Bailey Rae e Tina Turner.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Album Of The Year 2008 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/album-of-the-year/2008/"
+            },
+            {
+              "titulo": "Luciana Souza: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/luciana-souza/10113/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Melhor Álbum de Jazz Contemporâneo",
+          "campeao": "Ruriá Duprat e Eduardo Santos",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "51ª cerimônia. Pelo álbum Randy in Brasil, do trompetista americano Randy Brecker, gravado em São Paulo (em inglês, Best Contemporary Jazz Album). Duprat foi o produtor e Santos, o engenheiro de som.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Contemporary Jazz Album 2009 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-contemporary-jazz-album/2009/"
+            },
+            {
+              "titulo": "Ruriá Duprat: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/ruria-duprat/3011/"
+            },
+            {
+              "titulo": "Eduardo Santos: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/eduardo-santos/6260/"
+            }
+          ],
+          "nota": "A lista de brasileiros premiados da Wikipedia em inglês dá esse disco como só indicado; o Grammy.com registra a vitória."
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Melhor Álbum de Jazz Latino",
+          "campeao": "Trio Corrente",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "56ª cerimônia. Pelo álbum Song for Maura, gravado com o clarinetista cubano Paquito D'Rivera (em inglês, Best Latin Jazz Album). O trio é formado por Fábio Torres (piano), Paulo Paulelli (baixo) e Edu Ribeiro (bateria).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Latin Jazz Album 2014 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-latin-jazz-album/2014/"
+            },
+            {
+              "titulo": "Trio Corrente: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/trio-corrente/18250/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Melhor Álbum de Jazz Latino",
+          "campeao": "Eliane Elias",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "58ª cerimônia. Pelo álbum Made in Brazil (em inglês, Best Latin Jazz Album). Pianista e cantora paulistana.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Latin Jazz Album 2016 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-latin-jazz-album/2016/"
+            },
+            {
+              "titulo": "Eliane Elias: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/eliane-elias/2296/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Melhor Interpretação de Metal",
+          "campeao": "Kiko Loureiro",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "59ª cerimônia. Pela faixa “Dystopia”, do Megadeth (em inglês, Best Metal Performance). Ex-guitarrista do Angra, Loureiro tocou no Megadeth de 2015 a 2023 e está entre os integrantes creditados pelo Grammy.com.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Metal Performance 2017 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-metal-performance/2017/"
+            },
+            {
+              "titulo": "Kiko Loureiro: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/kiko-loureiro/19850/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Melhor Álbum de Pop Latino",
+          "campeao": "Moogie Canazio",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "61ª cerimônia. Pelo álbum Sincera, da cantora argentina Claudia Brant, do qual foi produtor e engenheiro de som (em inglês, Best Latin Pop Album).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Latin Pop Album 2019 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-latin-pop-album/2019/"
+            },
+            {
+              "titulo": "Antonio \"Moogie\" Canazio: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/antonio-moogie-canazio/248265/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Melhor Álbum de Jazz Latino",
+          "campeao": "Eliane Elias",
+          "local": "Las Vegas, Estados Unidos",
+          "detalhe": "64ª cerimônia, transferida de Los Angeles para Las Vegas por causa da pandemia. Pelo álbum Mirror Mirror, gravado com Chick Corea e Chucho Valdés (em inglês, Best Latin Jazz Album).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Latin Jazz Album 2022 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-latin-jazz-album/2022/"
+            },
+            {
+              "titulo": "64th Annual Grammy Awards – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/64th_Annual_Grammy_Awards"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Melhor Álbum de Pop Latino",
+          "campeao": "Boca Livre",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "65ª cerimônia. Pelo álbum Pasieros, gravado com o panamenho Rubén Blades (em inglês, Best Latin Pop Album). O grupo é formado por Zé Renato, Maurício Maestro, Lourenço Baeta e David Tygel; Maestro também é creditado como produtor.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Latin Pop Album 2023 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-latin-pop-album/2023/"
+            },
+            {
+              "titulo": "Boca Livre: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/boca-livre/52262/"
+            }
+          ],
+          "nota": "A lista de brasileiros premiados da Wikipedia em inglês não traz esse prêmio."
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Álbum do Ano",
+          "campeao": "Matheus Braz, Daniel Pampuri e Henrique Andrade",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "67ª cerimônia. Pelo álbum Cowboy Carter, de Beyoncé (em inglês, Album of the Year). Os três brasileiros trabalharam como engenheiros de gravação e mixagem e estão entre os creditados pelo Grammy.com; Henrique Andrade é de Manaus.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Album Of The Year 2025 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/album-of-the-year/2025/"
+            },
+            {
+              "titulo": "Matheus Braz: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/matheus-braz/52426/"
+            },
+            {
+              "titulo": "Dani Pampuri: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/dani-pampuri/58077/"
+            },
+            {
+              "titulo": "Henrique Andrade: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/henrique-andrade/61614/"
+            },
+            {
+              "titulo": "Cowboy Carter: Quem são os brasileiros envolvidos no álbum de Beyoncé? - Rolling Stone Brasil",
+              "url": "https://rollingstone.com.br/noticia/cowboy-carter-quem-sao-os-brasileiros-envolvidos-no-album-de-beyonce/"
+            },
+            {
+              "titulo": "Amazonense recebe troféu Grammy por álbum de Beyoncé após 1 ano",
+              "url": "https://portalamazonia.com/cultura/amazonense-grammy-beyonce/"
+            }
+          ],
+          "nota": "O Grammy.com grafa “Dani Pampuri”; a imprensa brasileira usa Daniel Pampuri."
+        },
+        {
+          "ano": 2026,
+          "genero": "X",
+          "prova": "Melhor Álbum de Música Global",
+          "campeao": "Caetano Veloso e Maria Bethânia",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "68ª cerimônia. Pelo álbum Caetano e Bethânia Ao Vivo, registro da turnê dos irmãos (em inglês, Best Global Music Album). O produtor Lucas Nunes também recebeu o prêmio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best Global Music Album 2026 Winners & Nominees",
+              "url": "https://www.grammy.com/awards/categories/best-global-music-album/2026/"
+            },
+            {
+              "titulo": "Maria Bethânia: Grammy Awards and Nominations",
+              "url": "https://www.grammy.com/artists/maria-bethania/61127/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "grammy-latino",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "musica",
+      "esporte": "Grammy Latino",
+      "competicao": "Latin Recording Academy (Latin Grammy Awards)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🎶",
+      "porque": "Criado em 2000 pela Academia Latina da Gravação, o Grammy Latino premia a música gravada em espanhol e em português. Contam só as quatro categorias do campo geral, abertas a todos os gêneros e países: Álbum do Ano, Gravação do Ano, Canção do Ano e Artista Revelação.",
+      "nota": "Até a 27ª cerimônia, em 12 de novembro de 2026, em Las Vegas. Nenhuma música brasileira venceu Canção do Ano. Os prêmios brasileiros nas categorias de gênero, entre elas as de língua portuguesa, estão na lista de fora.",
+      "fontes": [
+        {
+          "titulo": "Archives: Award Ceremonies - Latin Grammys",
+          "url": "https://www.latingrammy.com/en/awards/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Artista Revelação",
+          "campeao": "Maria Rita",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "5ª cerimônia. Primeira vitória brasileira no campo geral do Grammy Latino (em inglês, Best New Artist).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Best New Artist 2004 Winners & Nominees",
+              "url": "https://www.latingrammy.com/en/awards/categories/best-new-artist/2004/"
+            },
+            {
+              "titulo": "Latin Grammy Award for Best New Artist – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Latin_Grammy_Award_for_Best_New_Artist"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Álbum do Ano",
+          "campeao": "Ivan Lins",
+          "local": "Los Angeles, Estados Unidos",
+          "detalhe": "6ª cerimônia. Pelo álbum Cantando Histórias, único em português a vencer Álbum do Ano no Grammy Latino até 2026 (em inglês, Album of the Year). Moogie Canazio (produtor, engenheiro de som e masterização) e Luiz Tornaghi (masterização) também receberam o prêmio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Album Of The Year 2005 Winners & Nominees",
+              "url": "https://www.latingrammy.com/en/awards/categories/album-of-the-year/2005/"
+            },
+            {
+              "titulo": "Latin Grammy Award for Album of the Year – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Latin_Grammy_Award_for_Album_of_the_Year"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Gravação do Ano",
+          "campeao": "Maria Rita",
+          "local": "Las Vegas, Estados Unidos",
+          "detalhe": "12ª cerimônia. Por “Latinoamérica”, do grupo porto-riquenho Calle 13, creditada também à colombiana Totó La Momposina, à peruana Susana Baca e a Maria Rita (em inglês, Record of the Year).",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Record Of The Year 2011 Winners & Nominees",
+              "url": "https://www.latingrammy.com/en/awards/categories/record-of-the-year/2011/"
+            },
+            {
+              "titulo": "Latin Grammy Award for Record of the Year – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Latin_Grammy_Award_for_Record_of_the_Year"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Gravação do Ano",
+          "campeao": "Caetano Veloso e Tom Veloso",
+          "local": "Las Vegas, Estados Unidos",
+          "detalhe": "22ª cerimônia. Por “Talvez”, de pai e filho (em inglês, Record of the Year). Também receberam o prêmio os produtores Mário Adnet e Cézar Mendes e os engenheiros Lucas Ariel, Lucas Nunes e Daniel Carvalho.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Record Of The Year 2021 Winners & Nominees",
+              "url": "https://www.latingrammy.com/en/awards/categories/record-of-the-year/2021/"
+            },
+            {
+              "titulo": "Latin Grammy Award for Record of the Year – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Latin_Grammy_Award_for_Record_of_the_Year"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "concursos-musica-classica",
+      "secao": "premios",
+      "categoria": "premios",
+      "familia": "musica",
+      "esporte": "Concursos internacionais de música clássica",
+      "competicao": "Chopin, Tchaikovsky, Rainha Elisabeth, Van Cliburn, Leeds, Busoni, ARD, Genebra, Clara Haskil e Fritz Kreisler",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🎹",
+      "porque": "Os grandes concursos internacionais são a principal porta de entrada para a carreira de solista na música clássica. Contam o primeiro prêmio ou a medalha de ouro dos concursos Chopin (Varsóvia), Tchaikovsky (Moscou), Rainha Elisabeth (Bruxelas), Van Cliburn (Fort Worth), Leeds e Busoni (Bolzano), e dos concursos de Munique (ARD), Genebra, Clara Haskil (Vevey) e Fritz Kreisler (Viena), entre os mais antigos e disputados do mundo.",
+      "nota": "Até dezembro de 2026. O Brasil nunca venceu o Chopin nem o Rainha Elisabeth. Primeiro prêmio dividido conta, com aviso no título; segundos lugares e outros concursos ficam fora.",
+      "titulos": [
+        {
+          "ano": 1953,
+          "genero": "M",
+          "prova": "Genebra – piano",
+          "campeao": "Jacques Klein",
+          "local": "Genebra, Suíça",
+          "detalhe": "Primeiro prêmio de piano do Concurso Internacional de Genebra, criado em 1939. Pianista cearense de Aracati.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Geneva International Music Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Geneva_International_Music_Competition"
+            },
+            {
+              "titulo": "Jacques Klein – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jacques_Klein"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1969,
+          "genero": "F",
+          "prova": "Van Cliburn – piano",
+          "campeao": "Cristina Ortiz",
+          "local": "Fort Worth, Estados Unidos",
+          "detalhe": "Medalha de ouro na 3ª edição do concurso. Pianista baiana, primeira mulher a vencer o Van Cliburn; mora em Londres.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Van Cliburn International Piano Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Van_Cliburn_International_Piano_Competition"
+            },
+            {
+              "titulo": "Cristina Ortiz – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cristina_Ortiz"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1972,
+          "genero": "M",
+          "prova": "Busoni – piano",
+          "campeao": "Arnaldo Cohen",
+          "local": "Bolzano, Itália",
+          "detalhe": "Primeiro prêmio do Concurso Ferruccio Busoni, que muitas vezes deixa o primeiro lugar vago.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ferruccio Busoni International Piano Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ferruccio_Busoni_International_Piano_Competition"
+            },
+            {
+              "titulo": "Arnaldo Cohen – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Arnaldo_Cohen"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1977,
+          "genero": "M",
+          "prova": "ARD (Munique) – violoncelo",
+          "campeao": "Antônio Meneses",
+          "local": "Munique, Alemanha Ocidental",
+          "detalhe": "Primeiro prêmio de violoncelo do Concurso Internacional de Música da ARD, das emissoras públicas alemãs. Violoncelista pernambucano do Recife.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "ARD International Music Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/ARD_International_Music_Competition"
+            },
+            {
+              "titulo": "Antônio Meneses – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ant%C3%B4nio_Meneses"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1982,
+          "genero": "M",
+          "prova": "Tchaikovsky – violoncelo",
+          "campeao": "Antônio Meneses",
+          "local": "Moscou, União Soviética",
+          "detalhe": "Medalha de ouro de violoncelo na 7ª edição do Concurso Internacional Tchaikovsky, sem divisão. Cinco anos antes, tinha vencido o concurso da ARD, em Munique.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "International Tchaikovsky Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition"
+            },
+            {
+              "titulo": "Antônio Meneses – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ant%C3%B4nio_Meneses"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1985,
+          "genero": "M",
+          "prova": "Busoni – piano",
+          "campeao": "José Carlos Cocarelli",
+          "local": "Bolzano, Itália",
+          "detalhe": "Primeiro prêmio do Concurso Ferruccio Busoni. Segundo brasileiro a vencer o concurso, depois de Arnaldo Cohen.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ferruccio Busoni International Piano Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Ferruccio_Busoni_International_Piano_Competition"
+            },
+            {
+              "titulo": "José Carlos Cocarelli – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Carlos_Cocarelli"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1985,
+          "genero": "M",
+          "prova": "Van Cliburn – piano",
+          "campeao": "José Feghali",
+          "local": "Fort Worth, Estados Unidos",
+          "detalhe": "Medalha de ouro na 7ª edição do concurso. Depois foi artista residente da Universidade Cristã do Texas, em Fort Worth; morreu em 2014.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Van Cliburn International Piano Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Van_Cliburn_International_Piano_Competition"
+            },
+            {
+              "titulo": "José Feghali – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Feghali"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1988,
+          "genero": "M",
+          "prova": "Genebra – oboé",
+          "campeao": "Alex Klein",
+          "local": "Genebra, Suíça",
+          "detalhe": "Primeiro prêmio de oboé do Concurso Internacional de Genebra. Oboísta gaúcho de Porto Alegre; em 2002 ganharia também um Grammy.",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "Geneva International Music Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Geneva_International_Music_Competition"
+            }
+          ],
+          "nota": "A vitória consta da lista de vencedores da Wikipedia e de biografias do músico, mas não foi achada no arquivo do site oficial do concurso."
+        },
+        {
+          "ano": 1993,
+          "genero": "M",
+          "prova": "Leeds – piano",
+          "campeao": "Ricardo Castro",
+          "local": "Leeds, Reino Unido",
+          "detalhe": "Primeiro prêmio do Concurso Internacional de Piano de Leeds. Pianista baiano de Vitória da Conquista, primeiro latino-americano a vencer o concurso.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ricardo Castro – The Leeds International Piano Competition",
+              "url": "https://www.leedspiano.com/competitor/ricardo-castro/"
+            },
+            {
+              "titulo": "Leeds International Piano Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Leeds_International_Piano_Competition"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Clara Haskil – piano",
+          "campeao": "Cristian Budu",
+          "local": "Vevey, Suíça",
+          "detalhe": "Prêmio Clara Haskil, dado a um único pianista por edição. Pianista paulistano.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Clara Haskil International Piano Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Clara_Haskil_International_Piano_Competition"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Fritz Kreisler – violino",
+          "campeao": "Guido Sant'Anna",
+          "local": "Viena, Áustria",
+          "detalhe": "Primeiro prêmio da 10ª edição do Concurso Internacional Fritz Kreisler, com final no Musikverein. Violinista paulistano, venceu aos 17 anos; primeiro sul-americano a ganhar o concurso.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "International Fritz Kreisler Competition – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/International_Fritz_Kreisler_Competition"
+            },
+            {
+              "titulo": "Guido Sant'Anna – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guido_Sant%27Anna"
+            },
+            {
+              "titulo": "17-year-old wins first prize at the Fritz Kreisler International Violin Competition",
+              "url": "https://thestrad.com/news/17-year-old-wins-first-prize-at-the-fritz-kreisler-international-violin-competition/15450.article"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Genebra – composição",
+          "campeao": "Caio de Azevedo",
+          "local": "Genebra, Suíça",
+          "detalhe": "Primeiro prêmio de composição do Concurso Internacional de Genebra, dividido (ex aequo) com Léo Albisetti. Compositor brasileiro radicado na Alemanha.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Recent laureates | Concours de Genève",
+              "url": "https://www.concoursgeneve.ch/laureate/caio_de_azevedo"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Grammy Latino: categorias de gênero",
+      "motivo": "Só contam as quatro categorias do campo geral. Nas demais, artistas brasileiros ganharam mais de 210 prêmios de 2000 a 2026, a maioria nas categorias de língua portuguesa (MPB, samba, sertanejo, rock, pop, raízes, canção em português e outras). Exemplos: Caetano Veloso (Livro, MPB, 2000), Zeca Pagodinho (samba, 2000), Os Paralamas do Sucesso (rock, 2000), Marília Mendonça (sertanejo), Liniker (três prêmios em 2025) e Anitta (2026). Brasileiros também venceram categorias de outros gêneros, como Hamilton de Holanda no jazz latino."
+    },
+    {
+      "nome": "Grammy Latino: Personalidade do Ano",
+      "motivo": "Homenagem dada pela academia, sem disputa: Gilberto Gil (2003), Caetano Veloso (2012) e Roberto Carlos (2015). Os prêmios pelo conjunto da obra também ficam fora."
+    },
+    {
+      "nome": "Grammy: prêmio pelo conjunto da obra de Tom Jobim (2012)",
+      "motivo": "O Lifetime Achievement Award é uma homenagem da Recording Academy, sem disputa entre indicados."
+    },
+    {
+      "nome": "Grammy 1965: jazz instrumental em pequeno grupo (Getz/Gilberto)",
+      "motivo": "O disco Getz/Gilberto também venceu Best Instrumental Jazz Performance, Small Group Or Soloist With Small Group, mas o Grammy.com credita esse prêmio só a Stan Getz."
+    },
+    {
+      "nome": "Walter Afanasieff (Grammy 1999 e 2000)",
+      "motivo": "Nasceu em São Paulo e ganhou dois Grammys como produtor (Gravação do Ano 1999, por “My Heart Will Go On”, e Produtor do Ano 2000), mas fez a carreira nos Estados Unidos e é americano."
+    },
+    {
+      "nome": "Naná Vasconcelos, Airto Moreira e Flora Purim",
+      "motivo": "Tocaram em discos premiados com o Grammy, como os do Pat Metheny Group em 1983 e 1984 (Naná) e Planet Drum, de Mickey Hart, em 1992 (Airto e Flora), mas o Grammy.com não os credita entre os vencedores; aparecem só com indicações."
+    },
+    {
+      "nome": "Indicações ao Grammy sem vitória",
+      "motivo": "Indicação não é título. Ivan Lins, Bebel Gilberto, Dori Caymmi, Egberto Gismonti, Seu Jorge, Antônio Meneses e Anitta, entre outros, foram indicados ao Grammy sem vencer."
+    },
+    {
+      "nome": "DJ Mag Top 100 DJs",
+      "motivo": "Ranking por voto popular, não um título. Nenhum brasileiro chegou ao primeiro lugar; o melhor resultado é o 3º lugar de Alok, em 2025 (4º em 2026)."
+    },
+    {
+      "nome": "MTV Video Music Awards e prêmios da Billboard",
+      "motivo": "Prêmios de popularidade da indústria, fora do critério. Anitta foi a primeira brasileira a vencer um VMA, em Melhor Clipe Latino, com “Envolver”, em 2022."
+    },
+    {
+      "nome": "Concurso Chopin: Arthur Moreira Lima (2º lugar, 1965)",
+      "motivo": "Só conta o primeiro prêmio. O pianista também ficou em 3º em Leeds (1969) e no Tchaikovsky (1970)."
+    },
+    {
+      "nome": "Concurso Vianna da Motta: Nelson Freire (1964)",
+      "motivo": "Nelson Freire dividiu o primeiro prêmio do concurso de Lisboa com o soviético Vladimir Krainev, mas o Vianna da Motta não está na lista de concursos que contam."
+    }
+  ]
+}

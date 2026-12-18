@@ -1,0 +1,3553 @@
+{
+  "modalidades": [
+    {
+      "id": "jp-atletismo",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Atletismo",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; o atletismo está nos Jogos Paralímpicos desde Roma 1960.",
+      "nota": "Ouros por edição: 1984: 6; 1988: 3; 1992: 3; 2000: 4; 2004: 5; 2008: 4; 2012: 7; 2016: 8; Tóquio 2020 (em 2021): 8; 2024: 10. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos. Os guias de atletas cegos só são citados quando aparecem na lista oficial de medalhistas (Tóquio 2020 e Paris 2024). As provas com classes juntas (Atenas 2004 e Londres 2012) foram decididas por pontos. Os Jogos para atletas com deficiência intelectual de Madri 1992 não entram (ver a lista de casos fora).",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        },
+        {
+          "titulo": "Results Archive - Stoke Mandeville New York 1984 - Medalstandings",
+          "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Seoul 1988 - Medalstandings",
+          "url": "https://www.paralympic.org/seoul-1988/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Barcelona 1992 - Medalstandings",
+          "url": "https://www.paralympic.org/barcelona-1992/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Atlanta 1996 - Medalstandings",
+          "url": "https://www.paralympic.org/atlanta-1996/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Sydney 2000 - Medalstandings",
+          "url": "https://www.paralympic.org/sydney-2000/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Athens 2004 - Medalstandings",
+          "url": "https://www.paralympic.org/athens-2004/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Beijing 2008 - Medalstandings",
+          "url": "https://www.paralympic.org/beijing-2008/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - London 2012 - Medalstandings",
+          "url": "https://www.paralympic.org/london-2012/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Rio 2016 - Medalstandings",
+          "url": "https://www.paralympic.org/rio-2016/results/medalstandings"
+        },
+        {
+          "titulo": "Results Archive - Tokyo 2020 - Medaltable",
+          "url": "https://www.paralympic.org/tokyo-2020/results/medaltable"
+        },
+        {
+          "titulo": "Results Archive - Paris 2024 Paralympic Games - Medalstandings",
+          "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1984,
+          "genero": "F",
+          "prova": "200 m classe C6",
+          "campeao": "Márcia Malsar",
+          "local": "Nova York, Estados Unidos",
+          "detalhe": "34,83 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Stoke Mandeville New York 1984 - Athletics",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics"
+            },
+            {
+              "titulo": "Stoke Mandeville New York 1984 – Athletics - Women's 200 m C6",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics/women-s-200-m-c6"
+            },
+            {
+              "titulo": "Brazil at the 1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "Brasil nos Jogos Paralímpicos",
+              "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+            }
+          ],
+          "nota": "Primeiro ouro do Brasil na história dos Jogos Paralímpicos. Em 1984 os Jogos foram divididos em duas sedes: atletas em cadeira de rodas com lesão medular competiram em Stoke Mandeville, no Reino Unido, e os demais (paralisados cerebrais, amputados, cegos e les autres), em Nova York, nos Estados Unidos. A classe C6 era de paralisados cerebrais, que competiram em Nova York."
+        },
+        {
+          "ano": 1984,
+          "genero": "F",
+          "prova": "Arremesso de peso classe 1A",
+          "campeao": "Miracema Ferraz",
+          "local": "Stoke Mandeville, Reino Unido",
+          "detalhe": "2,18 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Stoke Mandeville New York 1984 - Athletics",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics"
+            },
+            {
+              "titulo": "Stoke Mandeville New York 1984 – Athletics - Women's Shot Put 1A",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics/women-s-shot-put-1a"
+            },
+            {
+              "titulo": "Brazil at the 1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/1984_Summer_Paralympics"
+            }
+          ],
+          "nota": "Em 1984 os Jogos foram divididos em duas sedes: atletas em cadeira de rodas com lesão medular competiram em Stoke Mandeville, no Reino Unido, e os demais (paralisados cerebrais, amputados, cegos e les autres), em Nova York, nos Estados Unidos. As classes numéricas (1A a 6) eram as dos cadeirantes, disputadas em Stoke Mandeville."
+        },
+        {
+          "ano": 1984,
+          "genero": "F",
+          "prova": "Arremesso de peso classe 1C",
+          "campeao": "Amintas Piedade",
+          "local": "Stoke Mandeville, Reino Unido",
+          "detalhe": "3,59 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Stoke Mandeville New York 1984 - Athletics",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics"
+            },
+            {
+              "titulo": "Stoke Mandeville New York 1984 – Athletics - Women's Shot Put 1C",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics/women-s-shot-put-1c"
+            },
+            {
+              "titulo": "Brazil at the 1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/1984_Summer_Paralympics"
+            }
+          ],
+          "nota": "Em 1984 os Jogos foram divididos em duas sedes: atletas em cadeira de rodas com lesão medular competiram em Stoke Mandeville, no Reino Unido, e os demais (paralisados cerebrais, amputados, cegos e les autres), em Nova York, nos Estados Unidos. As classes numéricas (1A a 6) eram as dos cadeirantes, disputadas em Stoke Mandeville."
+        },
+        {
+          "ano": 1984,
+          "genero": "M",
+          "prova": "Arremesso de peso classe 1C",
+          "campeao": "Luiz Cláudio Pereira",
+          "local": "Stoke Mandeville, Reino Unido",
+          "detalhe": "7,88 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Stoke Mandeville New York 1984 - Athletics",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics"
+            },
+            {
+              "titulo": "Stoke Mandeville New York 1984 – Athletics - Men's Shot Put 1C",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics/men-s-shot-put-1c"
+            },
+            {
+              "titulo": "Brazil at the 1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/1984_Summer_Paralympics"
+            }
+          ],
+          "nota": "Em 1984 os Jogos foram divididos em duas sedes: atletas em cadeira de rodas com lesão medular competiram em Stoke Mandeville, no Reino Unido, e os demais (paralisados cerebrais, amputados, cegos e les autres), em Nova York, nos Estados Unidos. As classes numéricas (1A a 6) eram as dos cadeirantes, disputadas em Stoke Mandeville."
+        },
+        {
+          "ano": 1984,
+          "genero": "F",
+          "prova": "Lançamento de dardo classe 1C",
+          "campeao": "Amintas Piedade",
+          "local": "Stoke Mandeville, Reino Unido",
+          "detalhe": "7,12 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Stoke Mandeville New York 1984 - Athletics",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics"
+            },
+            {
+              "titulo": "Stoke Mandeville New York 1984 – Athletics - Women's Javelin 1C",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics/women-s-javelin-1c"
+            },
+            {
+              "titulo": "Brazil at the 1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/1984_Summer_Paralympics"
+            }
+          ],
+          "nota": "Em 1984 os Jogos foram divididos em duas sedes: atletas em cadeira de rodas com lesão medular competiram em Stoke Mandeville, no Reino Unido, e os demais (paralisados cerebrais, amputados, cegos e les autres), em Nova York, nos Estados Unidos. As classes numéricas (1A a 6) eram as dos cadeirantes, disputadas em Stoke Mandeville."
+        },
+        {
+          "ano": 1984,
+          "genero": "M",
+          "prova": "Lançamento de dardo classe 1C",
+          "campeao": "Luiz Cláudio Pereira",
+          "local": "Stoke Mandeville, Reino Unido",
+          "detalhe": "15,92 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Stoke Mandeville New York 1984 - Athletics",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics"
+            },
+            {
+              "titulo": "Stoke Mandeville New York 1984 – Athletics - Men's Javelin 1C",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/athletics/men-s-javelin-1c"
+            },
+            {
+              "titulo": "Brazil at the 1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/1984_Summer_Paralympics"
+            }
+          ],
+          "nota": "Em 1984 os Jogos foram divididos em duas sedes: atletas em cadeira de rodas com lesão medular competiram em Stoke Mandeville, no Reino Unido, e os demais (paralisados cerebrais, amputados, cegos e les autres), em Nova York, nos Estados Unidos. As classes numéricas (1A a 6) eram as dos cadeirantes, disputadas em Stoke Mandeville."
+        },
+        {
+          "ano": 1988,
+          "genero": "M",
+          "prova": "Arremesso de peso classe 1C",
+          "campeao": "Luiz Cláudio Pereira",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "8,61 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Seoul 1988 - Athletics",
+              "url": "https://www.paralympic.org/seoul-1988/results/athletics"
+            },
+            {
+              "titulo": "Seoul 1988 – Athletics - Men's Shot Put 1C",
+              "url": "https://www.paralympic.org/seoul-1988/results/athletics/men-s-shot-put-1c"
+            },
+            {
+              "titulo": "Brazil at the 1988 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1988_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1988,
+          "genero": "M",
+          "prova": "Lançamento de dardo classe 1C",
+          "campeao": "Luiz Cláudio Pereira",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "20,90 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Seoul 1988 - Athletics",
+              "url": "https://www.paralympic.org/seoul-1988/results/athletics"
+            },
+            {
+              "titulo": "Seoul 1988 – Athletics - Men's Javelin 1C",
+              "url": "https://www.paralympic.org/seoul-1988/results/athletics/men-s-javelin-1c"
+            },
+            {
+              "titulo": "Brazil at the 1988 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1988_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1988,
+          "genero": "M",
+          "prova": "Lançamento de disco classe 1C",
+          "campeao": "Luiz Cláudio Pereira",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "25,10 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Seoul 1988 - Athletics",
+              "url": "https://www.paralympic.org/seoul-1988/results/athletics"
+            },
+            {
+              "titulo": "Seoul 1988 – Athletics - Men's Discus Throw 1C",
+              "url": "https://www.paralympic.org/seoul-1988/results/athletics/men-s-discus-throw-1c"
+            },
+            {
+              "titulo": "Brazil at the 1988 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1988_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1992,
+          "genero": "F",
+          "prova": "100 m classe B2",
+          "campeao": "Ádria Santos",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Barcelona 1992 - Athletics",
+              "url": "https://www.paralympic.org/barcelona-1992/results/athletics"
+            },
+            {
+              "titulo": "Brazil at the 1992 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1992_Summer_Paralympics"
+            }
+          ],
+          "nota": "O arquivo de resultados do IPC confirma o ouro, mas não traz a marca da final."
+        },
+        {
+          "ano": 1992,
+          "genero": "M",
+          "prova": "Arremesso de peso classe THW4",
+          "campeao": "Luiz Cláudio Pereira",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Barcelona 1992 - Athletics",
+              "url": "https://www.paralympic.org/barcelona-1992/results/athletics"
+            },
+            {
+              "titulo": "Brazil at the 1992 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1992_Summer_Paralympics"
+            }
+          ],
+          "nota": "O arquivo de resultados do IPC confirma o ouro, mas não traz a marca da final."
+        },
+        {
+          "ano": 1992,
+          "genero": "F",
+          "prova": "Lançamento de disco classe THW7",
+          "campeao": "Suely Guimarães",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Barcelona 1992 - Athletics",
+              "url": "https://www.paralympic.org/barcelona-1992/results/athletics"
+            },
+            {
+              "titulo": "Brazil at the 1992 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1992_Summer_Paralympics"
+            }
+          ],
+          "nota": "O arquivo de resultados do IPC confirma o ouro, mas não traz a marca da final."
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "100 m T12",
+          "campeao": "Ádria Santos",
+          "local": "Sydney, Austrália",
+          "detalhe": "12,46 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Sydney 2000 - Athletics",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics"
+            },
+            {
+              "titulo": "Sydney 2000 – Athletics - Women's 100 m T12",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics/women-s-100-m-t12"
+            },
+            {
+              "titulo": "Brazil at the 2000 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2000_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Ádria Santos",
+          "local": "Sydney, Austrália",
+          "detalhe": "24,99 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Sydney 2000 - Athletics",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics"
+            },
+            {
+              "titulo": "Sydney 2000 – Athletics - Women's 200 m T11",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics/women-s-200-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2000 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2000_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Arremesso de peso F58",
+          "campeao": "Roseane Santos",
+          "local": "Sydney, Austrália",
+          "detalhe": "9,00 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Sydney 2000 - Athletics",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics"
+            },
+            {
+              "titulo": "Sydney 2000 – Athletics - Women's Shot Put F58",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics/women-s-shot-put-f58"
+            },
+            {
+              "titulo": "Brazil at the 2000 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2000_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Lançamento de disco F58",
+          "campeao": "Roseane Santos",
+          "local": "Sydney, Austrália",
+          "detalhe": "31,58 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Sydney 2000 - Athletics",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics"
+            },
+            {
+              "titulo": "Sydney 2000 – Athletics - Women's Discus Throw F58",
+              "url": "https://www.paralympic.org/sydney-2000/results/athletics/women-s-discus-throw-f58"
+            },
+            {
+              "titulo": "Brazil at the 2000 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2000_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Ádria Santos",
+          "local": "Atenas, Grécia",
+          "detalhe": "12,55 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Athletics",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics"
+            },
+            {
+              "titulo": "Athens 2004 – Athletics - Women's 100 m T11",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics/women-s-100-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "200 m T13",
+          "campeao": "André Andrade",
+          "local": "Atenas, Grécia",
+          "detalhe": "22,70 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Athletics",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics"
+            },
+            {
+              "titulo": "Athens 2004 – Athletics - Men's 200 m T13",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics/men-s-200-m-t13"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "200 m T46",
+          "campeao": "Antônio Delfino",
+          "local": "Atenas, Grécia",
+          "detalhe": "22,41 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Athletics",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics"
+            },
+            {
+              "titulo": "Athens 2004 – Athletics - Men's 200 m T46",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics/men-s-200-m-t46"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": "Na lista do IPC, aparece como Antonio Souza."
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "400 m T46",
+          "campeao": "Antônio Delfino",
+          "local": "Atenas, Grécia",
+          "detalhe": "48,46 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Athletics",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics"
+            },
+            {
+              "titulo": "Athens 2004 – Athletics - Men's 400 m T46",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics/men-s-400-m-t46"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": "Na lista do IPC, aparece como Antonio Souza."
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Lançamento de disco F56-58",
+          "campeao": "Suely Guimarães",
+          "local": "Atenas, Grécia",
+          "detalhe": "24,30 m (1.138 pontos)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Athletics",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics"
+            },
+            {
+              "titulo": "Athens 2004 – Athletics - Women's Discus Throw F56-58",
+              "url": "https://www.paralympic.org/athens-2004/results/athletics/women-s-discus-throw-f56-58"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": "Prova com as classes F56, F57 e F58 juntas, decidida por pontos conforme a classe de cada atleta."
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "100 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Pequim, China",
+          "detalhe": "11,03 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Athletics",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics"
+            },
+            {
+              "titulo": "Beijing 2008 – Athletics - Men's 100 m T11",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics/men-s-100-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "200 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Pequim, China",
+          "detalhe": "22,48 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Athletics",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics"
+            },
+            {
+              "titulo": "Beijing 2008 – Athletics - Men's 200 m T11",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics/men-s-200-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Pequim, China",
+          "detalhe": "25,14 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Athletics",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics"
+            },
+            {
+              "titulo": "Beijing 2008 – Athletics - Women's 200 m T11",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics/women-s-200-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "400 m T11",
+          "campeao": "Lucas Prado",
+          "local": "Pequim, China",
+          "detalhe": "50,27 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Athletics",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics"
+            },
+            {
+              "titulo": "Beijing 2008 – Athletics - Men's 400 m T11",
+              "url": "https://www.paralympic.org/beijing-2008/results/athletics/men-s-400-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Londres, Reino Unido",
+          "detalhe": "12,01 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Athletics",
+              "url": "https://www.paralympic.org/london-2012/results/athletics"
+            },
+            {
+              "titulo": "London 2012 – Athletics - Women's 100 m T11",
+              "url": "https://www.paralympic.org/london-2012/results/athletics/women-s-100-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "200 m T11",
+          "campeao": "Felipe Gomes",
+          "local": "Londres, Reino Unido",
+          "detalhe": "22,97 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Athletics",
+              "url": "https://www.paralympic.org/london-2012/results/athletics"
+            },
+            {
+              "titulo": "London 2012 – Athletics - Men's 200 m T11",
+              "url": "https://www.paralympic.org/london-2012/results/athletics/men-s-200-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Terezinha Guilhermina",
+          "local": "Londres, Reino Unido",
+          "detalhe": "24,82 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Athletics",
+              "url": "https://www.paralympic.org/london-2012/results/athletics"
+            },
+            {
+              "titulo": "London 2012 – Athletics - Women's 200 m T11",
+              "url": "https://www.paralympic.org/london-2012/results/athletics/women-s-200-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "200 m T44",
+          "campeao": "Alan Fonteles",
+          "local": "Londres, Reino Unido",
+          "detalhe": "21,45 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Athletics",
+              "url": "https://www.paralympic.org/london-2012/results/athletics"
+            },
+            {
+              "titulo": "London 2012 – Athletics - Men's 200 m T44",
+              "url": "https://www.paralympic.org/london-2012/results/athletics/men-s-200-m-t44"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": "Oscar Pistorius (África do Sul) foi prata, com 21,52 s."
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "200 m T46",
+          "campeao": "Yohansson Nascimento",
+          "local": "Londres, Reino Unido",
+          "detalhe": "22,05 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Athletics",
+              "url": "https://www.paralympic.org/london-2012/results/athletics"
+            },
+            {
+              "titulo": "London 2012 – Athletics - Men's 200 m T46",
+              "url": "https://www.paralympic.org/london-2012/results/athletics/men-s-200-m-t46"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Lançamento de dardo F37/38",
+          "campeao": "Shirlene Coelho",
+          "local": "Londres, Reino Unido",
+          "detalhe": "37,86 m (1.015 pontos)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Athletics",
+              "url": "https://www.paralympic.org/london-2012/results/athletics"
+            },
+            {
+              "titulo": "London 2012 – Athletics - Women's Javelin F37/38",
+              "url": "https://www.paralympic.org/london-2012/results/athletics/women-s-javelin-f3738"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": "Prova com as classes F37 e F38 juntas, decidida por pontos conforme a classe de cada atleta."
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Maratona T46",
+          "campeao": "Tito Sena",
+          "local": "Londres, Reino Unido",
+          "detalhe": "2:30:40",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Athletics",
+              "url": "https://www.paralympic.org/london-2012/results/athletics"
+            },
+            {
+              "titulo": "London 2012 – Athletics - Men's Marathon T46",
+              "url": "https://www.paralympic.org/london-2012/results/athletics/men-s-marathon-t46"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "10,57 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Men's 100 m T47",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/men-s-100-m-t47"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "400 m T20",
+          "campeao": "Daniel Martins",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "47,22 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Men's 400 m T20",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/men-s-400-m-t20"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Lançamento de dardo F37",
+          "campeao": "Shirlene Coelho",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "37,57 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Women's Javelin F37",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/women-s-javelin-f37"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Lançamento de disco F11",
+          "campeao": "Alessandro Silva",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "43,06 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Men's Discus F11",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/men-s-discus-f11"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Lançamento de disco F56",
+          "campeao": "Claudiney Batista",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "45,33 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Men's Discus Throw F56",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/men-s-discus-throw-f56"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Revezamento 4x100 m T11-13",
+          "campeao": "Felipe Gomes, Daniel Silva, Diogo Ualisson Jerônimo da Silva e Gustavo Henrique Araújo",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "42,37 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Men's 4x100 m T11-13",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/men-s-4x100-m-t11-13"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Salto em distância T11",
+          "campeao": "Ricardo Costa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "6,52 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Men's Long Jump T11",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/men-s-long-jump-t11"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Salto em distância T11",
+          "campeao": "Silvânia Costa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "4,98 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Athletics",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics"
+            },
+            {
+              "titulo": "Rio 2016 – Athletics - Women's Long Jump T11",
+              "url": "https://www.paralympic.org/rio-2016/results/athletics/women-s-long-jump-t11"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Yeltsin Jacques",
+          "local": "Tóquio, Japão",
+          "detalhe": "3:57,60 (guia: Carlos Antônio dos Santos)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Men's 1500 m T11",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/men-s-1500-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Tóquio, Japão",
+          "detalhe": "10,53 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Men's 100 m T47",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/men-s-100-m-t47"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "5.000 m T11",
+          "campeao": "Yeltsin Jacques",
+          "local": "Tóquio, Japão",
+          "detalhe": "15:13,62",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Men's 5000 m T11",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/men-s-5000-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Arremesso de peso F55",
+          "campeao": "Wallace Santos",
+          "local": "Tóquio, Japão",
+          "detalhe": "12,63 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Men's Shot Put F55",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/men-s-shot-put-f55"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Lançamento de disco F11",
+          "campeao": "Alessandro Silva",
+          "local": "Tóquio, Japão",
+          "detalhe": "43,16 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Men's Discus Throw F11",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/men-s-discus-throw-f11"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Lançamento de disco F53",
+          "campeao": "Beth Gomes (Elizabeth Gomes)",
+          "local": "Tóquio, Japão",
+          "detalhe": "17,62 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Women's Discus Throw F53",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/women-s-discus-throw-f53"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Lançamento de disco F56",
+          "campeao": "Claudiney Batista",
+          "local": "Tóquio, Japão",
+          "detalhe": "45,59 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Men's Discus Throw F56",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/men-s-discus-throw-f56"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Salto em distância T11",
+          "campeao": "Silvânia Costa",
+          "local": "Tóquio, Japão",
+          "detalhe": "5,00 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Athletics",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics"
+            },
+            {
+              "titulo": "Tokyo 2020 – Athletics - Women's Long Jump T11",
+              "url": "https://www.paralympic.org/tokyo-2020/results/athletics/women-s-long-jump-t11"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "1.500 m T11",
+          "campeao": "Yeltsin Jacques",
+          "local": "Paris, França",
+          "detalhe": "3:55,82 (guia: Guilherme Santos)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Men's 1500 m T11",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/men-s-1500-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "100 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Paris, França",
+          "detalhe": "11,83 s (guia: Gabriel Aparecido dos Santos Garcia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Women's 100 m T11",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/women-s-100-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "100 m T37",
+          "campeao": "Ricardo Mendonça",
+          "local": "Paris, França",
+          "detalhe": "11,07 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Men's 100 m T37",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/men-s-100-m-t37"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "100 m T47",
+          "campeao": "Petrúcio Ferreira",
+          "local": "Paris, França",
+          "detalhe": "10,68 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Men's 100 m T47",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/men-s-100-m-t47"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "200 m T11",
+          "campeao": "Jerusa Geber",
+          "local": "Paris, França",
+          "detalhe": "24,51 s (guia: Gabriel Aparecido dos Santos Garcia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Women's 200 m T11",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/women-s-200-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "400 m T13",
+          "campeao": "Rayane Soares",
+          "local": "Paris, França",
+          "detalhe": "53,55 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Women's 400 m T13",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/women-s-400-m-t13"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "400 m T47",
+          "campeao": "Fernanda Yara",
+          "local": "Paris, França",
+          "detalhe": "56,74 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Women's 400 m T47",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/women-s-400-m-t47"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": "Na lista do IPC, aparece como Fernanda Silva."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "5.000 m T11",
+          "campeao": "Júlio César Agripino",
+          "local": "Paris, França",
+          "detalhe": "14:48,85",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Men's 5000 m T11",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/men-s-5000-m-t11"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Lançamento de disco F53",
+          "campeao": "Beth Gomes (Elizabeth Gomes)",
+          "local": "Paris, França",
+          "detalhe": "17,37 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Women's Discus Throw F53",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/women-s-discus-throw-f53"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Lançamento de disco F56",
+          "campeao": "Claudiney Batista",
+          "local": "Paris, França",
+          "detalhe": "46,86 m",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 - Athletics",
+              "url": "https://www.paralympic.org/paris-2024/results/athletics"
+            },
+            {
+              "titulo": "Paris 2024 – Athletics - Men's Discus Throw F56",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/men-s-discus-throw-f56"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jp-natacao",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Natação",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; a natação está nos Jogos Paralímpicos desde Roma 1960.",
+      "nota": "Ouros por edição: 1984: 1; 1988: 1; 1996: 1; 2000: 1; 2004: 7; 2008: 8; 2012: 9; 2016: 4; Tóquio 2020 (em 2021): 8; 2024: 7. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos. Em 1984 e 1988 as classes ainda eram separadas por tipo de deficiência: as só com números (como a 6) eram as de nadadores em cadeira de rodas, ao lado das classes A (amputados), B (cegos), C (paralisados cerebrais) e L (les autres).",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1984,
+          "genero": "F",
+          "prova": "200 m medley (4 × 50 m) classe 6",
+          "campeao": "Maria Jussara Matos",
+          "local": "Stoke Mandeville, Reino Unido",
+          "detalhe": "4min15s68",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Stoke Mandeville New York 1984 - Swimming",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/swimming"
+            },
+            {
+              "titulo": "Stoke Mandeville New York 1984 – Swimming - Women's 4x50 m Individual Medley 6",
+              "url": "https://www.paralympic.org/stoke-mandeville-new-york-1984/results/swimming/women-s-4x50-m-individual-medley-6"
+            },
+            {
+              "titulo": "Brazil at the 1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1984_Summer_Paralympics"
+            },
+            {
+              "titulo": "1984 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/1984_Summer_Paralympics"
+            }
+          ],
+          "nota": "Em 1984 os Jogos foram divididos em duas sedes: atletas em cadeira de rodas com lesão medular competiram em Stoke Mandeville, no Reino Unido, e os demais (paralisados cerebrais, amputados, cegos e les autres), em Nova York, nos Estados Unidos. As classes numéricas (1A a 6) eram as dos cadeirantes, disputadas em Stoke Mandeville."
+        },
+        {
+          "ano": 1988,
+          "genero": "F",
+          "prova": "100 m livre classe 6",
+          "campeao": "Graciana Moreira Alves",
+          "local": "Seul, Coreia do Sul",
+          "detalhe": "1min19s45",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Seoul 1988 - Swimming",
+              "url": "https://www.paralympic.org/seoul-1988/results/swimming"
+            },
+            {
+              "titulo": "Seoul 1988 – Swimming - Women's 100 m Freestyle 6",
+              "url": "https://www.paralympic.org/seoul-1988/results/swimming/women-s-100-m-freestyle-6"
+            },
+            {
+              "titulo": "Brazil at the 1988 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1988_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "50 m borboleta S7",
+          "campeao": "José Arnulfo Medeiros",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "33s78",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Atlanta 1996 - Swimming",
+              "url": "https://www.paralympic.org/atlanta-1996/results/swimming"
+            },
+            {
+              "titulo": "Atlanta 1996 – Swimming - Men's 50 m Butterfly S7",
+              "url": "https://www.paralympic.org/atlanta-1996/results/swimming/men-s-50-m-butterfly-s7"
+            },
+            {
+              "titulo": "Brazil at the 1996 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1996_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "50 m livre S11",
+          "campeao": "Fabiana Sugimori",
+          "local": "Sydney, Austrália",
+          "detalhe": "33s51",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Sydney 2000 - Swimming",
+              "url": "https://www.paralympic.org/sydney-2000/results/swimming"
+            },
+            {
+              "titulo": "Sydney 2000 – Swimming - Women's 50 m Freestyle S11",
+              "url": "https://www.paralympic.org/sydney-2000/results/swimming/women-s-50-m-freestyle-s11"
+            },
+            {
+              "titulo": "Brazil at the 2000 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2000_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "100 m livre S4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Atenas, Grécia",
+          "detalhe": "1min19s51",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Swimming",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming"
+            },
+            {
+              "titulo": "Athens 2004 – Swimming - Men's 100 m Freestyle S4",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming/men-s-100-m-freestyle-s4"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "150 m medley SM4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Atenas, Grécia",
+          "detalhe": "2min39s15",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Swimming",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming"
+            },
+            {
+              "titulo": "Athens 2004 – Swimming - Men's 150 m Individual Medley SM4",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming/men-s-150-m-individual-medley-sm4"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "200 m livre S4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Atenas, Grécia",
+          "detalhe": "2min55s75",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Swimming",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming"
+            },
+            {
+              "titulo": "Athens 2004 – Swimming - Men's 200 m Freestyle S4",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming/men-s-200-m-freestyle-s4"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "50 m borboleta S4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Atenas, Grécia",
+          "detalhe": "45s12",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Swimming",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming"
+            },
+            {
+              "titulo": "Athens 2004 – Swimming - Men's 50 m Butterfly S4",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming/men-s-50-m-butterfly-s4"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "50 m livre S11",
+          "campeao": "Fabiana Sugimori",
+          "local": "Atenas, Grécia",
+          "detalhe": "32s35",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Swimming",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming"
+            },
+            {
+              "titulo": "Athens 2004 – Swimming - Women's 50 m Freestyle S11",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming/women-s-50-m-freestyle-s11"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "50 m livre S4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Atenas, Grécia",
+          "detalhe": "35s41",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Swimming",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming"
+            },
+            {
+              "titulo": "Athens 2004 – Swimming - Men's 50 m Freestyle S4",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming/men-s-50-m-freestyle-s4"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Revezamento 4x50 m medley 20 pontos",
+          "campeao": "Francisco Avelino, Clodoaldo Silva, Adriano de Lima e Luís Silva",
+          "local": "Atenas, Grécia",
+          "detalhe": "2min37s46",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Swimming",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming"
+            },
+            {
+              "titulo": "Athens 2004 – Swimming - Men's 4x50 m Medley 20 pts",
+              "url": "https://www.paralympic.org/athens-2004/results/swimming/men-s-4x50-m-medley-20-pts"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "100 m borboleta S10",
+          "campeao": "André Brasil",
+          "local": "Pequim, China",
+          "detalhe": "56s47",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 100 m Butterfly S10",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-100-m-butterfly-s10"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "100 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Pequim, China",
+          "detalhe": "51s38",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 100 m Freestyle S10",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-100-m-freestyle-s10"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "100 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Pequim, China",
+          "detalhe": "1min11s05",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 100 m Freestyle S5",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-100-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "200 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Pequim, China",
+          "detalhe": "2min32s32",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 200 m Freestyle S5",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-200-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "200 m medley SM5",
+          "campeao": "Daniel Dias",
+          "local": "Pequim, China",
+          "detalhe": "2min52s60",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 200 m Individual Medley SM5",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-200-m-individual-medley-sm5"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "400 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Pequim, China",
+          "detalhe": "4min05s84",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 400 m Freestyle S10",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-400-m-freestyle-s10"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Daniel Dias",
+          "local": "Pequim, China",
+          "detalhe": "35s28",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 50 m Backstroke S5",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-50-m-backstroke-s5"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "50 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Pequim, China",
+          "detalhe": "23s61",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Swimming",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming"
+            },
+            {
+              "titulo": "Beijing 2008 – Swimming - Men's 50 m Freestyle S10",
+              "url": "https://www.paralympic.org/beijing-2008/results/swimming/men-s-50-m-freestyle-s10"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "100 m borboleta S10",
+          "campeao": "André Brasil",
+          "local": "Londres, Reino Unido",
+          "detalhe": "56s35",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 100 m Butterfly S10",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-100-m-butterfly-s10"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "100 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Londres, Reino Unido",
+          "detalhe": "51s07",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 100 m Freestyle S10",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-100-m-freestyle-s10"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "100 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Londres, Reino Unido",
+          "detalhe": "1min09s35",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 100 m Freestyle S5",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-100-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "100 m peito SB4",
+          "campeao": "Daniel Dias",
+          "local": "Londres, Reino Unido",
+          "detalhe": "1min32s27",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 100 m Breaststroke SB4",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-100-m-breaststroke-sb4"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "200 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Londres, Reino Unido",
+          "detalhe": "2min27s83",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 200 m Freestyle S5",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-200-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "50 m borboleta S5",
+          "campeao": "Daniel Dias",
+          "local": "Londres, Reino Unido",
+          "detalhe": "34s15",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 50 m Butterfly S5",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-50-m-butterfly-s5"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Daniel Dias",
+          "local": "Londres, Reino Unido",
+          "detalhe": "34s99",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 50 m Backstroke S5",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-50-m-backstroke-s5"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "50 m livre S10",
+          "campeao": "André Brasil",
+          "local": "Londres, Reino Unido",
+          "detalhe": "23s16",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 50 m Freestyle S10",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-50-m-freestyle-s10"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "50 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Londres, Reino Unido",
+          "detalhe": "32s05",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Swimming",
+              "url": "https://www.paralympic.org/london-2012/results/swimming"
+            },
+            {
+              "titulo": "London 2012 – Swimming - Men's 50 m Freestyle S5",
+              "url": "https://www.paralympic.org/london-2012/results/swimming/men-s-50-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "100 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "1min10s11",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Swimming",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming"
+            },
+            {
+              "titulo": "Rio 2016 – Swimming - Men's 100 m Freestyle S5",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming/men-s-100-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "200 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "2min27s88",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Swimming",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming"
+            },
+            {
+              "titulo": "Rio 2016 – Swimming - Men's 200 m Freestyle S5",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming/men-s-200-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "50 m costas S5",
+          "campeao": "Daniel Dias",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "35s40",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Swimming",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming"
+            },
+            {
+              "titulo": "Rio 2016 – Swimming - Men's 50 m Backstroke S5",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming/men-s-50-m-backstroke-s5"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "50 m livre S5",
+          "campeao": "Daniel Dias",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "32s78",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Swimming",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming"
+            },
+            {
+              "titulo": "Rio 2016 – Swimming - Men's 50 m Freestyle S5",
+              "url": "https://www.paralympic.org/rio-2016/results/swimming/men-s-50-m-freestyle-s5"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "100 m borboleta S14",
+          "campeao": "Gabriel Bandeira",
+          "local": "Tóquio, Japão",
+          "detalhe": "54s76",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Men's 100 m Butterfly S14",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/men-s-100-m-butterfly-s14"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "100 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Tóquio, Japão",
+          "detalhe": "59s01",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Women's 100 m Freestyle S12",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/women-s-100-m-freestyle-s12"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "100 m peito SB12",
+          "campeao": "Carol Santiago",
+          "local": "Tóquio, Japão",
+          "detalhe": "1min14s89",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Women's 100 m Breaststroke SB12",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/women-s-100-m-breaststroke-sb12"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "200 m livre S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Tóquio, Japão",
+          "detalhe": "4min06s52",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Men's 200 m Freestyle S2",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/men-s-200-m-freestyle-s2"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "400 m livre S6",
+          "campeao": "Talisson Glock",
+          "local": "Tóquio, Japão",
+          "detalhe": "4min54s42",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Men's 400 m Freestyle S6",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/men-s-400-m-freestyle-s6"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "50 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Tóquio, Japão",
+          "detalhe": "53s96",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Men's 50 m Backstroke S2",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/men-s-50-m-backstroke-s2"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "50 m livre S11",
+          "campeao": "Wendell Belarmino",
+          "local": "Tóquio, Japão",
+          "detalhe": "26s03",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Men's 50 m Freestyle S11",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/men-s-50-m-freestyle-s11"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "50 m livre S13",
+          "campeao": "Carol Santiago",
+          "local": "Tóquio, Japão",
+          "detalhe": "26s82",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Swimming",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming"
+            },
+            {
+              "titulo": "Tokyo 2020 – Swimming - Women's 50 m Freestyle S13",
+              "url": "https://www.paralympic.org/tokyo-2020/results/swimming/women-s-50-m-freestyle-s13"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "100 m costas S12",
+          "campeao": "Carol Santiago",
+          "local": "Paris, França",
+          "detalhe": "1min08s23",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Swimming",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Swimming - Women's 100 m Backstroke S12",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming/women-s-100-m-backstroke-s12"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "100 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Paris, França",
+          "detalhe": "1min53s67",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Swimming",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Swimming - Men's 100 m Backstroke S2",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming/men-s-100-m-backstroke-s2"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "100 m livre S12",
+          "campeao": "Carol Santiago",
+          "local": "Paris, França",
+          "detalhe": "59s30",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Swimming",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Swimming - Women's 100 m Freestyle S12",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming/women-s-100-m-freestyle-s12"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "200 m livre S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Paris, França",
+          "detalhe": "3min58s92",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Swimming",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Swimming - Men's 200 m Freestyle S2",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming/men-s-200-m-freestyle-s2"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "400 m livre S6",
+          "campeao": "Talisson Glock",
+          "local": "Paris, França",
+          "detalhe": "4min49s55",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Swimming",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Swimming - Men's 400 m Freestyle S6",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming/men-s-400-m-freestyle-s6"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "50 m costas S2",
+          "campeao": "Gabrielzinho (Gabriel Araújo)",
+          "local": "Paris, França",
+          "detalhe": "50s93",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Swimming",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Swimming - Men's 50 m Backstroke S2",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming/men-s-50-m-backstroke-s2"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "50 m livre S13",
+          "campeao": "Carol Santiago",
+          "local": "Paris, França",
+          "detalhe": "26s75",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Swimming",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Swimming - Women's 50 m Freestyle S13",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/swimming/women-s-50-m-freestyle-s13"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jp-judo",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Judô",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; o judô está nos Jogos Paralímpicos desde Seul 1988 no masculino e desde Atenas 2004 no feminino.",
+      "nota": "Ouros por edição: 1996: 1; 2000: 1; 2004: 1; 2008: 1; Tóquio 2020 (em 2021): 1; 2024: 4. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos. As classes J1 (cegos) e J2 (baixa visão) passaram a ter provas separadas em Paris 2024. Como as páginas de prova do IPC confundem \"até\" e \"acima de\" no endereço, os adversários da final vêm da lista de medalhistas (o prata é o finalista derrotado).",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Até 86 kg",
+          "campeao": "Antônio Tenório",
+          "local": "Atlanta, Estados Unidos",
+          "detalhe": "Final contra Francisco Boedo (Espanha)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Atlanta 1996 - Judo",
+              "url": "https://www.paralympic.org/atlanta-1996/results/judo"
+            },
+            {
+              "titulo": "Atlanta 1996 – Judo - Men's -86 kg",
+              "url": "https://www.paralympic.org/atlanta-1996/results/judo/men-s-86-kg"
+            },
+            {
+              "titulo": "Brazil at the 1996 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_1996_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Até 90 kg",
+          "campeao": "Antônio Tenório",
+          "local": "Sydney, Austrália",
+          "detalhe": "Final contra Brett Lewis (Estados Unidos)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Sydney 2000 - Judo",
+              "url": "https://www.paralympic.org/sydney-2000/results/judo"
+            },
+            {
+              "titulo": "Sydney 2000 – Judo - Men's -90 kg",
+              "url": "https://www.paralympic.org/sydney-2000/results/judo/men-s-90-kg"
+            },
+            {
+              "titulo": "Brazil at the 2000 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2000_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Até 100 kg",
+          "campeao": "Antônio Tenório",
+          "local": "Atenas, Grécia",
+          "detalhe": "Final contra Run Ming Men (China)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Judo",
+              "url": "https://www.paralympic.org/athens-2004/results/judo"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            },
+            {
+              "titulo": "Judo at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Judo_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Até 100 kg",
+          "campeao": "Antônio Tenório",
+          "local": "Pequim, China",
+          "detalhe": "Final contra Karim Sardarov (Azerbaijão)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Judo",
+              "url": "https://www.paralympic.org/beijing-2008/results/judo"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            },
+            {
+              "titulo": "Judo at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Judo_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Até 70 kg",
+          "campeao": "Alana Maldonado",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final contra Ina Kaldani (Geórgia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Judo",
+              "url": "https://www.paralympic.org/tokyo-2020/results/judo"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            },
+            {
+              "titulo": "Judo at the 2020 Summer Paralympics – Women's 70 kg",
+              "url": "https://en.wikipedia.org/wiki/Judo_at_the_2020_Summer_Paralympics_%E2%80%93_Women%27s_70_kg"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021. Na lista do IPC, aparece como Alana Martins."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Acima de 70 kg (J2)",
+          "campeao": "Rebeca Silva",
+          "local": "Paris, França",
+          "detalhe": "Final contra Sheyla Hernández (Cuba)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Judo",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/judo"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            },
+            {
+              "titulo": "Judo at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Judo_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Acima de 90 kg (J1)",
+          "campeao": "Wilians Araújo",
+          "local": "Paris, França",
+          "detalhe": "Final contra Ion Basoc (Moldávia)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Judo",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/judo"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            },
+            {
+              "titulo": "Judo at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Judo_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Até 70 kg (J2)",
+          "campeao": "Alana Maldonado",
+          "local": "Paris, França",
+          "detalhe": "Final contra Wang Yue (China)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Judo",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/judo"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            },
+            {
+              "titulo": "Judo at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Judo_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": "Na lista do IPC, aparece como Alana Martins."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Até 90 kg (J1)",
+          "campeao": "Arthur Cavalcante",
+          "local": "Paris, França",
+          "detalhe": "Final contra Daniel Powell (Grã-Bretanha)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Judo",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/judo"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            },
+            {
+              "titulo": "Judo at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Judo_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jp-bocha",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Bocha",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; a bocha está nos Jogos Paralímpicos desde Stoke Mandeville e Nova York 1984.",
+      "nota": "Ouros por edição: 2008: 2; 2012: 3; 2016: 1. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos. Até Tóquio 2020 todas as provas da bocha eram mistas, abertas a homens e mulheres; por isso os ouros de Dirceu Pinto, Eliseu dos Santos e Maciel Santos aparecem como categoria aberta.",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2008,
+          "genero": "M",
+          "aberta": true,
+          "prova": "BC4 individual",
+          "campeao": "Dirceu Pinto",
+          "local": "Pequim, China",
+          "detalhe": "Final: 3 × 1 contra Leung Yuk Wing (Hong Kong)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Boccia",
+              "url": "https://www.paralympic.org/beijing-2008/results/boccia"
+            },
+            {
+              "titulo": "Beijing 2008 – Boccia - Mixed Individual BC4",
+              "url": "https://www.paralympic.org/beijing-2008/results/boccia/mixed-individual-bc4"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": "Eliseu dos Santos ficou com o bronze na mesma prova."
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "aberta": true,
+          "prova": "BC4 pares",
+          "campeao": "Dirceu Pinto e Eliseu dos Santos",
+          "local": "Pequim, China",
+          "detalhe": "Final: 5 × 2 contra Portugal",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Boccia",
+              "url": "https://www.paralympic.org/beijing-2008/results/boccia"
+            },
+            {
+              "titulo": "Beijing 2008 – Boccia - Mixed Pairs BC4",
+              "url": "https://www.paralympic.org/beijing-2008/results/boccia/mixed-pairs-bc4"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "aberta": true,
+          "prova": "BC2 individual",
+          "campeao": "Maciel Santos",
+          "local": "Londres, Reino Unido",
+          "detalhe": "Final: 8 × 0 contra Yan Zhiqiang (China)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Boccia",
+              "url": "https://www.paralympic.org/london-2012/results/boccia"
+            },
+            {
+              "titulo": "London 2012 – Boccia - Mixed Individual BC2",
+              "url": "https://www.paralympic.org/london-2012/results/boccia/mixed-individual-bc2"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "aberta": true,
+          "prova": "BC4 individual",
+          "campeao": "Dirceu Pinto",
+          "local": "Londres, Reino Unido",
+          "detalhe": "Final: 3 × 3 contra Zheng Yuansen (China), vitória no desempate",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Boccia",
+              "url": "https://www.paralympic.org/london-2012/results/boccia"
+            },
+            {
+              "titulo": "London 2012 – Boccia - Mixed Individual BC4",
+              "url": "https://www.paralympic.org/london-2012/results/boccia/mixed-individual-bc4"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": "Eliseu dos Santos ficou com o bronze na mesma prova."
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "aberta": true,
+          "prova": "BC4 pares",
+          "campeao": "Dirceu Pinto e Eliseu dos Santos",
+          "local": "Londres, Reino Unido",
+          "detalhe": "Final: 5 × 3 contra a República Tcheca",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Boccia",
+              "url": "https://www.paralympic.org/london-2012/results/boccia"
+            },
+            {
+              "titulo": "London 2012 – Boccia - Mixed Pairs BC4",
+              "url": "https://www.paralympic.org/london-2012/results/boccia/mixed-pairs-bc4"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "X",
+          "prova": "BC3 pares",
+          "campeao": "Antônio Leme, Evani Calado e Evelyn de Oliveira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: 5 × 2 contra a Coreia do Sul",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Boccia",
+              "url": "https://www.paralympic.org/rio-2016/results/boccia"
+            },
+            {
+              "titulo": "Rio 2016 – Boccia - Mixed Pairs BC3",
+              "url": "https://www.paralympic.org/rio-2016/results/boccia/mixed-pairs-bc3"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": "Na lista do IPC, Evani aparece como Evani Soares da Silva."
+        }
+      ]
+    },
+    {
+      "id": "jp-futebol-de-cegos",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "coletivo",
+      "esporte": "Futebol de cegos",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "selecao",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; o futebol de 5 para cegos estreou nos Jogos Paralímpicos em Atenas 2004.",
+      "nota": "Ouros por edição: 2004: 1; 2008: 1; 2012: 1; 2016: 1; Tóquio 2020 (em 2021): 1. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos. O Brasil venceu as cinco primeiras edições do torneio (classe B1); em Paris 2024 ficou com o bronze.",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Atenas, Grécia",
+          "detalhe": "Final: Brasil 0 × 0 Argentina, após a prorrogação (3 × 2 nos pênaltis)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Athens 2004 - Blind Football",
+              "url": "https://www.paralympic.org/athens-2004/results/blind-football"
+            },
+            {
+              "titulo": "Athens 2004 – Blind Football - Men's Tournament",
+              "url": "https://www.paralympic.org/athens-2004/results/blind-football/men-s-tournament"
+            },
+            {
+              "titulo": "Brazil at the 2004 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2004_Summer_Paralympics"
+            }
+          ],
+          "nota": "Primeira edição do futebol de 5 nos Jogos Paralímpicos."
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Pequim, China",
+          "detalhe": "Final: Brasil 2 × 1 China",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Beijing 2008 - Blind Football",
+              "url": "https://www.paralympic.org/beijing-2008/results/blind-football"
+            },
+            {
+              "titulo": "Beijing 2008 – Blind Football - Men's Tournament",
+              "url": "https://www.paralympic.org/beijing-2008/results/blind-football/men-s-tournament"
+            },
+            {
+              "titulo": "Brazil at the 2008 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2008_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Londres, Reino Unido",
+          "detalhe": "Final: Brasil 2 × 0 França",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Blind Football",
+              "url": "https://www.paralympic.org/london-2012/results/blind-football"
+            },
+            {
+              "titulo": "London 2012 – Blind Football - Men",
+              "url": "https://www.paralympic.org/london-2012/results/blind-football/men"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Final: Brasil 1 × 0 Irã",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Rio 2016 - Blind Football",
+              "url": "https://www.paralympic.org/rio-2016/results/blind-football"
+            },
+            {
+              "titulo": "Rio 2016 – Blind Football - Men",
+              "url": "https://www.paralympic.org/rio-2016/results/blind-football/men"
+            },
+            {
+              "titulo": "Brazil at the 2016 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2016_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "B1",
+          "campeao": "Seleção Brasileira",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final: Brasil 1 × 0 Argentina",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Blind Football",
+              "url": "https://www.paralympic.org/tokyo-2020/results/blind-football"
+            },
+            {
+              "titulo": "Tokyo 2020 – Blind Football - Men",
+              "url": "https://www.paralympic.org/tokyo-2020/results/blind-football/men"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jp-goalball",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "coletivo",
+      "esporte": "Goalball",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "selecao",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; o goalball está nos Jogos Paralímpicos desde Toronto 1976.",
+      "nota": "Ouros por edição: Tóquio 2020 (em 2021): 1. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos. A seleção masculina também foi prata em Londres 2012 e bronze no Rio 2016 e em Paris 2024; a feminina nunca subiu ao pódio nos Jogos.",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Seleção Brasileira",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final: Brasil 7 × 2 China",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Goalball",
+              "url": "https://www.paralympic.org/tokyo-2020/results/goalball"
+            },
+            {
+              "titulo": "Tokyo 2020 – Goalball - Men",
+              "url": "https://www.paralympic.org/tokyo-2020/results/goalball/men"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        }
+      ]
+    },
+    {
+      "id": "jp-halterofilismo",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Halterofilismo",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; o halterofilismo paralímpico (powerlifting) está nos Jogos desde Stoke Mandeville e Nova York 1984.",
+      "nota": "Ouros por edição: Tóquio 2020 (em 2021): 1; 2024: 2. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos. Os pesos são o melhor levantamento válido da atleta na final.",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Até 73 kg",
+          "campeao": "Mariana D'Andrea",
+          "local": "Tóquio, Japão",
+          "detalhe": "137 kg",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Powerlifting",
+              "url": "https://www.paralympic.org/tokyo-2020/results/powerlifting"
+            },
+            {
+              "titulo": "Tokyo 2020 – Powerlifting - Women's Up to 73.00kg",
+              "url": "https://www.paralympic.org/tokyo-2020/results/powerlifting/women-s-73-00kg"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Até 73 kg",
+          "campeao": "Mariana D'Andrea",
+          "local": "Paris, França",
+          "detalhe": "148 kg",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Powerlifting",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/powerlifting"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Powerlifting - Women's Up to 73 kg",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/powerlifting/women-s-73-kg"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Até 86 kg",
+          "campeao": "Tayana Medeiros",
+          "local": "Paris, França",
+          "detalhe": "156 kg",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Powerlifting",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/powerlifting"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Powerlifting - Women's Up to 86 kg",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/powerlifting/women-s-86-kg"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jp-canoagem",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Paracanoagem",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; a paracanoagem estreou nos Jogos Paralímpicos no Rio 2016.",
+      "nota": "Ouros por edição: Tóquio 2020 (em 2021): 1; 2024: 1. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos.",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "VL2 (va'a)",
+          "campeao": "Fernando Rufino",
+          "local": "Tóquio, Japão",
+          "detalhe": "53,07 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Canoe",
+              "url": "https://www.paralympic.org/tokyo-2020/results/canoe"
+            },
+            {
+              "titulo": "Tokyo 2020 – Canoe - Men's Va'a Single VL2",
+              "url": "https://www.paralympic.org/tokyo-2020/results/canoe/men-s-va-single-vl2"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021."
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "VL2 (va'a)",
+          "campeao": "Fernando Rufino",
+          "local": "Paris, França",
+          "detalhe": "50,47 s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Canoe",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/canoe"
+            },
+            {
+              "titulo": "Paris 2024 Paralympic Games – Canoe - Men's Va'a Single VL2",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/canoe/men-s-va-single-vl2"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            }
+          ],
+          "nota": "Igor Tofalini, também do Brasil, foi prata."
+        }
+      ]
+    },
+    {
+      "id": "jp-taekwondo",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Parataekwondo",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; o parataekwondo estreou nos Jogos Paralímpicos em Tóquio 2020.",
+      "nota": "Ouros por edição: Tóquio 2020 (em 2021): 1; 2024: 1. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos.",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Até 61 kg (K44)",
+          "campeao": "Nathan Torquato",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final contra Mohamed El-Zayat (Egito)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Tokyo 2020 - Taekwondo",
+              "url": "https://www.paralympic.org/tokyo-2020/results/taekwondo"
+            },
+            {
+              "titulo": "Tokyo 2020 – Taekwondo - Men's -61kg K44",
+              "url": "https://www.paralympic.org/tokyo-2020/results/taekwondo/men-s-61kg-k44"
+            },
+            {
+              "titulo": "Brazil at the 2020 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2020_Summer_Paralympics"
+            },
+            {
+              "titulo": "Taekwondo at the 2020 Summer Paralympics – Men's 61 kg",
+              "url": "https://en.wikipedia.org/wiki/Taekwondo_at_the_2020_Summer_Paralympics_%E2%80%93_Men%27s_61_kg"
+            }
+          ],
+          "nota": "Jogos de Tóquio 2020, disputados em 2021. Na lista do IPC, o sobrenome aparece como \"Troquato\"."
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Até 65 kg (K44)",
+          "campeao": "Ana Carolina Moura",
+          "local": "Paris, França",
+          "detalhe": "Final: 17 × 7 contra Djélika Diallo (França)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - Paris 2024 Paralympic Games - Taekwondo",
+              "url": "https://www.paralympic.org/paris-2024-paralympic-games/results/taekwondo"
+            },
+            {
+              "titulo": "Brazil at the 2024 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2024_Summer_Paralympics"
+            },
+            {
+              "titulo": "Taekwondo at the 2024 Summer Paralympics – Women's 65 kg",
+              "url": "https://en.wikipedia.org/wiki/Taekwondo_at_the_2024_Summer_Paralympics_%E2%80%93_Women%27s_65_kg"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "jp-esgrima",
+      "secao": "olimpiadas",
+      "familia": "paralimpicos",
+      "categoria": "individual",
+      "esporte": "Esgrima em cadeira de rodas",
+      "competicao": "Jogos Paralímpicos",
+      "tipo": "atleta",
+      "paralimpico": true,
+      "status": "completo",
+      "porque": "O ouro paralímpico conta como título mundial no site; a esgrima em cadeira de rodas está nos Jogos Paralímpicos desde Roma 1960.",
+      "nota": "Ouros por edição: 2012: 1. Cada ouro foi conferido nas páginas de resultados do IPC de cada edição; a soma de todas as modalidades bate com o quadro de medalhas oficial de cada Jogos.",
+      "fontes": [
+        {
+          "titulo": "Brasil nos Jogos Paralímpicos",
+          "url": "https://pt.wikipedia.org/wiki/Brasil_nos_Jogos_Paral%C3%ADmpicos"
+        },
+        {
+          "titulo": "Paralympic Games - Results",
+          "url": "https://www.paralympic.org/paralympic-games-results"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Espada individual, categoria B",
+          "campeao": "Jovane Guissone",
+          "local": "Londres, Reino Unido",
+          "detalhe": "Final: 15 × 14 contra Tam Chik Sum (Hong Kong)",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Results Archive - London 2012 - Fencing",
+              "url": "https://www.paralympic.org/london-2012/results/fencing"
+            },
+            {
+              "titulo": "London 2012 – Fencing - Men's Epee Individual Cat. B",
+              "url": "https://www.paralympic.org/london-2012/results/fencing/men-s-epee-individual-cat-b"
+            },
+            {
+              "titulo": "Brazil at the 2012 Summer Paralympics",
+              "url": "https://en.wikipedia.org/wiki/Brazil_at_the_2012_Summer_Paralympics"
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
+  ],
+  "fora": [
+    {
+      "nome": "Jogos de Madri 1992 (atletas com deficiência intelectual)",
+      "motivo": "Disputados logo depois de Barcelona 1992, só para atletas com deficiência intelectual; o IPC e o CPB não reconhecem essas medalhas. Joel da Silva foi ouro nos 400 m."
+    },
+    {
+      "nome": "Jogos Paralímpicos de Inverno",
+      "motivo": "O Brasil disputa desde Sóchi 2014 e nunca ganhou ouro. A única medalha é a prata de Cristian Ribera no sprint clássico sentado do esqui cross-country em Milão-Cortina 2026."
+    }
+  ]
+}

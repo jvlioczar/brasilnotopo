@@ -1002,6 +1002,54 @@
           "nota": ""
         }
       ]
+    },
+    {
+      "id": "breaking",
+      "secao": "modalidades",
+      "esporte": "Breaking",
+      "competicao": "Red Bull BC One (até 2018) e Mundial de Breaking da WDSF (desde 2019)",
+      "tipo": "atleta",
+      "paralimpico": false,
+      "status": "completo",
+      "emoji": "🕺",
+      "porque": "O breaking nasceu nas festas de hip-hop do Bronx, em Nova York, nos anos 1970. Até 2018 não havia mundial de federação, e o Red Bull BC One, criado em 2004, era o maior torneio de breaking um contra um do mundo, com finalistas vindos de seletivas em dezenas de países. Em 2019, a WDSF criou o Mundial de Breaking, e o breaking esteve nos Jogos de Paris 2024.",
+      "nota": "O BC One é torneio de empresa e conta até 2018 por ter sido o de maior nível do breaking, como os mundiais dos esports e da Kings League. Desde 2019, nenhum brasileiro venceu o Mundial da WDSF, e nos Jogos de Paris 2024 não houve ouro brasileiro.",
+      "fontes": [
+        {
+          "titulo": "Red Bull BC One",
+          "url": "https://en.wikipedia.org/wiki/Red_Bull_BC_One"
+        },
+        {
+          "titulo": "Red Bull BC One World Final history",
+          "url": "https://www.redbull.com/int-en/events/red-bull-bc-one-world-final-cape-town-2027/red-bull-bc-one-world-final-history"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "B-boys",
+          "campeao": "Neguin (Fabiano Carvalho Lopes)",
+          "local": "Tóquio, Japão",
+          "detalhe": "Final mundial em 27 de novembro, no Ginásio Nacional de Yoyogi. Nascido em Cascavel (PR) e integrante do grupo Tsunami All Stars, Neguin foi o primeiro brasileiro campeão do torneio.",
+          "checagem": "conferido",
+          "nota": "",
+          "fontes": [
+            {
+              "titulo": "Red Bull BC One Champions",
+              "url": "https://www.redbull.com/int-en/event-series/bc-one/bc-one-champions"
+            },
+            {
+              "titulo": "Red Bull BC One World Final 2010",
+              "url": "https://and8.dance/e/281"
+            },
+            {
+              "titulo": "Fabiano Carvalho Lopes aka Neguin",
+              "url": "https://and8.dance/de/artist/89"
+            }
+          ]
+        }
+      ]
     }
   ],
   "fora": [
@@ -1016,10 +1064,6 @@
     {
       "nome": "Futebol freestyle",
       "motivo": "Não há federação reconhecida, e dois torneios se apresentam como mundiais: o Red Bull Street Style e o Super Ball. Ricardinho (Ricardo Chahini) venceu o Red Bull Street Style em 2019."
-    },
-    {
-      "nome": "Breaking",
-      "motivo": "Neguin venceu o Red Bull BC One em 2010, em Tóquio, mas é um torneio a convite organizado por uma empresa. No Mundial da WDSF, disputado desde 2019, nenhum brasileiro venceu."
     },
     {
       "nome": "Pentatlo moderno",

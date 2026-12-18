@@ -5,6 +5,7 @@ O site lista todo título mundial que o Brasil já conquistou **no campeonato de
 ## O que conta
 
 - **Uma competição por modalidade:** a de maior nível no mundo. Exemplos: Copa do Mundo FIFA (futebol), Campeonato Mundial da FIVB (vôlei), Campeonato Mundial de cada federação (judô, natação, atletismo, ginástica), WSL Championship Tour (surfe), UFC (MMA), as quatro entidades principais no boxe profissional (WBA, WBC, IBF, WBO), Fórmula 1 (automobilismo).
+- **Torneios sem federação:** torneio de empresa ou liga só conta quando é o de maior nível da modalidade (esports, Magic, Kings League; no breaking, o Red Bull BC One até 2018, antes do Mundial da WDSF). Quando há mundial de federação acima dele, fica em `fora`.
 - Quando a competição de maior nível mudou com o tempo, valem as duas, cada uma no seu período (ex.: FIFUSA no futsal antes de a FIFA assumir em 1989; o Mundial da BSWW no futebol de areia antes da Copa da FIFA em 2005). Explicar isso no campo `porque`.
 - **Quem representa o Brasil:** seleção brasileira, ou atleta competindo pelo Brasil na época do título. Brasileiro competindo por outro país não conta (pode ir em `fora`).
 - **Clubes brasileiros** entram como tipo `clube`, só no mundial de clubes de maior nível da modalidade (ex.: Copa do Mundo de Clubes da FIFA e a Copa Intercontinental que a FIFA reconhece como mundial desde 2017).

@@ -26,7 +26,7 @@ STATIC = TOOLS / 'static'
 NOME = 'Brasil no Topo do Mundo'
 SITE = 'https://brasilnotopodomundo.biblioverse.org'
 ATUALIZADO = datetime.date(2026, 12, 18)
-VERSAO = '2026-12-18-r14'          # muda o ?v= dos arquivos (cache)
+VERSAO = '2026-12-18-r15'          # muda o ?v= dos arquivos (cache)
 CF_TOKEN = ''                     # Cloudflare Web Analytics; vazio = sem beacon
 LINKEDIN = 'https://www.linkedin.com/company/biblioverse.org'
 BAR_KEY = 'brasilnotopodomundo'   # chave na superbar (catalog.json do hub)
@@ -788,6 +788,7 @@ def pagina_sobre(mods, fora, total):
 <li><strong>Uma competição por modalidade, a de maior nível no mundo.</strong> No futebol, a Copa do Mundo da FIFA; no vôlei, o Campeonato Mundial da FIVB; no surfe, o circuito mundial da WSL; no MMA, o UFC; no automobilismo, a Fórmula 1.</li>
 <li><strong>Jogos Olímpicos e Paralímpicos.</strong> A medalha de ouro nos Jogos, de verão ou de inverno, também conta como título mundial, ao lado do mundial de cada esporte. Cada esporte dos Jogos tem a sua página, na seção própria.</li>
 <li><strong>Quando o topo mudou de dono, valem as duas eras.</strong> O futsal teve mundiais da FIFUSA antes de a FIFA assumir, em 1989; o futebol de areia teve mundiais antes da Copa da FIFA, criada em 2005. Cada caso está explicado na página da modalidade.</li>
+<li><strong>Torneios sem federação.</strong> Torneio organizado por empresa ou liga só conta quando é o de maior nível da modalidade, como os mundiais dos esports, do Magic e da Kings League. No breaking, o Red Bull BC One vale até 2018; desde 2019, o topo é o Mundial da WDSF e os Jogos Olímpicos.</li>
 <li><strong>Quem representa o Brasil:</strong> seleções e atletas que competiam pelo Brasil na época do título. Brasileiros campeões por outros países não entram.</li>
 <li><strong>Clubes brasileiros</strong> entram nos mundiais de clubes de maior nível, como a Copa do Mundo de Clubes da FIFA e a Copa Intercontinental, reconhecida pela FIFA como título mundial desde 2017.</li>
 <li><strong>Esports:</strong> contam os times de maioria brasileira, mesmo quando a organização é estrangeira, e os times de organizações brasileiras com brasileiros entre os titulares.</li>

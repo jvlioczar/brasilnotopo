@@ -80,6 +80,271 @@
           "nota": "Primeiro título de um clube de fora da Espanha."
         }
       ]
+    },
+    {
+      "id": "futebol-de-mesa",
+      "secao": "modalidades",
+      "esporte": "Futebol de mesa (futebol de botão)",
+      "competicao": "Mundial de Futebol de Mesa, regra 12 toques (ITFC)",
+      "tipo": "selecao",
+      "paralimpico": false,
+      "status": "completo",
+      "categoria": "jogos",
+      "emoji": "🔘",
+      "porque": "O futebol de botão tem várias regras. O Mundial da regra 12 toques, organizado pela International Table Football Confederation (ITFC) desde 2009, é o campeonato mundial da modalidade praticada no Brasil, com disputa de seleções e individual.",
+      "nota": "O Brasil venceu todas as edições de seleções e todas as individuais, de 2009 a 2026. O torneio reúne poucos países. Clubes brasileiros também venceram o Mundial de clubes da regra, que não entra na conta.",
+      "fontes": [
+        {
+          "titulo": "12 Touch Team World Champions (ITFC)",
+          "url": "https://tablefootball.org/12-touch-team-world-champions/"
+        },
+        {
+          "titulo": "12 Touch Individual World Champions (ITFC)",
+          "url": "https://tablefootball.org/12-touch-individual-world-champions/"
+        }
+      ],
+      "titulos": [
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Seleções",
+          "campeao": "Seleção Brasileira",
+          "local": "Budapeste, Hungria",
+          "detalhe": "Vice: Hungria.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Team World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-team-world-champions/"
+            },
+            {
+              "titulo": "Campeonato Mundial de Futebol de Mesa: Bola 12 Toques",
+              "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Futebol_de_Mesa_%E2%80%93_Bola_12_Toques"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Quinho Zuccato",
+          "local": "Budapeste, Hungria",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Individual World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-individual-world-champions/"
+            },
+            {
+              "titulo": "Marcus Vinicius, do Fluminense, é campeão mundial de futebol de mesa",
+              "url": "https://www.cbfm.com.br/marcus-vinicius-do-fluminense-e-campeao-mundial-de-futebol-de-mesa/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Seleções",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Vice: Itália.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Team World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-team-world-champions/"
+            },
+            {
+              "titulo": "Campeonato Mundial de Futebol de Mesa: Bola 12 Toques",
+              "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Futebol_de_Mesa_%E2%80%93_Bola_12_Toques"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Rogério Nascimento",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Individual World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-individual-world-champions/"
+            },
+            {
+              "titulo": "Marcus Vinicius, do Fluminense, é campeão mundial de futebol de mesa",
+              "url": "https://www.cbfm.com.br/marcus-vinicius-do-fluminense-e-campeao-mundial-de-futebol-de-mesa/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Seleções",
+          "campeao": "Seleção Brasileira",
+          "local": "Debrecen, Hungria",
+          "detalhe": "Vice: Hungria.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Team World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-team-world-champions/"
+            },
+            {
+              "titulo": "Campeonato Mundial de Futebol de Mesa: Bola 12 Toques",
+              "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Futebol_de_Mesa_%E2%80%93_Bola_12_Toques"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Jefferson Genta",
+          "local": "Debrecen, Hungria",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Individual World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-individual-world-champions/"
+            },
+            {
+              "titulo": "Marcus Vinicius, do Fluminense, é campeão mundial de futebol de mesa",
+              "url": "https://www.cbfm.com.br/marcus-vinicius-do-fluminense-e-campeao-mundial-de-futebol-de-mesa/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Seleções",
+          "campeao": "Seleção Brasileira",
+          "local": "Lisboa, Portugal",
+          "detalhe": "Vice: Hungria.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Team World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-team-world-champions/"
+            },
+            {
+              "titulo": "Campeonato Mundial de Futebol de Mesa: Bola 12 Toques",
+              "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Futebol_de_Mesa_%E2%80%93_Bola_12_Toques"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Nando Jesus",
+          "local": "Lisboa, Portugal",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Individual World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-individual-world-champions/"
+            },
+            {
+              "titulo": "Marcus Vinicius, do Fluminense, é campeão mundial de futebol de mesa",
+              "url": "https://www.cbfm.com.br/marcus-vinicius-do-fluminense-e-campeao-mundial-de-futebol-de-mesa/"
+            }
+          ],
+          "nota": "Nas listas da federação internacional aparece como Nando Ferreira."
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Seleções",
+          "campeao": "Seleção Brasileira",
+          "local": "São Paulo, Brasil",
+          "detalhe": "Vice: Portugal.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Team World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-team-world-champions/"
+            },
+            {
+              "titulo": "Campeonato Mundial de Futebol de Mesa: Bola 12 Toques",
+              "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Futebol_de_Mesa_%E2%80%93_Bola_12_Toques"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Dennis Albarello",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Individual World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-individual-world-champions/"
+            },
+            {
+              "titulo": "Marcus Vinicius, do Fluminense, é campeão mundial de futebol de mesa",
+              "url": "https://www.cbfm.com.br/marcus-vinicius-do-fluminense-e-campeao-mundial-de-futebol-de-mesa/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Seleções",
+          "campeao": "Seleção Brasileira",
+          "local": "Budapeste, Hungria",
+          "detalhe": "Final: Brasil 4 × 0 Itália.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Team World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-team-world-champions/"
+            },
+            {
+              "titulo": "Campeonato Mundial de Futebol de Mesa: Bola 12 Toques",
+              "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Futebol_de_Mesa_%E2%80%93_Bola_12_Toques"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Individual",
+          "campeao": "Marcus Vinicius",
+          "local": "Budapeste, Hungria",
+          "detalhe": "Venceu Nando Jesus por 4 × 3 na final.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "12 Touch Individual World Champions (ITFC)",
+              "url": "https://tablefootball.org/12-touch-individual-world-champions/"
+            },
+            {
+              "titulo": "Marcus Vinicius, do Fluminense, é campeão mundial de futebol de mesa",
+              "url": "https://www.cbfm.com.br/marcus-vinicius-do-fluminense-e-campeao-mundial-de-futebol-de-mesa/"
+            }
+          ],
+          "nota": ""
+        }
+      ]
     }
   ],
   "fora": [
@@ -120,8 +385,8 @@
       "motivo": "Nenhum brasileiro venceu o Mundial de snooker da WST, o Mundial amador da IBSF, o Mundial de bola 9 da WPA ou o Mundial de três tabelas da UMB. Igor Figueiredo foi vice do Mundial da IBSF em 2009 e venceu o World Seniors Championship em 2024, categoria de veteranos, que não conta."
     },
     {
-      "nome": "Futebol de mesa (futebol de botão)",
-      "motivo": "Cada regra tem o seu torneio. Na regra 12 toques, a Seleção Brasileira venceu as seis Copas do Mundo da International Table Football Confederation (ITFC): Budapeste 2009, Rio de Janeiro 2012, Debrecen 2015, Lisboa 2018, São Paulo 2022 e Budapeste 2026 (4 × 0 na Itália na final). Fica fora porque não localizamos site nem registro oficial da ITFC (os resultados vêm de clubes e da imprensa) e o torneio reúne poucos países (dez em 2026). Na regra Subbuteo (FISTF) e no sectorball húngaro, não encontramos título brasileiro."
+      "nome": "Futebol de mesa: Subbuteo e sectorball",
+      "motivo": "Na regra Subbuteo (FISTF) e no sectorball húngaro, não encontramos título mundial brasileiro. A regra 12 toques está no site."
     },
     {
       "nome": "Futmesa e foot table",

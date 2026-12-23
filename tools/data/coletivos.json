@@ -904,13 +904,17 @@
       "competicao": "Campeonato Mundial de Punhobol (IFA)",
       "tipo": "selecao",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "Disputado pelas seleções filiadas à Associação Internacional de Punhobol (IFA), desde 1968 no masculino e desde 1994 no feminino, é o principal torneio de seleções da modalidade.",
-      "nota": "Falta confirmar o Mundial feminino de 2026, marcado para Llanquihue (Chile) entre o fim de outubro e o início de novembro; nenhuma fonte com o resultado foi encontrada. O masculino tem a próxima edição em 2027, em Novo Hamburgo.",
+      "nota": "O torneio de Llanquihue (Chile), entre outubro e novembro de 2026, foi a Copa do Mundo de Clubes, não o Mundial feminino. O último Mundial feminino achado é o de 2024. O masculino tem a próxima edição em outubro de 2027, em Novo Hamburgo.",
       "fontes": [
         {
           "titulo": "Fistball World Championships",
           "url": "https://en.wikipedia.org/wiki/Fistball_World_Championships"
+        },
+        {
+          "titulo": "Club World Cup in Chile: Novo Hamburgo and Ahlhorn Crowned Champions",
+          "url": "https://ifa.fistball.sport/2026-club-world-cup/"
         }
       ],
       "titulos": [

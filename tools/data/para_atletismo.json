@@ -9,7 +9,7 @@
       "paralimpico": true,
       "status": "parcial",
       "porque": "É o campeonato de maior nível do atletismo paralímpico fora dos Jogos Paralímpicos, organizado pelo Comitê Paralímpico Internacional (IPC) por meio do World Para Athletics. Existe desde 1994 (Berlim); chamou-se IPC Athletics World Championships até 2015 e World Para Athletics Championships a partir de 2017.",
-      "nota": "Ouros por edição, conferidos com o quadro de medalhas oficial: 2006: 4; 2011: 12; 2013: 16; 2015: 8; 2017: 8; 2019: 14; 2023: 14; 2024: 19; 2025: 15 (todas as contagens batem). Edições sem quadro de medalhas disponível: 1994 (Berlim): 6 vitórias achadas na súmula oficial digitalizada, lida por OCR e conferida página a página nas vitórias, sem garantia de que a busca pegou tudo; 1998 (Birmingham): nenhuma fonte com resultados encontrada, edição não listada; 2002 (Villeneuve-d'Ascq): 6 ouros no livro de resultados, que não traz os revezamentos nem o quadro de medalhas. Em 2024 e 2025, as listas de medalhistas e os resultados vêm dos livros oficiais de resultados. Até 2011 os guias de atletas T11/T12 não recebiam medalha; nas edições antigas o guia só aparece quando a súmula o registra.",
+      "nota": "Ouros por edição, conferidos com o quadro de medalhas oficial: 2006, 4; 2011, 12; 2013, 16; 2015, 8; 2017, 8; 2019, 14; 2023, 14; 2024, 19; 2025, 15 (todas as contagens batem). Para 1994 (Berlim) e 2002 (Villeneuve-d'Ascq) não há quadro de medalhas disponível, e os títulos vêm dos resultados oficiais, 6 em cada edição; os de 1994 foram lidos por OCR e o livro de 2002 não traz os revezamentos. O Comitê Paralímpico Brasileiro contava 74 ouros antes do Mundial de 2023, sem incluir 1998, o mesmo número desta lista até 2019. De 1998 (Birmingham) não foi encontrada fonte com os resultados completos, e a edição não está listada. Em 2024 e 2025, as listas de medalhistas e os resultados vêm dos livros oficiais. Até 2011 os guias de atletas T11/T12 não recebiam medalha; nas edições antigas o guia só aparece quando a súmula o registra.",
       "fontes": [
         {
           "titulo": "Medal Standings – IPC Athletics World Championships Christchurch 2011",
@@ -110,6 +110,10 @@
         {
           "titulo": "World Para Athletics Championships",
           "url": "https://en.wikipedia.org/wiki/World_Para_Athletics_Championships"
+        },
+        {
+          "titulo": "Guia de Imprensa – Mundial de Atletismo Paralímpico Paris 2023 – CPB",
+          "url": "https://cpb.org.br/wp-content/uploads/2023/11/Guia_Imprensa_Mundial_Atletismo_2023.pdf"
         }
       ],
       "titulos": [

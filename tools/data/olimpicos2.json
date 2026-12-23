@@ -205,8 +205,8 @@
       "tipo": "atleta",
       "paralimpico": false,
       "status": "completo",
-      "porque": "Até 1993 o vencedor do Morey Boogie International Bodyboard Championships, em Pipeline, era considerado o campeão mundial. Desde 1994 o título é decidido pelo circuito mundial profissional, organizado pela GOB (1994–2002), IBA (2003–2013), APB (2014–2019) e IBC (desde 2022). O mundial da ISA, entre seleções, fica abaixo.",
-      "nota": "Lista conferida até 2025; em 2026 o título masculino foi do sul-africano Tristan Roberts. Não houve circuito em 2020 e 2021. As listas da Wikipédia em inglês e em português divergem em 1988 e 1990 (ver títulos marcados a conferir). Nenhum brasileiro venceu o título de drop knee nos anos listados.",
+      "porque": "Até 1993 o vencedor do Morey Boogie International Bodyboard Championships, em Pipeline, era considerado o campeão mundial. Desde 1994 o título é decidido pelo circuito mundial profissional, organizado pela GOB (1994–2002), IBA (2003–2013), APB (2014–2019) e IBC (desde 2022); no feminino, o circuito começou em 1995. O mundial da ISA, entre seleções, fica abaixo.",
+      "nota": "Lista conferida até 2025; em 2026 o título masculino foi do sul-africano Tristan Roberts. Não houve circuito em 2020 e 2021. Em 1995 houve duas campeãs: Mariana Nogueira venceu o mundial de Pipeline e Claudia Ferrari, o primeiro circuito mundial feminino. As listas divergem sobre 1988, que só parte delas registra. Nenhum brasileiro venceu o título de drop knee nos anos listados.",
       "fontes": [
         {
           "titulo": "World Tour (bodyboarding)",
@@ -215,6 +215,18 @@
         {
           "titulo": "Bodyboard",
           "url": "https://pt.wikipedia.org/wiki/Bodyboard"
+        },
+        {
+          "titulo": "HISTORY: Women's World Champions & Pipeline Champions",
+          "url": "https://bodyboarding101.blogspot.com/2013/01/history-womens-world-champions-pipeline.html"
+        },
+        {
+          "titulo": "HISTORY: Bodyboarding World Champions",
+          "url": "https://bodyboarding101.blogspot.com/2012/06/history-bodyboarding-world-champions.html"
+        },
+        {
+          "titulo": "Mariana Nogueira é campeã de bodyboarding – Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/155478/mariana-nogueira-e-campea-de-bodyboarding"
         }
       ],
       "titulos": [
@@ -235,10 +247,15 @@
           "prova": "",
           "campeao": "Mariana Nogueira",
           "local": "",
-          "detalhe": "",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "Só a Wikipédia em português lista este título; a em inglês diz que o feminino não foi disputado em 1988."
+          "detalhe": "Mundial de Pipeline.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Mariana Nogueira é campeã de bodyboarding – Diário do Grande ABC",
+              "url": "https://www.dgabc.com.br/Noticia/155478/mariana-nogueira-e-campea-de-bodyboarding"
+            }
+          ],
+          "nota": "A Wikipédia em inglês diz que o feminino não foi disputado em 1988; o Diário do Grande ABC, em 1999, e a Wikipédia em português registram o título."
         },
         {
           "ano": 1989,
@@ -250,17 +267,6 @@
           "checagem": "conferido",
           "fontes": [],
           "nota": ""
-        },
-        {
-          "ano": 1990,
-          "genero": "F",
-          "prova": "",
-          "campeao": "Glenda Kozlowski",
-          "local": "",
-          "detalhe": "",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "Só a Wikipédia em português lista Glenda em 1990 (junto com Stephanie Pettersen); a em inglês dá o título só a Stephanie. Glenda é citada como tetracampeã mundial, o que bate com a lista em português."
         },
         {
           "ano": 1990,
@@ -312,9 +318,14 @@
           "prova": "",
           "campeao": "Stephanie Pettersen",
           "local": "",
-          "detalhe": "Primeiro circuito mundial da GOB.",
+          "detalhe": "Mundial de Pipeline; no feminino, o circuito começou em 1995.",
           "checagem": "conferido",
-          "fontes": [],
+          "fontes": [
+            {
+              "titulo": "HISTORY: Women's World Champions & Pipeline Champions",
+              "url": "https://bodyboarding101.blogspot.com/2013/01/history-womens-world-champions-pipeline.html"
+            }
+          ],
           "nota": ""
         },
         {
@@ -334,10 +345,15 @@
           "prova": "",
           "campeao": "Claudia Ferrari",
           "local": "",
-          "detalhe": "Circuito GOB.",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "As duas Wikipédias listam duas campeãs em 1995 (Mariana Nogueira e Claudia Ferrari) sem explicar se houve empate ou títulos distintos."
+          "detalhe": "Primeiro circuito mundial feminino (GOB), com sete etapas.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Claudia Ferrari – ES Hoje",
+              "url": "https://eshoje.com.br/?p=780125"
+            }
+          ],
+          "nota": "Em 1995 houve duas campeãs, de disputas diferentes: Mariana Nogueira venceu o Mundial de Pipeline."
         },
         {
           "ano": 1995,
@@ -345,10 +361,15 @@
           "prova": "",
           "campeao": "Mariana Nogueira",
           "local": "",
-          "detalhe": "Circuito GOB.",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "As duas Wikipédias listam duas campeãs em 1995 (Mariana Nogueira e Claudia Ferrari) sem explicar se houve empate ou títulos distintos."
+          "detalhe": "Mundial de Pipeline, no ano da passagem para o circuito.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "HISTORY: Women's World Champions & Pipeline Champions",
+              "url": "https://bodyboarding101.blogspot.com/2013/01/history-womens-world-champions-pipeline.html"
+            }
+          ],
+          "nota": "Em 1995 houve duas campeãs, de disputas diferentes: Claudia Ferrari venceu o primeiro circuito mundial feminino."
         },
         {
           "ano": 1995,
@@ -948,9 +969,9 @@
       "competicao": "Campeonatos Mundiais das classes olímpicas",
       "tipo": "atleta",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "Na vela, cada classe tem o seu mundial, organizado pela associação da classe com a World Sailing (ou dentro do Mundial de Vela da World Sailing). Contam os mundiais das classes que eram olímpicas na época do título; os de classes não olímpicas, como o Snipe, ficam de fora.",
-      "nota": "Conferidas as listas completas de Laser/ILCA 7, Star, Finn, Soling (até 1983) e 49erFX, e o Mundial de 2018 inteiro. As listas de 470 (após 2002), Tornado (após 2004) e Flying Dutchman (após 1987) só foram lidas em parte, e Europe, Laser Radial, 49er e Nacra 17 não foram conferidas ano a ano. As pranchas (RS:X) estão em Windsurfe.",
+      "nota": "Conferidas as listas completas de Laser/ILCA 7, Star, Finn, Soling, 470, Tornado, Flying Dutchman, Europe, Laser Radial/ILCA 6, 49er, 49erFX, Nacra 17, Yngling e Tempest, além do Mundial de 2018 inteiro. Títulos brasileiros no Soling e no Star depois que as classes saíram dos Jogos não contam. As pranchas (RS:X) estão em Windsurfe.",
       "fontes": [
         {
           "titulo": "ILCA 7 World Championships",
@@ -967,6 +988,38 @@
         {
           "titulo": "Robert Scheidt",
           "url": "https://en.wikipedia.org/wiki/Robert_Scheidt"
+        },
+        {
+          "titulo": "470 World Championships",
+          "url": "https://en.wikipedia.org/wiki/470_World_Championships"
+        },
+        {
+          "titulo": "49er & 49er FX World Championships",
+          "url": "https://en.wikipedia.org/wiki/49er_World_Championships"
+        },
+        {
+          "titulo": "Nacra 17 World Championships",
+          "url": "https://en.wikipedia.org/wiki/Nacra_17_World_Championships"
+        },
+        {
+          "titulo": "Women's Laser Radial World Championships",
+          "url": "https://en.wikipedia.org/wiki/Women's_Laser_Radial_World_Championships"
+        },
+        {
+          "titulo": "Europe World Championships",
+          "url": "https://en.wikipedia.org/wiki/Europe_World_Championships"
+        },
+        {
+          "titulo": "Tornado World Championships",
+          "url": "https://en.wikipedia.org/wiki/Tornado_World_Championships"
+        },
+        {
+          "titulo": "Flying Dutchman World Championship",
+          "url": "https://en.wikipedia.org/wiki/Flying_Dutchman_World_Championship"
+        },
+        {
+          "titulo": "Soling World Championship",
+          "url": "https://en.wikipedia.org/wiki/Soling_World_Championship"
         }
       ],
       "titulos": [
@@ -1221,7 +1274,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "Nas regatas vale o mundial da prancha olímpica da época (RS:X nos Jogos de 2008 a 2020; hoje iQFOiL). Ondas e freestyle não são olímpicos: nessas disciplinas o título mundial é o do circuito da PWA (Professional Windsurfers Association), o circuito profissional mais antigo do windsurfe, que dá os títulos mundiais com aval da World Sailing.",
-      "nota": "Não foram conferidos os mundiais das pranchas olímpicas anteriores (Windglider, Division II, Lechner, Mistral) nem o slalom e o foil da PWA.",
+      "nota": "Conferidos todos os campeões do circuito mundial em ondas, freestyle, slalom e foil até 2026 e os mundiais das pranchas olímpicas Lechner, Mistral e RS:X; na iQFOiL, a tabela consultada não registra brasileiros. Ricardo Santos, o Bimba, foi prata na Mistral em 2002 e 2005. Ricardo Campello também venceu o freestyle em 2004 e 2005, pela Venezuela. Faltam os mundiais de Windglider e Division II, dos anos 1980, sem lista encontrada.",
       "fontes": [
         {
           "titulo": "RS:X World Championships",
@@ -1234,9 +1287,41 @@
         {
           "titulo": "PWA interview: \"Shaping the Champion\" - Marcilio Browne on his career and material development",
           "url": "https://www.surf-magazin.de/en/windsurfing/scene-and-events/pwa-interview-shaping-the-champion-marcilio-browne-on-his-career-and-material-development/"
+        },
+        {
+          "titulo": "Windsurf World Cup – Wikipedia (campeões por ano)",
+          "url": "https://de.wikipedia.org/wiki/Windsurf_World_Cup"
+        },
+        {
+          "titulo": "Mistral World Championships",
+          "url": "https://en.wikipedia.org/wiki/Mistral_World_Championships"
+        },
+        {
+          "titulo": "Lechner A-390",
+          "url": "https://en.wikipedia.org/wiki/Lechner_A-390"
         }
       ],
       "titulos": [
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Freestyle (PWA)",
+          "campeao": "Ricardo Campello",
+          "local": "Bonaire",
+          "detalhe": "Título garantido na última etapa, aos 18 anos; Kauli Seadi foi o vice.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Freestyle Ceremony",
+              "url": "https://www.sailing.org/2003/12/16/freestyle-ceremony/"
+            },
+            {
+              "titulo": "News article - Style G 7753",
+              "url": "https://www.sailing.org/2003/12/10/news-article-style-g-7753/"
+            }
+          ],
+          "nota": "Nascido no Rio de Janeiro, aparece pelo Brasil nos resultados de 2003. Os títulos de 2004 e 2005 constam pela Venezuela."
+        },
         {
           "ano": 2005,
           "genero": "M",
@@ -1381,8 +1466,8 @@
       "tipo": "atleta",
       "paralimpico": false,
       "status": "parcial",
-      "porque": "Freestyle, ondas (kite-surf) e big air não são olímpicos; nelas o título mundial é o do circuito profissional: a World Kiteboarding League, criada em 2016, e, desde 2018, o GKA Kite World Tour, com aval da World Sailing. A Fórmula Kite, classe olímpica, não teve campeão brasileiro nos resultados consultados.",
-      "nota": "Faltam confirmar os títulos anteriores a 2016, da era PKRA (há indicação de títulos de Bruna Kajiya em 2009 e de Carlos Mário em 2015, este de circuito não identificado). Mikaili Sol competiu pelos EUA em 2023; esse título está na lista de fora.",
+      "porque": "Freestyle, ondas (kite-surf) e big air não são olímpicos; nelas o título mundial é o do circuito profissional: o PKRA, até 2015, a World Kiteboarding League, criada em 2016, e, desde 2018, o GKA Kite World Tour, com aval da World Sailing. A Fórmula Kite, classe olímpica, não teve campeão brasileiro nos resultados consultados.",
+      "nota": "O título de 2009 é do PKRA, circuito mundial anterior à WKL; a tabela de campeões de freestyle desde 2001 não traz outro brasileiro antes de 2016. Faltam os títulos de ondas anteriores ao GKA: Guilly Brandão é citado como tricampeão mundial, com títulos em 2005 e 2010, mas o outro ano e os circuitos não foram confirmados. Mikaili Sol competiu pelos EUA em 2023; esse título está na lista de fora.",
       "fontes": [
         {
           "titulo": "Bruna Kajiya",
@@ -1391,6 +1476,14 @@
         {
           "titulo": "Mikaili Sol",
           "url": "https://en.wikipedia.org/wiki/Mikaili_Sol"
+        },
+        {
+          "titulo": "Kitesurfing – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kitesurfing"
+        },
+        {
+          "titulo": "Air Games Finals 2018 – Brazilian Clean Up Operation",
+          "url": "https://www.gkakiteworldtour.com/?p=5129"
         }
       ],
       "titulos": [
@@ -1400,10 +1493,15 @@
           "prova": "Freestyle",
           "campeao": "Bruna Kajiya",
           "local": "",
-          "detalhe": "",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "A Wikipédia atribui o título à WKL, que só existiu a partir de 2016; em 2009 o circuito era o PKRA. A contagem de sete títulos de 2026 bate com este ano."
+          "detalhe": "Circuito PKRA; última etapa na Nova Caledônia.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "PKRA Teri Kite Pro 2009, day 5",
+              "url": "https://www.seabreeze.com.au/News/Kitesurfing-VKWC/PKRA-TERI-KITE-PRO-2009-DAY-5"
+            }
+          ],
+          "nota": ""
         },
         {
           "ano": 2016,
@@ -1428,9 +1526,14 @@
           "campeao": "Bruna Kajiya",
           "local": "",
           "detalhe": "World Kiteboarding League.",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "Só a Wikipédia lista este título; a contagem de 2017 (terceiro título) é coerente com ele."
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Aircalin Kitesurf Pro New Caledonia: final day",
+              "url": "https://thekitemag.com/news/aircalin-kitesurf-pro-new-caledonia-final-day"
+            }
+          ],
+          "nota": ""
         },
         {
           "ano": 2017,
@@ -1470,10 +1573,15 @@
           "prova": "Big air",
           "campeao": "Mikaili Sol",
           "local": "",
-          "detalhe": "Air Games da GKA.",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "Só a Wikipédia registra o título, sem dizer por qual país ela competia."
+          "detalhe": "Air Games da GKA, com final em Fehmarn, Alemanha.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Air Games Finals 2018 – Brazilian Clean Up Operation",
+              "url": "https://www.gkakiteworldtour.com/?p=5129"
+            }
+          ],
+          "nota": ""
         },
         {
           "ano": 2018,
@@ -1503,6 +1611,22 @@
             {
               "titulo": "WKC Cumbuco – The Finals",
               "url": "https://gkakiteworldtour.com/?p=7487"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Big air",
+          "campeao": "Carlos Mário (Bebê)",
+          "local": "Fehmarn, Alemanha",
+          "detalhe": "Air Games da GKA; empatou em pontos com o havaiano Jesse Richman (6.234) e venceu no desempate por número de vitórias.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Air Games Finals 2018 – Brazilian Clean Up Operation",
+              "url": "https://www.gkakiteworldtour.com/?p=5129"
             }
           ],
           "nota": ""
@@ -1918,6 +2042,14 @@
     {
       "nome": "Tênis: Grand Slams de duplas",
       "motivo": "Torneios, não campeonato mundial: títulos de Marcelo Melo e Bruno Soares em duplas e de Luisa Stefani e Rafael Matos em duplas mistas."
+    },
+    {
+      "nome": "Bodyboard: Glenda Kozlowski, 1990",
+      "motivo": "A Wikipédia em português lista o título, mas o resultado do Mundial de Pipeline daquele ano tem Stephanie Pettersen em primeiro e não traz Glenda entre as seis primeiras."
+    },
+    {
+      "nome": "Kitesurfe: Estefania Rosa, freestyle da IKA (2016)",
+      "motivo": "Mundial da associação de classe, paralelo ao circuito profissional."
     }
   ]
 }

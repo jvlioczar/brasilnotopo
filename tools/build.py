@@ -26,7 +26,7 @@ STATIC = TOOLS / 'static'
 NOME = 'Brasil no Topo do Mundo'
 SITE = 'https://brasilnotopodomundo.biblioverse.org'
 ATUALIZADO = datetime.date(2026, 12, 23)
-VERSAO = '2026-12-23-r17'          # muda o ?v= dos arquivos (cache)
+VERSAO = '2026-12-23-r22'          # muda o ?v= dos arquivos (cache)
 CF_TOKEN = ''                     # Cloudflare Web Analytics; vazio = sem beacon
 LINKEDIN = 'https://www.linkedin.com/company/biblioverse.org'
 BAR_KEY = 'brasilnotopodomundo'   # chave na superbar (catalog.json do hub)

@@ -381,6 +381,10 @@
         {
           "titulo": "Comédias, novelas e atriz: relembre as vitórias do Brasil no Emmy Internacional | CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/pop/comedias-novelas-e-atriz-relembre-as-vitorias-do-brasil-no-emmy-internacional/"
+        },
+        {
+          "titulo": "Morte e Vida Severina – Memória Globo",
+          "url": "https://memoriaglobo.globo.com/entretenimento/especiais/morte-e-vida-severina/"
         }
       ],
       "titulos": [
@@ -407,14 +411,18 @@
           "campeao": "Morte e Vida Severina",
           "local": "Nova York, Estados Unidos",
           "detalhe": "10ª edição, em 22 de novembro de 1982. Adaptação da TV Globo para o poema de João Cabral de Melo Neto, dirigida por Walter Avancini.",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "10th International Emmy Awards – Wikipedia",
               "url": "https://en.wikipedia.org/wiki/10th_International_Emmy_Awards"
+            },
+            {
+              "titulo": "Morte e Vida Severina – Memória Globo",
+              "url": "https://memoriaglobo.globo.com/entretenimento/especiais/morte-e-vida-severina/"
             }
           ],
-          "nota": "A vitória aparece na Wikipédia e na imprensa brasileira, mas o arquivo oficial da Academia Internacional não lista as categorias de artes daquela época, e o comunicado da Academia de 2009 trata Caminho das Índias como o primeiro Emmy Internacional do Brasil."
+          "nota": "A Memória Globo registra o prêmio em Artes Populares; a Wikipédia em inglês, em Artes Cênicas. O arquivo oficial da Academia não mostra as categorias de artes daquele ano, e o comunicado dela de 2009 trata Caminho das Índias como a primeira vitória do Brasil."
         },
         {
           "ano": 2009,

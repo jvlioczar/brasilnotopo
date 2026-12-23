@@ -339,7 +339,20 @@
       "status": "completo",
       "porque": "No boxe profissional não há um campeonato único: o título mundial é dado pelas quatro entidades principais, WBA (fundada em 1921 como NBA), WBC (1963), IBF (1983) e WBO (1988).",
       "nota": "Contam só os títulos plenos de cada entidade; o título 'super' da WBA conta quando é o principal da categoria. Interinos, 'regular' secundário, 'silver', 'diamond' e entidades menores (WBF, WIBA, IBO) estão em fora. Patrick Teixeira entra porque o interino da WBO foi promovido a título pleno dias depois.",
-      "fontes": [],
+      "fontes": [
+        {
+          "titulo": "Boxeadora Beatriz Ferreira vence argentina e conquista o título mundial dos pesos-leves da FIB – Folha Vitória",
+          "url": "https://www.folhavitoria.com.br/esportes/boxeadora-beatriz-ferreira-vence-argentina-e-conquista-o-titulo-mundial-dos-pesos-leves-da-fib/"
+        },
+        {
+          "titulo": "List of IBF female world champions – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_IBF_female_world_champions"
+        },
+        {
+          "titulo": "List of WBO female world champions – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_WBO_female_world_champions"
+        }
+      ],
       "titulos": [
         {
           "ano": 1960,
@@ -633,9 +646,9 @@
       "competicao": "Campeonato Mundial de Jiu-Jitsu (IBJJF)",
       "tipo": "atleta",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "O Mundial da IBJJF, disputado desde 1996 (no Rio de Janeiro até 2006 e na Califórnia desde 2007), é o principal torneio de jiu-jitsu com quimono do mundo.",
-      "nota": "Lista parcial: só os campeões do absoluto (peso aberto) faixa-preta adulto. Os campeões por categoria de peso, centenas de brasileiros, ainda não estão listados. Não houve Mundial em 2020. As fontes não registram absoluto feminino faixa-preta antes de 2007. Campeões estrangeiros do absoluto, não listados: Lana Stefanac (EUA, 2009) e Dominyka Obelenyte (Lituânia, 2015 e 2016).",
+      "nota": "Campeões do absoluto e de cada categoria de peso, adulto faixa-preta. O feminino entrou em 1998, com duas categorias. De 1999 a 2004, as mulheres faixas-roxas, marrons e pretas lutaram na mesma chave; de 2005 a 2011, as marrons e pretas; desde 2012, a chave é só de faixas-pretas. As fontes não registram absoluto feminino nessa divisão antes de 2007. Não houve Mundial em 2020. Quando dois colegas de equipe fecharam a final, conta só o campeão registrado pela IBJJF. Títulos cassados por doping não contam. Campeões do absoluto de outros países: Lana Stefanac (EUA, 2009) e Dominyka Obelenyte (Lituânia, 2015 e 2016).",
       "fontes": [
         {
           "titulo": "World Jiu-Jitsu Championship",
@@ -644,6 +657,50 @@
         {
           "titulo": "Campeonato Mundial de Jiu-Jitsu",
           "url": "https://pt.wikipedia.org/wiki/Campeonato_Mundial_de_Jiu-Jitsu"
+        },
+        {
+          "titulo": "Results (IBJJF): resultados oficiais de cada edição do Mundial",
+          "url": "https://ibjjf.com/events/results"
+        },
+        {
+          "titulo": "World IBJJF Jiu-Jitsu Championship",
+          "url": "https://en.wikipedia.org/wiki/World_IBJJF_Jiu-Jitsu_Championship"
+        },
+        {
+          "titulo": "Here Are The All-Time Roosterweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12556997-here-are-the-all-time-roosterweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Light Featherweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12557334-here-are-the-all-time-light-featherweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Featherweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12557610-here-are-the-all-time-featherweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Lightweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12557916-here-are-the-all-time-lightweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Middleweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12570241-here-are-the-all-time-middleweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Middle Heavyweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12570273-here-are-the-all-time-middle-heavyweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Heavyweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12570845-here-are-the-all-time-heavyweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Super Heavyweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12570847-here-are-the-all-time-super-heavyweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "Here Are The All-Time Ultimate Heavyweight Champions At IBJJF Worlds",
+          "url": "https://www.flograppling.com/articles/12591655-here-are-the-all-time-ultimate-heavyweight-champions-at-ibjjf-worlds"
         }
       ],
       "titulos": [
@@ -652,6 +709,105 @@
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Amaury Bitetti",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Marcos Barreto",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Hélio Moreira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Royler Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Paulo Barroso",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Roberto Correa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Roberto Magalhães",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Fábio Gurgel",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Ricardo Libório",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1996,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Mario Sperry",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "",
           "checagem": "conferido",
@@ -670,10 +826,224 @@
           "nota": ""
         },
         {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Robson Moura",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Royler Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Márcio Feitosa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Saulo Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Roberto Magalhães",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Fábio Gurgel",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Mario Sperry",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Luiz Guilherme",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 1998,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Mario Sperry",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Tais Ramos",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Primeira edição com feminino, em duas categorias (leve e pesado)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Rosângela Conceição",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Primeira edição com feminino, em duas categorias (leve e pesado)",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Marcelo Pereira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "Here Are The All-Time Roosterweight Champions At IBJJF Worlds",
+              "url": "https://www.flograppling.com/articles/12556997-here-are-the-all-time-roosterweight-champions-at-ibjjf-worlds"
+            }
+          ],
+          "nota": "A IBJJF e a Wikipédia registram Marcelo Pereira; o FloGrappling registra Marcelo Ferreira."
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Robson Moura",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Royler Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Léo Vieira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Fernando Vasconcelos",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Rafael Correa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Saulo Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Roberto Magalhães",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Roberto Traven",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "",
           "checagem": "conferido",
@@ -692,10 +1062,285 @@
           "nota": ""
         },
         {
+          "ano": 1999,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Leka Vieira (Alessandra Vieira)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "A IBJJF registra a categoria como pena; a Wikipédia e o FloGrappling a põem no leve."
+        },
+        {
+          "ano": 1999,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Alessandra Oliveira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Cristina Pereira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "a conferir",
+          "fontes": [],
+          "nota": "A IBJJF registra a categoria como pesado; a Wikipédia a põe na coluna do meio-pesado. Nenhuma fonte aberta informa a nacionalidade."
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Omar Salum",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Robson Moura",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Royler Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Vitor Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Alexandre Paiva",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Saulo Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Murilo Bustamante",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Léo Leite",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Roberto Traven",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2000,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Rodrigo Comprido (Rodrigo Medeiros)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Daniela Figueredo",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Letícia Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Alessandra Oliveira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Renata Pimentel",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Erika Paes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Omar Salum",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Robson Moura",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Vitor Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Fernando Tererê (Fernando Augusto)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Roberto Magalhães",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Fábio Gurgel",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Saulo Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Léo Leite",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "",
           "checagem": "conferido",
@@ -714,9 +1359,317 @@
           "nota": ""
         },
         {
+          "ano": 2001,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Ana Michelle",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Andrade",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Claudia Oliveira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Juliana Vieira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Ana Carolina Ferreira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bernardo Pitel",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Ricardo Vieira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Fredson Paixão",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Márcio Feitosa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Vitor Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Fernando Margarida (Fernando Pontes)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Fábio Gurgel",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Fernando Marques",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Márcio Corleta",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2002,
           "genero": "M",
           "prova": "Absoluto masculino",
+          "campeao": "Márcio Pé de Pano (Márcio Cruz)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Virginia Maria",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Letícia Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Leka Vieira (Alessandra Vieira)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Hannette Staack",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece na lista da IBJJF com o sobrenome Quadros."
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Mirela Cortes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Marcos Norat",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Carlos Lemos",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Fredson Paixão",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Márcio Feitosa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Delson Heleno",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Saulo Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Fábio Leopoldo",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Gabriel Vella",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Pesadíssimo",
           "campeao": "Márcio Pé de Pano (Márcio Cruz)",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "",
@@ -736,10 +1689,318 @@
           "nota": ""
         },
         {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Daniele Piermatei",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Andrezza Pinho",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Hannette Staack",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece na lista da IBJJF com o sobrenome Quadros."
+        },
+        {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Poliana Lago",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Rosângela Conceição",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Felipe Costa",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Bibiano Fernandes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Mário Reis",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Daniel Moraes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Fernando Tererê (Fernando Augusto)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Cassio Werneck",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Jefferson Moura",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Erik Wanderley",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Fabrício Werdum",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2004,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Ronaldo Jacaré (Ronaldo Souza)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Daniele Piermatei",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "A IBJJF registra Daniele Silva, da mesma equipe; a Wikipédia e o FloGrappling identificam a campeã como Daniele Piermatei."
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Andrade",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Hannette Staack",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece na lista da IBJJF com o sobrenome Quadros."
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Poliana Lago",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Mirela Cortes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Gabriel Moraes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Fernando Vieira",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Mário Reis",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Daniel Moraes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Marcelo Garcia",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Braulio Estima",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Roger Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2004,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Fabrício Werdum",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "",
           "checagem": "conferido",
@@ -758,10 +2019,307 @@
           "nota": ""
         },
         {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Daniele Piermatei",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Andrade",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Leka Vieira (Alessandra Vieira)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Poliana Lago",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Rosângela Conceição",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Samuel Braga",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Bibiano Fernandes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Fredson Paixão",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Celso Vinicius",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "André Galvão",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Ronaldo Jacaré (Ronaldo Souza)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Roger Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Francisco Fernandes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2006,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Michelle Nicolini",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Letícia Ribeiro",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Kyra Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Caroline de Lazzerok",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Luzia Fernandes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "A Wikipédia grafa Luiza; a IBJJF grafa Luzia, também no pódio de 2013 e 2014."
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Daniel Otero",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Bibiano Fernandes",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Celso Vinicius",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Marcelo Garcia",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Braulio Estima",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Roger Gracie",
+          "local": "Rio de Janeiro, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Gabriel Gonzaga",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "",
           "checagem": "conferido",
@@ -783,6 +2341,116 @@
           "ano": 2007,
           "genero": "M",
           "prova": "Absoluto masculino",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Michelle Nicolini",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Hannette Staack",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece na lista da IBJJF com o sobrenome Quadros."
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Robson Moura",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Lucas Lepri",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Lucas Leite",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Rômulo Barral",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Superpesado",
           "campeao": "Roger Gracie",
           "local": "Long Beach, EUA",
           "detalhe": "",
@@ -813,10 +2481,318 @@
           "nota": ""
         },
         {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Mirian Cerqueira",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Andrade",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece na lista da IBJJF como Bianca Barreto."
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Kyra Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Hannette Staack",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Ana Laura Cordeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Gabi Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Caio Terra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Samuel Braga",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Celso Vinicius",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Sérgio Moraes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "André Galvão",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Antônio Braga Neto",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2009,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Letícia Ribeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Andrade",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece na lista da IBJJF como Bianca Barreto."
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Luanna Alzuguir",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Hannette Staack",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Guilherme Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Michael Langhi",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Marcelo Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Rômulo Barral",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Braulio Estima",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Gabriel Vella",
           "local": "Long Beach, EUA",
           "detalhe": "",
           "checagem": "conferido",
@@ -846,6 +2822,160 @@
           "nota": ""
         },
         {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Letícia Ribeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Andrade",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": "Aparece na lista da IBJJF como Bianca Barreto."
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Kyra Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Michelle Nicolini",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Gabi Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Pablo Silva",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rafael Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Michael Langhi",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Marcelo Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Tarsis Humphreys",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Bernardo Faria",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Rodrigo Cavaca",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2011,
           "genero": "F",
           "prova": "Absoluto feminino",
@@ -868,6 +2998,171 @@
           "nota": ""
         },
         {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Letícia Ribeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Michelle Nicolini",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Luanna Alzuguir",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Hannette Staack",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Talita Nogueira",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Gabi Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "Categoria disputada por faixas-marrons e pretas juntas",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Guilherme Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rafael Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Gilbert Burns",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Marcelo Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Sérgio Moraes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Rodolfo Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Léo Nogueira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Antônio Braga Neto",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2012,
           "genero": "F",
           "prova": "Absoluto feminino",
@@ -890,6 +3185,171 @@
           "nota": ""
         },
         {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Letícia Ribeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Michelle Nicolini",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Luanna Alzuguir",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Fernanda Mazzelli",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Gabi Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Guilherme Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rafael Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Otávio Souza",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Rômulo Barral",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Rodolfo Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Léo Nogueira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2012,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2013,
           "genero": "F",
           "prova": "Absoluto feminino",
@@ -912,6 +3372,171 @@
           "nota": ""
         },
         {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Gezary Matuda",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Marina Ribeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Luanna Alzuguir",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Michelle Nicolini",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Andresa Correa",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Caio Terra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Gabriel Moraes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Augusto Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Otávio Souza",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Rômulo Barral",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Rodolfo Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Bernardo Faria",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2014,
           "genero": "F",
           "prova": "Absoluto feminino",
@@ -926,6 +3551,165 @@
           "ano": 2014,
           "genero": "M",
           "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Gezary Matuda",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Michelle Nicolini",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Ana Laura Cordeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Andresa Correa",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Guilherme Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rafael Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Lucas Lepri",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Rômulo Barral",
+          "local": "Long Beach, EUA",
+          "detalhe": "Herdou o ouro de Braulio Estima, punido por doping",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Braulio Estima Stripped of 2014 IBJJF Title, Suspended 2 Years After Testing Positive",
+              "url": "https://www.sherdog.com/news/news/Braulio-Estima-Stripped-of-2014-IBJJF-Title-Suspended-2-Years-After-Testing-Positive-77535"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "André Galvão",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Rodolfo Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "M",
+          "prova": "Pesadíssimo",
           "campeao": "Buchecha (Marcus Almeida)",
           "local": "Long Beach, EUA",
           "detalhe": "",
@@ -945,9 +3729,316 @@
           "nota": ""
         },
         {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Luiza Monteiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Ana Laura Cordeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Fernanda Mazzelli",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Paulo Miyao",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rafael Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Michael Langhi",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Claudio Calasans",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Bernardo Faria",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Gabriel Lucas",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2016,
           "genero": "M",
           "prova": "Absoluto masculino",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Gezary Matuda",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Monique Elias",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Andresa Correa",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Fernanda Mazzelli",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Ary Farias",
+          "local": "Long Beach, EUA",
+          "detalhe": "Herdou o ouro de Paulo Miyao, punido por doping",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazilian Jiu-Jitsu Athlete, Paulo Miyao, Accepts Sanction for Anti-Doping Rule Violation",
+              "url": "https://www.usada.org/?p=41226"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rafael Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Lucas Lepri",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Otávio Souza",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "André Galvão",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Alexandro Ceconi",
+          "local": "Long Beach, EUA",
+          "detalhe": "Herdou o ouro de Léo Nogueira, punido por doping",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2016 World Champion Leo Nogueira Fails Doping Test, Stripped Of Medal",
+              "url": "https://www.flograppling.com/articles/5063162-2016-world-champion-leo-nogueira-fails-doping-test-stripped-of-medal"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "M",
+          "prova": "Pesadíssimo",
           "campeao": "Buchecha (Marcus Almeida)",
           "local": "Long Beach, EUA",
           "detalhe": "",
@@ -978,6 +4069,160 @@
           "nota": ""
         },
         {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Talita Alencar",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Luiza Monteiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Ana Carolina Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Nathiely de Jesus",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Claudia Doval",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Tayane Porfírio",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Lucas Lepri",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Gabriel Arges",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "André Galvão",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Nicholas Meregali",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Erberth Santos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2018,
           "genero": "F",
           "prova": "Absoluto feminino",
@@ -993,6 +4238,149 @@
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Amanda Monteiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Karen Antunes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Ana Carolina Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Claudia Doval",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Nathiely de Jesus",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Bruno Malfacine",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Lucas Lepri",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Isaque Bahiense",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Lucas Barbosa",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Felipe Pena",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Mahamed Aly",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Buchecha (Marcus Almeida)",
           "local": "Long Beach, EUA",
           "detalhe": "",
           "checagem": "conferido",
@@ -1022,11 +4410,181 @@
           "nota": ""
         },
         {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Galo",
+          "campeao": "Mayssa Bastos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Ana Carolina Schmitt",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Ana Carolina Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Andressa Cintra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Nathiely de Jesus",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Claudia Doval",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "João Miyao",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Matheus Gabriel",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Lucas Lepri",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Gabriel Arges",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Felipe Pena",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "Herdou o ouro de Kaynan Duarte, punido por doping",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Kaynan Duarte Suspended, Stripped Of IBJJF World Title For Doping",
+              "url": "https://www.flograppling.com/articles/6684987-kaynan-duarte-suspended-stripped-of-ibjjf-world-title-for-doping"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Nicholas Meregali",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2021,
           "genero": "F",
           "prova": "Absoluto feminino",
           "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
-          "local": "",
+          "local": "Anaheim, EUA",
           "detalhe": "",
           "checagem": "conferido",
           "fontes": [],
@@ -1037,7 +4595,7 @@
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Fellipe Andrew",
-          "local": "",
+          "local": "Anaheim, EUA",
           "detalhe": "Herdou o ouro depois que Felipe Pena, vencedor da final, foi punido por doping",
           "checagem": "conferido",
           "fontes": [
@@ -1047,6 +4605,182 @@
             }
           ],
           "nota": "Os dois são brasileiros."
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Galo",
+          "campeao": "Mayssa Bastos",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Anna Rodrigues",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Gabi McComb (Gabrielle McComb)",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Andressa Cintra",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Ana Carolina Vieira",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Melissa Cueto",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Diego Pato (Diego Oliveira Batista)",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Fabrício Andrey",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Renato Canuto",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Tainan Dalpra",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Gustavo Batista",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Kaynan Duarte",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Erich Munis",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Victor Hugo",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
         },
         {
           "ano": 2022,
@@ -1071,6 +4805,160 @@
           "nota": ""
         },
         {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Galo",
+          "campeao": "Mayssa Bastos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Anna Rodrigues",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Basílio",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Andressa Cintra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Ana Carolina Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Larissa Dias",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Thalison Soares",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Meyram Maquiné",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Tainan Dalpra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Leandro Lo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Kaynan Duarte",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Erich Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Victor Hugo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2023,
           "genero": "F",
           "prova": "Absoluto feminino",
@@ -1085,6 +4973,160 @@
           "ano": 2023,
           "genero": "M",
           "prova": "Absoluto masculino",
+          "campeao": "Victor Hugo",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Galo",
+          "campeao": "Mayssa Bastos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Bianca Basílio",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Andressa Cintra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Melissa Cueto",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Lucas Pinheiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Diego Pato (Diego Oliveira Batista)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Samuel Nagai",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Johnatha Alves",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Jansen Gomes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Gustavo Batista",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Pesado",
+          "campeao": "Fellipe Andrew",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Erich Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2023,
+          "genero": "M",
+          "prova": "Pesadíssimo",
           "campeao": "Victor Hugo",
           "local": "Long Beach, EUA",
           "detalhe": "",
@@ -1115,6 +5157,171 @@
           "nota": ""
         },
         {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Galo",
+          "campeao": "Mayssa Bastos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Pluma",
+          "campeao": "Thamires Aquino",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Nathalie Ribeiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Luiza Monteiro",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Andressa Cintra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Thamara Ferreira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Tamiris Fernanda da Silva",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Galo",
+          "campeao": "Carlos Alberto Oliveira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Diego Pato (Diego Oliveira Batista)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "Meyram Maquiné",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Mica Galvão (Micael Galvão)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Jackson Nagai",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Gustavo Batista",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Anderson Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2025,
           "genero": "F",
           "prova": "Absoluto feminino",
@@ -1130,6 +5337,160 @@
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Erich Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Galo",
+          "campeao": "Mayssa Bastos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Larissa Campos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Janaina Lebre",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Médio",
+          "campeao": "Thalyta Silva",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Thamara Ferreira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Larissa Dias",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Diego Pato (Diego Oliveira Batista)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Pena",
+          "campeao": "João Mendes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Matheus Gabriel",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Tainan Dalpra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Jansen Gomes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Erich Munis",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "M",
+          "prova": "Pesadíssimo",
+          "campeao": "Roosevelt Sousa",
           "local": "Long Beach, EUA",
           "detalhe": "",
           "checagem": "conferido",
@@ -1167,6 +5528,157 @@
             }
           ],
           "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Galo",
+          "campeao": "Mayssa Bastos",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship Black Belt Recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Pena",
+          "campeao": "Sabrina Gondim",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship Black Belt Recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Leve",
+          "campeao": "Janaina Lebre",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship Black Belt Recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Meio-pesado",
+          "campeao": "Thamara Ferreira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship Black Belt Recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Pesado",
+          "campeao": "Larissa Dias",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship Black Belt Recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Superpesado",
+          "campeao": "Gabi Pessanha (Gabrieli Pessanha)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "2026 World Championship Black Belt Recap",
+              "url": "https://ibjjf.com/news/2026-world-championship-black-belt-recap"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Pluma",
+          "campeao": "Diego Pato (Diego Oliveira Batista)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Leve",
+          "campeao": "Matheus Gabriel",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Médio",
+          "campeao": "Tainan Dalpra",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Meio-pesado",
+          "campeao": "Jansen Gomes",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Superpesado",
+          "campeao": "Vinicius Liberati",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
         }
       ]
     },
@@ -1177,9 +5689,9 @@
       "competicao": "Campeonato Mundial do ADCC",
       "tipo": "atleta",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "O Mundial do ADCC (Abu Dhabi Combat Club), criado em 1998 e disputado a cada dois anos desde 2001, é a principal competição de grappling sem quimono do mundo.",
-      "nota": "Lista parcial: só o absoluto; os campeões por categoria de peso ainda não estão listados. As superlutas estão em fora. Absolutos estrangeiros: Mark Kerr (2000), Dean Lister (2003), Robert Drysdale (2007) e Gordon Ryan (2019); no feminino, Adele Fornarino (2024) e Helena Crevar (2026). Não houve absoluto feminino de 2009 a 2022.",
+      "nota": "Campeões do absoluto e de cada categoria de peso. O feminino entrou em 2005, com duas categorias e o absoluto; teve quatro em 2007, duas de 2009 a 2022 e três desde 2024. Não houve absoluto feminino de 2009 a 2022. As superlutas estão em fora. Campeões do absoluto de outros países: Mark Kerr (2000), Dean Lister (2003), Robert Drysdale (2007) e Gordon Ryan (2019); no feminino, Adele Fornarino (2024) e Helena Crevar (2026).",
       "fontes": [
         {
           "titulo": "ADCC Submission Fighting World Championship",
@@ -1188,6 +5700,34 @@
         {
           "titulo": "ADCC World Championship history: every absolute division champion",
           "url": "https://www.flograppling.com/articles/16076287-adcc-world-championship-history-every-absolute-division-champion"
+        },
+        {
+          "titulo": "Every Men's -66kg ADCC Champion In History",
+          "url": "https://www.flograppling.com/articles/16095767-adcc-world-championship-all-time-winners-list-mens-66kg"
+        },
+        {
+          "titulo": "ADCC World Championships: Every Champion In History, Men's -77kg",
+          "url": "https://www.flograppling.com/articles/16095814-adcc-world-championships-every-champion-in-history-mens-77kg"
+        },
+        {
+          "titulo": "ADCC World Championship: All-Time Champions List, Men's -88kg",
+          "url": "https://www.flograppling.com/articles/16095820-adcc-world-championship-all-time-champions-list-mens-88kg"
+        },
+        {
+          "titulo": "All-Time Winners At -99KG At ADCC World Championship",
+          "url": "https://www.flograppling.com/articles/12558492-all-time-winners-at-99kg-at-adcc-world-championship"
+        },
+        {
+          "titulo": "Who Are The Reigning Champions At The ADCC World Championship?",
+          "url": "https://www.flograppling.com/articles/16049080-who-are-the-reigning-champions-at-the-adcc-world-championship"
+        },
+        {
+          "titulo": "ADCC Worlds 2024: All-Time Winners At +99KG",
+          "url": "https://www.flograppling.com/articles/12603893-adcc-worlds-2024-all-time-winners-at-99kg"
+        },
+        {
+          "titulo": "A Look Back: Here's Every Female Champion In ADCC World Championship History",
+          "url": "https://www.flograppling.com/articles/16095464-adcc-world-championship-2026-history-female-champions"
         }
       ],
       "titulos": [
@@ -1195,6 +5735,50 @@
           "ano": 1998,
           "genero": "M",
           "prova": "Absoluto masculino",
+          "campeao": "Mario Sperry",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Alexandre Soca (Alexandre Freitas)",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Renzo Gracie",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Rodrigo Gracie",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "Até 99 kg",
           "campeao": "Mario Sperry",
           "local": "Abu Dhabi, Emirados Árabes Unidos",
           "detalhe": "",
@@ -1214,11 +5798,154 @@
           "nota": ""
         },
         {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Royler Gracie",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 1999,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Jean Jacques Machado",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Royler Gracie",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Renzo Gracie",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Saulo Ribeiro",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2000,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Ricardo Arona",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2001,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Ricardo Arona",
           "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Royler Gracie",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Márcio Feitosa",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2001,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Ricardo Arona",
+          "local": "Abu Dhabi, Emirados Árabes Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Léo Vieira",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Marcelo Garcia",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Saulo Ribeiro",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2003,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Márcio Pé de Pano (Márcio Cruz)",
+          "local": "São Paulo, Brasil",
           "detalhe": "",
           "checagem": "conferido",
           "fontes": [],
@@ -1247,10 +5974,153 @@
           "nota": ""
         },
         {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Até 60 kg",
+          "campeao": "Kyra Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "F",
+          "prova": "Acima de 60 kg",
+          "campeao": "Juliana Borges",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Léo Vieira",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Marcelo Garcia",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Ronaldo Jacaré (Ronaldo Souza)",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2005,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Roger Gracie",
+          "local": "Long Beach, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2007,
           "genero": "F",
           "prova": "Absoluto feminino",
           "campeao": "Hannette Staack",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Até 60 kg",
+          "campeao": "Kyra Gracie",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Até 67 kg",
+          "campeao": "Hannette Staack",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Rani Yahya",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Marcelo Garcia",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Demian Maia",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Trenton, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Fabrício Werdum",
           "local": "Trenton, EUA",
           "detalhe": "",
           "checagem": "conferido",
@@ -1269,10 +6139,153 @@
           "nota": ""
         },
         {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Até 60 kg",
+          "campeao": "Luanna Alzuguir",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Acima de 60 kg",
+          "campeao": "Hannette Staack",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Rafael Mendes",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Pablo Popovitch",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Braulio Estima",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Xande Ribeiro (Alexandre Ribeiro)",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Fabrício Werdum",
+          "local": "Barcelona, Espanha",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2011,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "André Galvão",
+          "local": "Nottingham, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Até 60 kg",
+          "campeao": "Kyra Gracie",
+          "local": "Nottingham, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "F",
+          "prova": "Acima de 60 kg",
+          "campeao": "Gabi Garcia",
+          "local": "Nottingham, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Rafael Mendes",
+          "local": "Nottingham, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Marcelo Garcia",
+          "local": "Nottingham, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "André Galvão",
+          "local": "Nottingham, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2011,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Vinny Magalhães",
           "local": "Nottingham, Inglaterra",
           "detalhe": "",
           "checagem": "conferido",
@@ -1291,10 +6304,142 @@
           "nota": ""
         },
         {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Até 60 kg",
+          "campeao": "Michelle Nicolini",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Acima de 60 kg",
+          "campeao": "Gabi Garcia",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Kron Gracie",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Rômulo Barral",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "João Assis",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Pequim, China",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2015,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Claudio Calasans",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Acima de 60 kg",
+          "campeao": "Ana Laura Cordeiro",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Davi Ramos",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Yuri Simões",
+          "local": "São Paulo, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Rodolfo Vieira",
           "local": "São Paulo, Brasil",
           "detalhe": "",
           "checagem": "conferido",
@@ -1313,10 +6458,142 @@
           "nota": ""
         },
         {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Até 60 kg",
+          "campeao": "Bia Mesquita (Beatriz Mesquita)",
+          "local": "Espoo, Finlândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Acima de 60 kg",
+          "campeao": "Gabi Garcia",
+          "local": "Espoo, Finlândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Rubens Cobrinha (Rubens Charles)",
+          "local": "Espoo, Finlândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Yuri Simões",
+          "local": "Espoo, Finlândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Buchecha (Marcus Almeida)",
+          "local": "Espoo, Finlândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Até 60 kg",
+          "campeao": "Bianca Basílio",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Acima de 60 kg",
+          "campeao": "Gabi Garcia",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Augusto Mendes",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Até 88 kg",
+          "campeao": "Matheus Diniz",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Kaynan Duarte",
+          "local": "Anaheim, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2022,
           "genero": "M",
           "prova": "Absoluto masculino",
           "campeao": "Yuri Simões",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Diogo Reis",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Kaynan Duarte",
           "local": "Las Vegas, EUA",
           "detalhe": "",
           "checagem": "conferido",
@@ -1335,6 +6612,72 @@
           "nota": ""
         },
         {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Até 65 kg",
+          "campeao": "Ana Carolina Vieira",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "F",
+          "prova": "Acima de 65 kg",
+          "campeao": "Rafaela Guedes",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Diogo Reis",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Até 77 kg",
+          "campeao": "Mica Galvão (Micael Galvão)",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Até 99 kg",
+          "campeao": "Kaynan Duarte",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Felipe Pena",
+          "local": "Las Vegas, EUA",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
           "ano": 2026,
           "genero": "M",
           "prova": "Absoluto masculino",
@@ -1343,6 +6686,54 @@
           "detalhe": "Primeiro bicampeão do absoluto na história do ADCC",
           "checagem": "conferido",
           "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Até 65 kg",
+          "campeao": "Ana Carolina Vieira",
+          "local": "Cracóvia, Polônia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "BJJ Competition in 2026: ADCC Results, UFC BJJ 11 & Rules",
+              "url": "https://www.elitesports.com/blogs/news/bjj-competition-2026"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Até 66 kg",
+          "campeao": "Kennedy Maciel",
+          "local": "Cracóvia, Polônia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "BJJ Competition in 2026: ADCC Results, UFC BJJ 11 & Rules",
+              "url": "https://www.elitesports.com/blogs/news/bjj-competition-2026"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "Acima de 99 kg",
+          "campeao": "Victor Hugo",
+          "local": "Cracóvia, Polônia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "BJJ Competition in 2026: ADCC Results, UFC BJJ 11 & Rules",
+              "url": "https://www.elitesports.com/blogs/news/bjj-competition-2026"
+            }
+          ],
           "nota": ""
         }
       ]
@@ -1899,8 +7290,8 @@
       "motivo": "O Mundial da WAKO (amador) não entrou: não localizei resultados oficiais que confirmem campeões brasileiros. Títulos de entidades paralelas ou de eventos (WGP Kickboxing, cinturão interino WAKO PRO, ICO e outras) ficam fora, como o tetracampeonato de Kelson Barbosa pela ICO (2025)."
     },
     {
-      "nome": "Jiu-jitsu: categorias de peso e outros mundiais",
-      "motivo": "Os campeões mundiais por peso da IBJJF (centenas de brasileiros) ainda não foram listados. Mundiais de outras entidades (como a CBJJE) e o Mundial sem quimono da IBJJF ficam fora."
+      "nome": "Jiu-jitsu: outros mundiais",
+      "motivo": "Mundiais de outras entidades (como a CBJJE) e o Mundial sem quimono da IBJJF ficam fora."
     },
     {
       "nome": "ADCC: superlutas",
@@ -1949,6 +7340,26 @@
     {
       "nome": "Natalia Coelho, Women's Physique Olympia (2022, 2025 e 2026)",
       "motivo": "Tem cidadania brasileira e americana, nasceu em Nova York e cresceu no Rio, mas compete pelos Estados Unidos nos resultados oficiais do Olympia; pelo critério do site, conta só quem compete pelo Brasil."
+    },
+    {
+      "nome": "Jiu-jitsu: Mackenzie Dern, pena (2015 e 2016)",
+      "motivo": "Nascida nos EUA e com dupla nacionalidade; as listas divergem sobre o país que ela representou."
+    },
+    {
+      "nome": "Jiu-jitsu: João Roque, pluma (1997)",
+      "motivo": "Nasceu em Angola e é registrado como campeão angolano."
+    },
+    {
+      "nome": "Jiu-jitsu: Robert Drysdale, pesado (2005)",
+      "motivo": "Registrado pelos Estados Unidos."
+    },
+    {
+      "nome": "Jiu-jitsu: títulos cassados por doping",
+      "motivo": "Gabi Garcia (absoluto, 2013), Braulio Estima (meio-pesado, 2014), Paulo Miyao (pluma, 2016), Léo Nogueira (superpesado, 2016), Tayane Porfírio (2018), Kaynan Duarte (pesado, 2019), Felipe Pena (absoluto, 2021), Mica Galvão (leve, 2022) e Yatan Bueno (pesadíssimo, 2024)."
+    },
+    {
+      "nome": "ADCC: Mackenzie Dern, até 60 kg (2015)",
+      "motivo": "Nascida nos EUA e com dupla nacionalidade; é registrada pelos EUA nas listas de campeões."
     }
   ]
 }

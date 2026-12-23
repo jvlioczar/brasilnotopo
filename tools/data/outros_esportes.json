@@ -12,7 +12,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "A Federação Internacional de Rafting (IRF) organiza o Campeonato Mundial, a competição de maior nível do esporte. Desde 2010 as edições alternam botes de seis remadores (R6) e de quatro (R4). O título de cada categoria é o da classificação geral, que soma as provas de sprint, confronto direto, slalom e descida.",
-      "nota": "Só entra a categoria adulta (open); sub-19, sub-23 e master ficam fora. Lucas Paulino da Silva, o Core, esteve nos nove títulos masculinos. Faltam conferir os campeões masculinos de 2024 (Banja Luka, Bósnia e Herzegovina) e 2025 (Kampar, Malásia).",
+      "nota": "Só entra a categoria adulta (open); sub-19, sub-23 e master ficam fora. Lucas Paulino da Silva, o Core, esteve nos nove títulos masculinos. Os campeões gerais de 2024 (Banja Luka, Bósnia e Herzegovina) e 2025 (Rio Kampar, Malásia) não foram encontrados: a federação não publicou os resultados no site.",
       "fontes": [
         {
           "titulo": "medals top 3 as on website 2022",
@@ -494,7 +494,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "A Federação Mundial de Queda de Braço (WAF) organiza o Campeonato Mundial, disputado por categoria de peso e, em cada uma, com a mão direita e com a esquerda: cada mão dá um título.",
-      "nota": "Lista incompleta: foram conferidas só as edições de 1995 e 1998 e, nas demais, apenas a categoria mais pesada. Ficam fora as categorias master, júnior e para atletas com deficiência, em que brasileiros também venceram.",
+      "nota": "Vencedores adultos conferidos nas listas de resultados de 1979 a 2026, por peso e por mão. A federação se chamava WAWF antes de adotar o nome WAF, e até o começo dos anos 1980 só se disputava a mão direita. Sem ouro brasileiro adulto nas listas de 1979, 1986 a 1989, 1992, 1994, 1996, 1999 a 2001, 2003 a 2005, 2011, 2012 e 2023 a 2026. De 1983 há só resultados parciais, e 1984 e 2020 não tiveram disputa. Várias listas dos anos 2000 não informam o país, e nelas os brasileiros foram reconhecidos pelo nome. Ficam fora as categorias master, júnior e para atletas com deficiência, em que brasileiros também venceram, e os mundiais da World Armsport Federation, entidade rival entre 1998 e 2005.",
       "fontes": [
         {
           "titulo": "World Armwrestling Championship",
@@ -507,9 +507,425 @@
         {
           "titulo": "1998 WAF World Championships",
           "url": "https://web.archive.org/web/20170429125851/http://www.cawf.ca/1998worlds.html"
+        },
+        {
+          "titulo": "WAF World Results 1990-1999",
+          "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+        },
+        {
+          "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+          "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+        },
+        {
+          "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+          "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+        },
+        {
+          "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+          "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+        },
+        {
+          "titulo": "WAF World Championships Results 2020-Present – The Armwrestling Archives",
+          "url": "https://www.thearmwrestlingarchives.com/waf-world-championships-results-2020-present.html"
         }
       ],
       "titulos": [
+        {
+          "ano": 1980,
+          "genero": "M",
+          "prova": "Mão direita até 100 kg",
+          "campeao": "Roger Pareja",
+          "local": "Calcutá, Índia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1980,
+          "genero": "M",
+          "prova": "Mão direita até 90 kg",
+          "campeao": "Waldemar Biscaro",
+          "local": "Calcutá, Índia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. Categoria registrada como 200 lb (90,9 kg)."
+        },
+        {
+          "ano": 1981,
+          "genero": "F",
+          "prova": "Mão direita acima de 80 kg",
+          "campeao": "Mariene Ambrozini",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1981,
+          "genero": "M",
+          "prova": "Mão direita até 100 kg",
+          "campeao": "Roger Pareja",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1981,
+          "genero": "F",
+          "prova": "Mão direita até 40 kg",
+          "campeao": "Cristiani Romagnolli",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. Única competidora listada na categoria."
+        },
+        {
+          "ano": 1981,
+          "genero": "M",
+          "prova": "Mão direita até 45 kg",
+          "campeao": "Nilson Costa Araujo",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1981,
+          "genero": "M",
+          "prova": "Mão direita até 50 kg",
+          "campeao": "José Cândido Pereira Lima Jr.",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. Grafado Jose Candido Perreira Lima Jr. no resultado."
+        },
+        {
+          "ano": 1981,
+          "genero": "F",
+          "prova": "Mão direita até 50 kg",
+          "campeao": "Maria D. Paiva",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1981,
+          "genero": "M",
+          "prova": "Mão direita até 55 kg",
+          "campeao": "Aparecido Costa Esteves",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1981,
+          "genero": "F",
+          "prova": "Mão direita até 55 kg",
+          "campeao": "Maria Colis Jorge",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1981,
+          "genero": "F",
+          "prova": "Mão direita até 60 kg",
+          "campeao": "Aparecida M. N. Martinez",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1981,
+          "genero": "F",
+          "prova": "Mão direita até 80 kg",
+          "campeao": "Dulce V. Souza",
+          "local": "Brasília, Brasil",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. Única competidora listada na categoria."
+        },
+        {
+          "ano": 1982,
+          "genero": "M",
+          "prova": "Mão direita até 100 kg",
+          "campeao": "Fausto Aparecido Simplicio",
+          "local": "Syracuse, Estados Unidos",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. A lista de 1982 não informa países. O resultado traz Fauste Simplico, identificado aqui pelo bronze de 1981, em que aparece como brasileiro."
+        },
+        {
+          "ano": 1982,
+          "genero": "M",
+          "prova": "Mão direita até 55 kg",
+          "campeao": "José Cândido Pereira Lima Jr.",
+          "local": "Syracuse, Estados Unidos",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. A lista de 1982 não informa países. O resultado traz Jose Lima, identificado aqui pelo título de 1981; a identificação não tem segunda fonte."
+        },
+        {
+          "ano": 1982,
+          "genero": "F",
+          "prova": "Mão direita até 55 kg",
+          "campeao": "Maria Colis Jorge",
+          "local": "Syracuse, Estados Unidos",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. A lista de 1982 não informa países. O resultado traz Maria Calis, identificada aqui pelo título de 1981 na mesma categoria."
+        },
+        {
+          "ano": 1985,
+          "genero": "M",
+          "prova": "Mão direita até 100 kg",
+          "campeao": "Roger Pareja",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1985,
+          "genero": "F",
+          "prova": "Mão direita até 55 kg",
+          "campeao": "Aparecida Colis Jorge",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. Grafada Aparecido Colis Jorge nesta prova."
+        },
+        {
+          "ano": 1985,
+          "genero": "F",
+          "prova": "Mão direita até 60 kg",
+          "campeao": "Aparecida Orlando",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. Grafada Aparecido Orlando nesta prova."
+        },
+        {
+          "ano": 1985,
+          "genero": "M",
+          "prova": "Mão esquerda até 100 kg",
+          "campeao": "Roger Pareja",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1985,
+          "genero": "F",
+          "prova": "Mão esquerda até 60 kg",
+          "campeao": "Aparecida Colis Jorge",
+          "local": "Cidade do México, México",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF."
+        },
+        {
+          "ano": 1990,
+          "genero": "M",
+          "prova": "Mão direita até 100 kg",
+          "campeao": "José Carlos Vidal",
+          "local": "Houston, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Results 1990-1999 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+            },
+            {
+              "titulo": "1990 World Armwrestling Championships – resultados",
+              "url": "https://web.archive.org/web/2016/http://www.cawf.ca/1990worlds.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1991,
+          "genero": "M",
+          "prova": "Mão direita até 110 kg",
+          "campeao": "Roberto Pareja",
+          "local": "Netanya, Israel",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "WAF World Results 1990-1999 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+            }
+          ],
+          "nota": "A lista de 1991 o registra pelo Brasil, como as de 1981 e 1993; as de 1985, 1986, 1988 e 1990 o registram pela Bolívia. Falta segunda fonte para a representação em 1991."
+        },
+        {
+          "ano": 1993,
+          "genero": "M",
+          "prova": "Mão direita até 100 kg",
+          "campeao": "José Carlos Vidal",
+          "local": "Edmonton, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Results 1990-1999 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+            },
+            {
+              "titulo": "1993 World Armwrestling Championships – resultados",
+              "url": "https://web.archive.org/web/2016/http://www.cawf.ca/1993worlds.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 1993,
+          "genero": "M",
+          "prova": "Mão esquerda até 100 kg",
+          "campeao": "José Carlos Vidal",
+          "local": "Edmonton, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Results 1990-1999 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+            },
+            {
+              "titulo": "1993 World Armwrestling Championships – resultados",
+              "url": "https://web.archive.org/web/2016/http://www.cawf.ca/1993worlds.html"
+            }
+          ],
+          "nota": ""
+        },
         {
           "ano": 1995,
           "genero": "F",
@@ -544,6 +960,22 @@
           "nota": ""
         },
         {
+          "ano": 1997,
+          "genero": "M",
+          "prova": "Mão esquerda até 90 kg",
+          "campeao": "Márcio Barbosa",
+          "local": "Guwahati, Índia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Results 1990-1999 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+            }
+          ],
+          "nota": "Grafado Marcio Barboza no resultado."
+        },
+        {
           "ano": 1998,
           "genero": "F",
           "prova": "Mão direita até 45 kg",
@@ -572,9 +1004,14 @@
           "campeao": "Valdomiro Souza",
           "local": "Thunder Bay, Canadá",
           "detalhe": "",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "Grafado Valdomino Sousa no resultado; um Valdomiro Souza venceu a categoria para atletas com deficiência no mesmo mundial."
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Results 1990-1999",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+            }
+          ],
+          "nota": "Grafado Valdomino Sousa nas duas listas de resultados."
         },
         {
           "ano": 1998,
@@ -619,6 +1056,478 @@
           "checagem": "conferido",
           "fontes": [],
           "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Mão direita até 110 kg",
+          "campeao": "Márcio Barbosa",
+          "local": "Springfield, Estados Unidos",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": "A lista de 2002 traz o nome sem país; a identificação com o campeão de 1995, 1997 e 1998 não tem segunda fonte."
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Mão direita até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Manchester, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": "A lista desta edição não informa países; a mesma fonte a registra pelo Brasil em 2007."
+        },
+        {
+          "ano": 2006,
+          "genero": "M",
+          "prova": "Mão esquerda até 110 kg",
+          "campeao": "Wagner Bortolato",
+          "local": "Manchester, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": "A lista desta edição não informa países; a mesma fonte o registra pelo Brasil em 2007."
+        },
+        {
+          "ano": 2006,
+          "genero": "F",
+          "prova": "Mão esquerda até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Manchester, Inglaterra",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": "A lista desta edição não informa países; a mesma fonte a registra pelo Brasil em 2007."
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Mão direita até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Veliko Tarnovo, Bulgária",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2007,
+          "genero": "F",
+          "prova": "Mão esquerda até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Veliko Tarnovo, Bulgária",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2008,
+          "genero": "F",
+          "prova": "Mão direita acima de 80 kg",
+          "campeao": "Jocilene Bassanelli",
+          "local": "Kelowna, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": "A lista desta edição não informa países; a mesma fonte a registra pelo Brasil em 2010."
+        },
+        {
+          "ano": 2008,
+          "genero": "M",
+          "prova": "Mão esquerda até 110 kg",
+          "campeao": "Wagner Bortolato",
+          "local": "Kelowna, Canadá",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            }
+          ],
+          "nota": "A lista desta edição não informa países; a mesma fonte o registra pelo Brasil em 2007."
+        },
+        {
+          "ano": 2009,
+          "genero": "F",
+          "prova": "Mão direita até 55 kg",
+          "campeao": "Chris Rejane",
+          "local": "Rosolina Mare, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            },
+            {
+              "titulo": "2009 World Armwrestling Championships – resultados",
+              "url": "https://web.archive.org/web/2016/http://www.cawf.ca/2009worlds.html"
+            }
+          ],
+          "nota": "Grafada Chis Rejane no resultado; aparece como Rejane De Souza Chris em edições posteriores."
+        },
+        {
+          "ano": 2009,
+          "genero": "M",
+          "prova": "Mão esquerda até 110 kg",
+          "campeao": "Wagner Bortolato",
+          "local": "Rosolina Mare, Itália",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            },
+            {
+              "titulo": "2009 World Armwrestling Championships – resultados",
+              "url": "https://web.archive.org/web/2016/http://www.cawf.ca/2009worlds.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2010,
+          "genero": "M",
+          "prova": "Mão esquerda até 110 kg",
+          "campeao": "Wagner Bortolato",
+          "local": "Mesquite, Estados Unidos",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": "Grafado Vagner Bortolato no resultado."
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Mão direita até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Gdynia, Polônia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2013,
+          "genero": "F",
+          "prova": "Mão esquerda até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Gdynia, Polônia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Mão direita até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Vilnius, Lituânia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2014,
+          "genero": "F",
+          "prova": "Mão esquerda até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Vilnius, Lituânia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Mão direita até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Kuala Lumpur, Malásia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2015,
+          "genero": "F",
+          "prova": "Mão esquerda até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Kuala Lumpur, Malásia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Mão direita até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Blagoevgrad, Bulgária",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2016,
+          "genero": "F",
+          "prova": "Mão esquerda até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Blagoevgrad, Bulgária",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Mão direita até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Budapeste, Hungria",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2017,
+          "genero": "F",
+          "prova": "Mão esquerda até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Budapeste, Hungria",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Mão direita até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Antália, Turquia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2018,
+          "genero": "F",
+          "prova": "Mão esquerda até 70 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Antália, Turquia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Mão direita até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Constança, Romênia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2019,
+          "genero": "F",
+          "prova": "Mão esquerda até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Constança, Romênia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF Results 2010-2019 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-results-2010-2019.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Mão direita até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Bucareste, Romênia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Championships Results 2020-Present – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-championships-results-2020-present.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Mão esquerda até 80 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Bucareste, Romênia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Championships Results 2020-Present – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-championships-results-2020-present.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Mão direita até 90 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Antália, Turquia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Championships Results 2020-Present – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-championships-results-2020-present.html"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2022,
+          "genero": "F",
+          "prova": "Mão esquerda até 90 kg",
+          "campeao": "Gabriela Vasconcelos",
+          "local": "Antália, Turquia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "WAF World Championships Results 2020-Present – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/waf-world-championships-results-2020-present.html"
+            }
+          ],
+          "nota": ""
         }
       ]
     },
@@ -631,9 +1540,9 @@
       "competicao": "Campeonato Mundial de Powerlifting (IPF)",
       "tipo": "atleta",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "A Federação Internacional de Powerlifting (IPF), que leva o esporte aos Jogos Mundiais, organiza dois mundiais adultos por ano: o equipado, com roupas de apoio, e o clássico, sem elas. Os dois contam, cada um por categoria de peso.",
-      "nota": "O Brasil não tem campeão mundial adulto no masculino; Eric Oishi (2008) e David Coimbra (2017) foram prata. Cicera Tavares foi prata no equipado em 2014, 2016, 2017 e 2025. Falta conferir por completo o equipado feminino de 2022 a 2026.",
+      "nota": "Conferidos no banco de resultados Goodlift todos os mundiais adultos de 2008 a 2026, equipados e clássicos. O Brasil não tem campeão mundial adulto no masculino; Eric Oishi (2008) e David Coimbra (2017) foram prata. Cicera Tavares foi prata no equipado em 2014, 2016, 2017, 2025 e 2026.",
       "fontes": [
         {
           "titulo": "List of IPF world champions in powerlifting (equipped)",
@@ -646,6 +1555,14 @@
         {
           "titulo": "Ana Castellain",
           "url": "https://goodlift.info/lifter.php?lid=5936"
+        },
+        {
+          "titulo": "World Open Women's Championships 2021",
+          "url": "https://goodlift.info/onecompetition.php?lid=0&cid=611"
+        },
+        {
+          "titulo": "Goodlift: competitions",
+          "url": "https://goodlift.info/competitions.php?year=2021"
         }
       ],
       "titulos": [
@@ -708,6 +1625,22 @@
             }
           ],
           "nota": ""
+        },
+        {
+          "ano": 2021,
+          "genero": "F",
+          "prova": "Equipado até 57 kg",
+          "campeao": "Erica Bueno",
+          "local": "Stavanger, Noruega",
+          "detalhe": "Total de 548,5 kg.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "World Open Women's Championships",
+              "url": "https://goodlift.info/onecompetition.php?lid=0&cid=611"
+            }
+          ],
+          "nota": ""
         }
       ]
     },
@@ -720,9 +1653,9 @@
       "competicao": "Campeonato Mundial de Tiro (ISSF)",
       "tipo": "atleta",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "A Federação Internacional de Tiro Esportivo (ISSF) organiza o Campeonato Mundial, o de maior nível do tiro com carabina, pistola e espingarda. Contam também as provas que não são olímpicas, como a pistola de fogo central, e as provas por equipes.",
-      "nota": "Em 2010 Júlio Almeida também foi prata na prova individual da pistola de fogo central. Brasileiros venceram no júnior (Leonardo Lustoza, fossa olímpica, 2019), que não conta aqui. Não foram conferidos os mundiais de espingarda de 2021 a 2026.",
+      "nota": "Em 2010 Júlio Almeida também foi prata na prova individual da pistola de fogo central. Brasileiros venceram no júnior (Leonardo Lustoza, fossa olímpica, 2019), que não conta aqui. Conferidos os mundiais de 2022, 2023, 2025 e 2026, inclusive os de espingarda: nenhum ouro adulto do Brasil.",
       "fontes": [
         {
           "titulo": "ISSF 25 meter center-fire pistol",
@@ -731,6 +1664,18 @@
         {
           "titulo": "ISSF World Shooting Championships",
           "url": "https://en.wikipedia.org/wiki/ISSF_World_Shooting_Championships"
+        },
+        {
+          "titulo": "Results Book – ISSF World Championship Shotgun Athens 2025",
+          "url": "https://backoffice.issf-sports.org/media/calendar/2025/3332/completeresult/WCH-SH-Athens-2025-Results-Book.pdf"
+        },
+        {
+          "titulo": "2022 World Shotgun Championships",
+          "url": "https://en.wikipedia.org/wiki/2022_World_Shotgun_Championships"
+        },
+        {
+          "titulo": "2026 ISSF World Shooting Championships",
+          "url": "https://en.wikipedia.org/wiki/2026_ISSF_World_Shooting_Championships"
         }
       ],
       "titulos": [
@@ -783,7 +1728,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "A Confederação Internacional de Tiro Prático (IPSC) organiza os World Shoots, campeonatos mundiais de cada arma (pistola, espingarda, carabina e Action Air). Cada divisão de equipamento dá um título, e a categoria geral é aberta a homens e mulheres.",
-      "nota": "Na pistola, o melhor brasileiro na categoria geral foi Augusto Ribas, prata na divisão Modified em 2005. Brasileiros venceram nas categorias júnior e sênior, que não contam aqui. Não foi conferido o World Shoot de espingarda de 2026, em Corinto, na Grécia.",
+      "nota": "Na pistola, o melhor brasileiro na categoria geral foi Augusto Ribas, prata na divisão Modified em 2005. Brasileiros venceram nas categorias júnior e sênior, que não contam aqui. No World Shoot de espingarda de 2026, em Corinto, na Grécia, a divisão Open foi do americano Jon Wiedell; os campeões gerais das outras divisões não foram encontrados.",
       "fontes": [
         {
           "titulo": "IPSC Shotgun World Shoots",
@@ -792,6 +1737,10 @@
         {
           "titulo": "IPSC Handgun World Shoots",
           "url": "https://en.wikipedia.org/wiki/IPSC_Handgun_World_Shoots"
+        },
+        {
+          "titulo": "2026 IPSC Shotgun World Shoot: U.S. Women's Results",
+          "url": "https://www.ssusa.org/content/2026-ipsc-shotgun-world-shoot-u-s-women-s-results/"
         }
       ],
       "titulos": [
@@ -931,13 +1880,17 @@
       "competicao": "Circuito mundial profissional (United Skim Tour)",
       "tipo": "atleta",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "O skimboard não tem federação internacional. O título mundial é o do United Skim Tour, que se apresenta como o circuito profissional mundial do esporte e dá o título ao fim de cada temporada.",
-      "nota": "Lucas Fink, do Rio de Janeiro, foi o primeiro campeão do circuito que não era dos EUA. Não foram conferidas as temporadas de 2020 e 2021 nem as campeãs femininas anteriores a 2022.",
+      "nota": "Lucas Fink, do Rio de Janeiro, foi o primeiro campeão do circuito que não era dos EUA. Em 2020 não houve campeão, por causa da pandemia; em 2021 venceu Gerardo Valencia e em 2026, Timmy Gamboa. Nenhuma brasileira venceu o circuito feminino, com campeãs desde 2013.",
       "fontes": [
         {
           "titulo": "United Skim Tour - The World's Professional Skimboard Tour",
           "url": "https://unitedskimtour.org"
+        },
+        {
+          "titulo": "Points Archive – United Skim Tour",
+          "url": "https://unitedskimtour.org/points-archive/"
         }
       ],
       "titulos": [

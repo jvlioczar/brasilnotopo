@@ -909,14 +909,18 @@
           "campeao": "Alex Klein",
           "local": "Genebra, Suíça",
           "detalhe": "Primeiro prêmio de oboé do Concurso Internacional de Genebra. Oboísta gaúcho de Porto Alegre; em 2002 ganharia também um Grammy.",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "Geneva International Music Competition – Wikipedia",
               "url": "https://en.wikipedia.org/wiki/Geneva_International_Music_Competition"
+            },
+            {
+              "titulo": "Tese da West Virginia University sobre Alex Klein",
+              "url": "https://researchrepository.wvu.edu/etd/3821"
             }
           ],
-          "nota": "A vitória consta da lista de vencedores da Wikipedia e de biografias do músico, mas não foi achada no arquivo do site oficial do concurso."
+          "nota": ""
         },
         {
           "ano": 1993,
@@ -993,6 +997,36 @@
             }
           ],
           "nota": ""
+        }
+      ],
+      "fontes": [
+        {
+          "titulo": "Geneva International Music Competition – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geneva_International_Music_Competition"
+        },
+        {
+          "titulo": "Van Cliburn International Piano Competition – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Van_Cliburn_International_Piano_Competition"
+        },
+        {
+          "titulo": "International Tchaikovsky Competition – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/International_Tchaikovsky_Competition"
+        },
+        {
+          "titulo": "Ferruccio Busoni International Piano Competition – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ferruccio_Busoni_International_Piano_Competition"
+        },
+        {
+          "titulo": "ARD International Music Competition – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/ARD_International_Music_Competition"
+        },
+        {
+          "titulo": "Clara Haskil International Piano Competition – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Clara_Haskil_International_Piano_Competition"
+        },
+        {
+          "titulo": "International Fritz Kreisler Competition – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/International_Fritz_Kreisler_Competition"
         }
       ]
     }

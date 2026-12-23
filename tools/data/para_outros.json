@@ -9,7 +9,7 @@
       "paralimpico": true,
       "status": "parcial",
       "porque": "O Campeonato Mundial de Natação Paralímpica (World Para Swimming Championships, chamado de IPC Swimming World Championships até 2015) é organizado pelo Comitê Paralímpico Internacional, que é a federação internacional da natação paralímpica, e é a competição de maior nível da modalidade fora dos Jogos Paralímpicos. Existe desde 1990 (Assen); era quadrienal e passou a ser disputado a cada um ou dois anos a partir de 2013. Conta só a piscina longa (50 m).",
-      "nota": "Ouros do Brasil por edição, conferidos com o quadro de medalhas de cada uma: 2006, 12 listados (o quadro oficial dá 13); 2010, 14; 2013, 11; 2015, 11; 2017, 18; 2019, 5; 2022, 19; 2023, 16; 2025, 13. Faltam 1990 (Assen), 1994 (Valletta) e 1998 (Christchurch), e 2002 (Mar del Plata) tem só o ouro de Edênia Garcia. Em Durban 2006 o quadro de medalhas oficial dá 13 ouros ao Brasil, mas os resultados completos da mesma publicação mostram 12 vitórias brasileiras; o 13º não foi identificado (a mesma diferença de um ouro aparece para a Grã-Bretanha). Em 2013 e 2017 as listas oficiais de medalhistas não trazem tempos; em 2019, 2022 e 2023 os tempos vêm das finais registradas na Wikipédia, quando existem. Nos revezamentos, o campeão é a equipe; os nomes são os da lista oficial de medalhistas.",
+      "nota": "Ouros do Brasil por edição: 1994, 1 listado; 1998, 1; 2002, 5; 2006, 12 (o quadro oficial dá 13); 2010, 14; 2013, 11; 2015, 11; 2017, 18; 2019, 5; 2022, 19; 2023, 16; 2025, 13. De 2006 em diante as contagens foram comparadas com o quadro de medalhas de cada edição. Para 1994, 1998 e 2002 não há quadro disponível, e os títulos vêm do Comitê Paralímpico Brasileiro, dos perfis de atletas no Comitê Paralímpico Internacional e de um arquivo incompleto de resultados de 2002. A soma até 2023, com os 13 ouros do quadro de 2006, dá 114, o mesmo total divulgado pelo Comitê Paralímpico Brasileiro antes do Mundial de 2025. O 13º ouro de 2006 não foi identificado: os resultados completos mostram 12 vitórias brasileiras. De 1990 (Assen) não foi encontrado resultado de brasileiros, e o comitê brasileiro conta a participação do país a partir de 1994. Em 2013 e 2017 as listas oficiais de medalhistas não trazem tempos; em 2019, 2022 e 2023 os tempos vêm das finais registradas na Wikipédia, quando existem. Nos revezamentos, o campeão é a equipe; os nomes são os da lista oficial de medalhistas.",
       "fontes": [
         {
           "titulo": "World Para Swimming Championships",
@@ -90,16 +90,68 @@
         {
           "titulo": "Coluna: Mundial confirma potencial plural da natação paralímpica",
           "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2022-06/coluna-mundial-confirma-potencial-plural-da-natacao-paralimpica"
+        },
+        {
+          "titulo": "IPC Swimming World Championships Mar del Plata 2002 – Resultados",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Schwimmen_2002_Mar_del_Plata_ARG.pdf"
+        },
+        {
+          "titulo": "Mundial de natação paralímpica: Brasil rompe a barreira dos 100 ouros na história – CPB",
+          "url": "https://cpb.org.br/noticias/mundial-de-natacao-paralimpica-brasil-rompe-a-barreira-dos-100-ouros-na-historia/"
+        },
+        {
+          "titulo": "Dez fatos que tornaram os Mundiais paralímpicos de atletismo e natação marcantes – CPB",
+          "url": "https://cpb.org.br/noticias/dez-fatos-que-tornaram-os-mundiais-paralimpicos-de-atletismo-e-natacao-marcantes/"
+        },
+        {
+          "titulo": "Brasil chega a Mundial de natação em Singapura após campanhas históricas – CPB",
+          "url": "https://cpb.org.br/noticias/brasil-chega-a-mundial-de-natacao-em-singapura-apos-campanhas-historicas/"
         }
       ],
       "titulos": [
+        {
+          "ano": 1994,
+          "genero": "M",
+          "prova": "50 m borboleta S7",
+          "campeao": "José Afonso Medeiros",
+          "local": "Valletta, Malta",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Mundial de natação paralímpica: Brasil rompe a barreira dos 100 ouros na história – CPB",
+              "url": "https://cpb.org.br/noticias/mundial-de-natacao-paralimpica-brasil-rompe-a-barreira-dos-100-ouros-na-historia/"
+            },
+            {
+              "titulo": "Dez fatos que tornaram os Mundiais paralímpicos de atletismo e natação marcantes – CPB",
+              "url": "https://cpb.org.br/noticias/dez-fatos-que-tornaram-os-mundiais-paralimpicos-de-atletismo-e-natacao-marcantes/"
+            }
+          ],
+          "nota": "Primeiro ouro do Brasil em Mundiais de natação paralímpica, em 4 de novembro de 1994, segundo o Comitê Paralímpico Brasileiro."
+        },
+        {
+          "ano": 1998,
+          "genero": "M",
+          "prova": "50 m peito SB2",
+          "campeao": "Genezi Andrade",
+          "local": "Christchurch, Nova Zelândia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Genezi Andrade – perfil no Comitê Paralímpico Internacional",
+              "url": "https://web.archive.org/web/2023/https://www.paralympic.org/genezi-andrade"
+            }
+          ],
+          "nota": "1º lugar na final, no registro de resultados do Comitê Paralímpico Internacional, que não mostra o tempo."
+        },
         {
           "ano": 2002,
           "genero": "F",
           "prova": "50 m costas S4",
           "campeao": "Edênia Garcia",
           "local": "Mar del Plata, Argentina",
-          "detalhe": "",
+          "detalhe": "51s51",
           "checagem": "conferido",
           "fontes": [
             {
@@ -108,6 +160,78 @@
             }
           ],
           "nota": "A reportagem registra que Edênia foi campeã mundial da prova em Mar del Plata 2002, Durban 2006 e Eindhoven 2010, sempre na classe S4."
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "100 m livre S4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Mar del Plata, Argentina",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Clodoaldo Silva – perfil no Comitê Paralímpico Internacional",
+              "url": "https://web.archive.org/web/2023/https://www.paralympic.org/clodoaldo-silva"
+            }
+          ],
+          "nota": "A prova não aparece no arquivo de resultados consultado, que está incompleto; o 1º lugar na final vem do perfil oficial."
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "100 m livre S11",
+          "campeao": "Fabiana Sugimori",
+          "local": "Mar del Plata, Argentina",
+          "detalhe": "1min15s36",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IPC Swimming World Championships Mar del Plata 2002 – Resultados",
+              "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Schwimmen_2002_Mar_del_Plata_ARG.pdf"
+            },
+            {
+              "titulo": "Fabiana Sugimori – perfil no Comitê Paralímpico Internacional",
+              "url": "https://web.archive.org/web/2023/https://www.paralympic.org/fabiana-sugimori"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "200 m livre S4",
+          "campeao": "Clodoaldo Silva",
+          "local": "Mar del Plata, Argentina",
+          "detalhe": "3min00s01",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "IPC Swimming World Championships Mar del Plata 2002 – Resultados",
+              "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Schwimmen_2002_Mar_del_Plata_ARG.pdf"
+            },
+            {
+              "titulo": "Clodoaldo Silva – perfil no Comitê Paralímpico Internacional",
+              "url": "https://web.archive.org/web/2023/https://www.paralympic.org/clodoaldo-silva"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2002,
+          "genero": "F",
+          "prova": "50 m livre S11",
+          "campeao": "Fabiana Sugimori",
+          "local": "Mar del Plata, Argentina",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Fabiana Sugimori – perfil no Comitê Paralímpico Internacional",
+              "url": "https://web.archive.org/web/2023/https://www.paralympic.org/fabiana-sugimori"
+            }
+          ],
+          "nota": "A prova não aparece no arquivo de resultados consultado, que está incompleto; o 1º lugar na final vem do perfil oficial."
         },
         {
           "ano": 2006,
@@ -2470,7 +2594,7 @@
       "paralimpico": true,
       "status": "parcial",
       "porque": "A União Ciclística Internacional (UCI) organiza o Mundial de Paraciclismo de Estrada como evento próprio desde 2009; antes, os mundiais do Comitê Paralímpico Internacional (1994, 1998, 2002) e os de 2006 e 2007 juntavam pista e estrada. Estrada e pista ficam em entradas separadas porque são dois campeonatos mundiais distintos, com sedes e datas próprias.",
-      "nota": "Conferidas todas as edições de 2009 a 2026 (livros oficiais de resultados de 2009 a 2014 e Wikipédia de 2015 em diante); o total de 6 ouros bate com o quadro de medalhas da Wikipédia. Faltam conferir os mundiais combinados de pista e estrada de 1994, 1998, 2002, 2006 e 2007.",
+      "nota": "Conferidas todas as edições de 2009 a 2026 (livros oficiais de resultados de 2009 a 2014 e Wikipédia de 2015 em diante); os 6 ouros do período batem com o quadro de medalhas da Wikipédia. Os mundiais de 1994, 1998, 2002, 2006 e 2007 juntavam pista e estrada. O título de 1994 vem de duas publicações brasileiras, sem o resultado oficial. Em 2006 e 2007 não há vitória brasileira nas listas consultadas. De 2002 só foi achada uma lista parcial, sem vitória brasileira, e de 1998 nenhuma.",
       "fontes": [
         {
           "titulo": "UCI Para-cycling Road World Championships",
@@ -2479,9 +2603,49 @@
         {
           "titulo": "Lauro Chaman leva tricampeonato Mundial de Paraciclismo na Bélgica | Agência Brasil",
           "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-08/lauro-chaman-leva-o-tricampeonato-mundial-de-paraciclismo-na-belgica"
+        },
+        {
+          "titulo": "Ciclismo – Livro Legado",
+          "url": "http://livrolegado.aureaeditora.com.br/modalidades/ciclismo/"
+        },
+        {
+          "titulo": "Ciclismo paraolímpico – Portal São Francisco",
+          "url": "https://www.portalsaofrancisco.com.br/esportes/ciclismo-paraolimpico"
+        },
+        {
+          "titulo": "IPC Cycling World Championships Augsburg-Altenstadt 2002 – Resultados (provas com austríacos)",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Radfahren_2002_Augsburg-Altenstadt_GER.pdf"
+        },
+        {
+          "titulo": "2006 IPC Cycling World Championships – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006_IPC_Cycling_World_Championships"
+        },
+        {
+          "titulo": "UCI Para-Cycling World Championships Bordeaux 2007 – Resultados",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Radfahren_2007_Bordeaux_FRA_(UCI_Para-Cycling).pdf"
         }
       ],
       "titulos": [
+        {
+          "ano": 1994,
+          "genero": "M",
+          "prova": "Contrarrelógio",
+          "campeao": "Rivaldo Martins",
+          "local": "Bélgica",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Ciclismo – Livro Legado",
+              "url": "http://livrolegado.aureaeditora.com.br/modalidades/ciclismo/"
+            },
+            {
+              "titulo": "Ciclismo paraolímpico – Portal São Francisco",
+              "url": "https://www.portalsaofrancisco.com.br/esportes/ciclismo-paraolimpico"
+            }
+          ],
+          "nota": "Amputado abaixo do joelho, competia com prótese. As fontes não informam a cidade, a classe nem o tempo."
+        },
         {
           "ano": 2009,
           "genero": "M",
@@ -2589,11 +2753,23 @@
       "paralimpico": true,
       "status": "parcial",
       "porque": "A União Ciclística Internacional (UCI) organiza o Mundial de Paraciclismo de Pista em separado desde 2009; antes houve mundiais combinados de pista e estrada (Comitê Paralímpico Internacional em 1994, 1998 e 2002; IPC/UCI em 2006 e UCI em 2007). Fica em entrada separada da estrada porque são dois campeonatos mundiais distintos.",
-      "nota": "Conferidas as edições de 2009 a 2026 (livros oficiais de resultados de 2009 a 2018 e Wikipédia); o total de 3 ouros bate com o quadro de medalhas da Wikipédia desde 2006. Faltam conferir edição a edição os mundiais combinados de 1994 a 2007.",
+      "nota": "Conferidas as edições de 2009 a 2026 (livros oficiais de resultados de 2009 a 2018 e Wikipédia); o total de 3 ouros bate com o quadro de medalhas da Wikipédia desde 2006. Os mundiais de 1994, 1998, 2002, 2006 e 2007 juntavam pista e estrada. Em 2006 e 2007 não há vitória brasileira. De 2002 só foi achada uma lista parcial, sem vitória brasileira, e de 1994 e 1998 não foi encontrado resultado das provas de pista.",
       "fontes": [
         {
           "titulo": "UCI Para-cycling Track World Championships",
           "url": "https://en.wikipedia.org/wiki/UCI_Para-cycling_Track_World_Championships"
+        },
+        {
+          "titulo": "IPC Cycling World Championships Augsburg-Altenstadt 2002 – Resultados (provas com austríacos)",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Radfahren_2002_Augsburg-Altenstadt_GER.pdf"
+        },
+        {
+          "titulo": "2006 IPC Cycling World Championships – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006_IPC_Cycling_World_Championships"
+        },
+        {
+          "titulo": "UCI Para-Cycling World Championships Bordeaux 2007 – Resultados",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Radfahren_2007_Bordeaux_FRA_(UCI_Para-Cycling).pdf"
         }
       ],
       "titulos": [
@@ -2660,7 +2836,7 @@
       "paralimpico": true,
       "status": "parcial",
       "porque": "A World Triathlon (antiga ITU) disputa o Mundial de Paratriatlo todo ano, em prova única por classe; é a competição de maior nível da modalidade fora dos Jogos Paralímpicos.",
-      "nota": "Conferidos os campeões de 2009 a 2026 (Wikipédia em francês de 2009 a 2021; Wikipédia em inglês de 2022 a 2026, sem ouro brasileiro). Faltam as edições de 1995 a 2008. Ronan Cordeiro e Jéssica Messali têm só pratas e bronzes em Mundiais.",
+      "nota": "Conferidos os campeões de 2009 a 2026 (Wikipédia em francês de 2009 a 2021 e em inglês de 2022 a 2026, sem ouro brasileiro nesta última) e os resultados oficiais de 1996, 1997, 2000, 2002, 2003, 2004, 2006, 2007 e 2008. Em 1997, 2000, 2003 e 2004 o resultado oficial é uma lista única por gênero, sem divisão por tipo de deficiência. De 1995, 1998, 1999, 2001 e 2005 não foram encontrados resultados da disputa paralímpica. Ronan Cordeiro e Jéssica Messali têm só pratas e bronzes em Mundiais.",
       "fontes": [
         {
           "titulo": "Championnats du monde de paratriathlon",
@@ -2685,19 +2861,96 @@
         {
           "titulo": "2026 World Triathlon Championship Series",
           "url": "https://en.wikipedia.org/wiki/2026_World_Triathlon_Championship_Series"
+        },
+        {
+          "titulo": "Paratriathlon World Championships Highlights from Beijing",
+          "url": "https://triathlon.org/news/paratriathlon-world-championships-highlights-from-beijing"
+        },
+        {
+          "titulo": "Resultados – Cleveland 1996 – World Triathlon",
+          "url": "https://triathlon.org/events/1996-cleveland-itu-paratriathlon-championships/results"
+        },
+        {
+          "titulo": "Resultados – Perth 1997 – World Triathlon",
+          "url": "https://triathlon.org/events/1997-perth-itu-para-championships/results?program=439954"
+        },
+        {
+          "titulo": "Resultados – Perth 2000 – World Triathlon",
+          "url": "https://triathlon.org/events/2000-perth-itu-paratriathlon-championships/results"
+        },
+        {
+          "titulo": "Resultados – Queenstown 2003 – World Triathlon",
+          "url": "https://triathlon.org/events/2003-queenstown-itu-paratriathlon-championships/results"
+        },
+        {
+          "titulo": "Resultados – Funchal 2004 – World Triathlon",
+          "url": "https://triathlon.org/events/2004-funchal-itu-para-championships/results"
+        },
+        {
+          "titulo": "Resultados – Lausanne 2006",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Triathlon_2006_Lausanne_SUI.pdf"
+        },
+        {
+          "titulo": "Resultados – Hamburgo 2007",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Triathlon_2007_Hamburg_GER.pdf"
+        },
+        {
+          "titulo": "Resultados – Vancouver 2008",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Triathlon_2008_Vancouver_CAN.pdf"
         }
       ],
       "titulos": [
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Amputados abaixo do joelho",
+          "campeao": "Rivaldo Martins",
+          "local": "Cancún, México",
+          "detalhe": "2h19min32s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Resultados – Cancún 2002, AWAD Men Lower Extremity Below Knee – World Triathlon",
+              "url": "https://triathlon.org/events/2002-cancun-itu-paratriathlon-world-championships/results?program=391153"
+            },
+            {
+              "titulo": "Rivaldo Martins – perfil na World Triathlon",
+              "url": "https://triathlon.org/athletes/profile/31951/rivaldo-martins"
+            }
+          ],
+          "nota": "Categoria oficial: AWAD Men Lower Extremity Below Knee. Dois atletas completaram a prova."
+        },
+        {
+          "ano": 2002,
+          "genero": "M",
+          "prova": "Duplo amputado abaixo do joelho",
+          "campeao": "Paulo Eduardo Aagaard",
+          "local": "Cancún, México",
+          "detalhe": "2h46min33s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Resultados – Cancún 2002, AWAD Men Double Amputee Below Knee – World Triathlon",
+              "url": "https://triathlon.org/events/2002-cancun-itu-paratriathlon-world-championships/results?program=391161"
+            }
+          ],
+          "nota": "Categoria oficial: AWAD Men Double Amputee Below Knee. Único competidor listado."
+        },
         {
           "ano": 2011,
           "genero": "M",
           "prova": "TRI-6 (deficiência visual)",
           "campeao": "Rodrigo Feola",
           "local": "Pequim, China",
-          "detalhe": "",
-          "checagem": "a conferir",
-          "fontes": [],
-          "nota": "Confirmado só pela Wikipédia em francês (quadro de campeões e contagem de 1 título do Brasil); falta abrir o resultado oficial da World Triathlon."
+          "detalhe": "1h07min45s",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Paratriathlon World Championships Highlights from Beijing",
+              "url": "https://triathlon.org/news/paratriathlon-world-championships-highlights-from-beijing"
+            }
+          ],
+          "nota": ""
         }
       ]
     },

@@ -9,7 +9,7 @@
       "paralimpico": false,
       "status": "completo",
       "porque": "O Championship Tour da WSL (ex-ASP) é o circuito da elite do surfe profissional e define o campeão mundial de cada temporada; os Jogos Mundiais da ISA, entre seleções, ficam abaixo.",
-      "nota": "A temporada 2026 termina no Pipe Masters (8 a 20 de dezembro de 2026) e o título ainda não estava decidido quando esta lista foi feita; Yago Dora, Gabriel Medina e Ítalo Ferreira lideravam o ranking. Nenhuma brasileira foi campeã no feminino.",
+      "nota": "Nenhuma brasileira foi campeã no feminino.",
       "fontes": [
         {
           "titulo": "World Surf League",
@@ -18,6 +18,10 @@
         {
           "titulo": "2026 World Surf League",
           "url": "https://en.wikipedia.org/wiki/2026_World_Surf_League"
+        },
+        {
+          "titulo": "WSL: Medina e Picklum campeões de 2026",
+          "url": "https://www.worldsurfleague.com/posts/564548/molly-picklum-and-gabriel-medina-claim-world-titles-picklum-and-leonardo-fioravanti-win-lexus-pipe-masters"
         }
       ],
       "titulos": [
@@ -105,6 +109,17 @@
           "campeao": "Yago Dora",
           "local": "Cloudbreak, Fiji",
           "detalhe": "Decidido no WSL Finals, em Fiji.",
+          "checagem": "conferido",
+          "fontes": [],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "M",
+          "prova": "",
+          "campeao": "Gabriel Medina",
+          "local": "Pipeline, Havaí (EUA)",
+          "detalhe": "Tetracampeonato, garantido em Pipeline, na última etapa da temporada.",
           "checagem": "conferido",
           "fontes": [],
           "nota": ""

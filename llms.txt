@@ -1,6 +1,6 @@
 # Brasil no Topo do Mundo
 
-> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1230 conquistas em 169 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
+> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1231 conquistas em 169 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
 
 Atualizado em 23 de dezembro de 2026. Critérios: https://brasilnotopodomundo.biblioverse.org/sobre.html
 
@@ -55,10 +55,10 @@ Atualizado em 23 de dezembro de 2026. Critérios: https://brasilnotopodomundo.bi
 - [Kitesurfe: Circuito mundial profissional (WKL, depois GKA Kite World Tour)](https://brasilnotopodomundo.biblioverse.org/m/kitesurfe.html): 19 títulos
 - [Rafting: Campeonato Mundial de Rafting (IRF)](https://brasilnotopodomundo.biblioverse.org/m/rafting.html): 10 títulos
 - [Natação: Campeonato Mundial de Esportes Aquáticos (World Aquatics, ex-FINA), piscina longa](https://brasilnotopodomundo.biblioverse.org/m/natacao.html): 9 títulos
+- [Surfe: Championship Tour da World Surf League (WSL)](https://brasilnotopodomundo.biblioverse.org/m/surfe.html): 9 títulos
 - [Windsurfe: Mundial da classe olímpica de prancha (regata) e circuito mundial da PWA (ondas e freestyle)](https://brasilnotopodomundo.biblioverse.org/m/windsurfe.html): 9 títulos
 - [Canoagem velocidade: Campeonato Mundial de Canoagem Velocidade (ICF)](https://brasilnotopodomundo.biblioverse.org/m/canoagem-velocidade.html): 8 títulos
 - [Maratona aquática: Campeonato Mundial de Esportes Aquáticos (World Aquatics, ex-FINA), águas abertas](https://brasilnotopodomundo.biblioverse.org/m/aguas-abertas.html): 8 títulos
-- [Surfe: Championship Tour da World Surf League (WSL)](https://brasilnotopodomundo.biblioverse.org/m/surfe.html): 8 títulos
 - [Skimboard: Circuito mundial profissional (United Skim Tour)](https://brasilnotopodomundo.biblioverse.org/m/skimboard.html): 5 títulos
 - [Surfe (longboard): Campeonato Mundial de Longboard da WSL (ex-ASP)](https://brasilnotopodomundo.biblioverse.org/m/surfe-longboard.html): 2 títulos
 - [Canoagem slalom: Campeonato Mundial de Canoagem Slalom (ICF)](https://brasilnotopodomundo.biblioverse.org/m/canoagem-slalom.html): 1 título

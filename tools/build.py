@@ -26,10 +26,13 @@ STATIC = TOOLS / 'static'
 NOME = 'Brasil no Topo do Mundo'
 SITE = 'https://brasilnotopodomundo.biblioverse.org'
 ATUALIZADO = datetime.date(2026, 12, 23)
-VERSAO = '2026-12-23-r16'          # muda o ?v= dos arquivos (cache)
+VERSAO = '2026-12-23-r17'          # muda o ?v= dos arquivos (cache)
 CF_TOKEN = ''                     # Cloudflare Web Analytics; vazio = sem beacon
 LINKEDIN = 'https://www.linkedin.com/company/biblioverse.org'
 BAR_KEY = 'brasilnotopodomundo'   # chave na superbar (catalog.json do hub)
+
+# links para os outros sites de esportes: gerados por biblioverse/_esportes/aplicar.py
+COMUM = json.loads((TOOLS / 'comum.json').read_text(encoding='utf-8'))['pt']
 
 MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho',
          'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
@@ -369,6 +372,7 @@ def head(titulo, desc, caminho, pre, extra_ld=None, noindex=False):
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://biblioverse.org/superbar_specials.js" defer></script>
 <link rel="stylesheet" href="{pre}assets/styles.css?v={VERSAO}">
+<link rel="stylesheet" href="{pre}assets/comum.css?v={VERSAO}">
 </head>
 '''
 
@@ -397,10 +401,10 @@ def topo(pre, atual='', home=False):
   <a class="logo" href="{inicio}" aria-label="{NOME}: início">{logo_svg()}<span>Brasil no <b>Topo</b> do Mundo</span></a>
   <nav class="topnav" aria-label="Seções">{links()}</nav>
   <details class="mnav">
-    <summary class="icon-btn" aria-label="Menu">{ICO['menu']}</summary>
+    <summary class="theme-btn" aria-label="Menu">{ICO['menu']}</summary>
     <nav class="mnav-list" aria-label="Seções">{links()}</nav>
   </details>
-  <button class="icon-btn" id="theme" type="button" aria-label="Ativar modo escuro" aria-pressed="false">{ICO['moon']}{ICO['sun']}</button>
+  <button class="theme-btn" id="theme" type="button" aria-label="Ativar modo escuro" aria-pressed="false">{ICO['moon']}{ICO['sun']}</button>
 </header>
 '''
 
@@ -414,10 +418,11 @@ def rodape(pre, scripts=''):
   <a class="foot-logo" href="{pre or './'}" aria-label="{NOME}: início">{logo_svg()}<span>Brasil no <b>Topo</b> do Mundo</span></a>
   <p><strong>Última atualização:</strong> <time datetime="{ATUALIZADO.isoformat()}">{data_extenso(ATUALIZADO)}</time> · <a href="{pre}sobre.html">Sobre e critérios</a> · <a href="{pre}fontes.html">Fontes</a></p>
   <p class="muted">Levantamento em revisão contínua: cada título passa por checagem nas fontes. Encontrou um erro ou um título faltando? <a href="{LINKEDIN}" target="_blank" rel="noopener">Conte para a gente</a>.</p>
-  <div class="foot-rec"><strong>Gostou? Conheça também:</strong><a href="https://goat.biblioverse.org" target="_blank" rel="noopener"><span aria-hidden="true">🐐</span> GOATs</a><a href="https://lendasdofutebolbrasileiro.biblioverse.org" target="_blank" rel="noopener"><span aria-hidden="true">⚽</span> Lendas do Futebol Brasileiro</a><a href="https://biggestclubs.biblioverse.org" target="_blank" rel="noopener"><span aria-hidden="true">🏆</span> Maiores Clubes do Mundo</a></div>
+  {COMUM["foot"]}
   <p class="credit">{NOME} é um projeto especial da <a href="https://biblioverse.org" target="_blank" rel="noopener">BiblioVerse</a>. © {ATUALIZADO.year} BiblioVerse.</p>
 </footer>
 <script src="{pre}assets/theme.js?v={VERSAO}"></script>
+<script src="{pre}assets/comum.js?v={VERSAO}"></script>
 {scripts}{cf}</body>
 </html>
 '''
@@ -812,6 +817,9 @@ def pagina_sobre(mods, fora, total):
 <p>Cada título tem pelo menos uma fonte: a página oficial da federação, os resultados da competição ou levantamentos de referência. As fontes estão no pé de cada modalidade e reunidas na página <a href="fontes.html">Fontes</a>.{f" Os {a_conferir} títulos ainda sem confirmação completa aparecem marcados como <em>a conferir</em>." if a_conferir else ""}</p>
 {parc}
 <p>Encontrou um erro ou um título faltando? <a href="{LINKEDIN}" target="_blank" rel="noopener">Mande uma mensagem para a BiblioVerse no LinkedIn</a>.</p>
+
+<h2>Projetos recomendados</h2>
+{COMUM["grid"]}
 
 <h2>Privacidade</h2>
 <p>{priv}</p>

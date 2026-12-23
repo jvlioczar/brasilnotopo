@@ -4,12 +4,12 @@
       "id": "counter-strike",
       "secao": "esports",
       "esporte": "Counter-Strike",
-      "competicao": "Majors da Valve, ESWC (era do 1.6) e ESL Impact League (feminino)",
+      "competicao": "Majors da Valve, ESWC (era do 1.6), ESL Impact League e Mundial da IESF (feminino)",
       "tipo": "time",
       "paralimpico": false,
-      "status": "parcial",
-      "porque": "Desde 2013 o nível máximo do Counter-Strike são os Majors patrocinados pela Valve, produtora do jogo: no CS:GO até 2023 e no CS2 desde 2024. Na era do Counter-Strike 1.6, sem mundial da Valve, o topo era dividido entre o World Cyber Games, as CPL de inverno e de verão e a Electronic Sports World Cup (ESWC). No feminino, de 2022 a 2025, o principal torneio foi a ESL Impact League, com final presencial que reunia as melhores da Europa e das Américas.",
-      "nota": "Só o feminino está incompleto: a Impact League terminou depois da temporada 8 (2025) e não foi conferido qual torneio feminino ocupa o topo em 2026. No CS 1.6, o MIBR nunca venceu o WCG nem as CPL; etapas do CPL World Tour não entram. Em 2016 o mesmo time todo brasileiro venceu dois Majors, pela Luminosity (organização americana) e pela SK Gaming (sueca). A FURIA de 2026 tinha três brasileiros entre os cinco titulares. O Imperial Female, campeão da Impact League nas temporadas 5 e 6, era organização brasileira sem jogadoras brasileiras (ver 'fora').",
+      "status": "completo",
+      "porque": "Desde 2013 o nível máximo do Counter-Strike são os Majors patrocinados pela Valve, produtora do jogo: no CS:GO até 2023 e no CS2 desde 2024. Na era do Counter-Strike 1.6, sem mundial da Valve, o topo era dividido entre o World Cyber Games, as CPL de inverno e de verão e a Electronic Sports World Cup (ESWC). No feminino, de 2022 a 2025, o principal torneio foi a ESL Impact League, com final presencial que reunia as melhores da Europa e das Américas. Com o fim da liga, o topo passou a ser o Mundial da IESF, a federação internacional de esports, disputado por seleções.",
+      "nota": "No feminino, a Impact League terminou depois da temporada 8 (2025), e desde 2026 vale o Mundial da IESF. No CS 1.6, o MIBR nunca venceu o WCG nem as CPL; etapas do CPL World Tour não entram. Em 2016 o mesmo time todo brasileiro venceu dois Majors, pela Luminosity (organização americana) e pela SK Gaming (sueca). A FURIA de 2026 tinha três brasileiros entre os cinco titulares. O Imperial Female, campeão da Impact League nas temporadas 5 e 6, era organização brasileira sem jogadoras brasileiras (ver 'fora').",
       "fontes": [
         {
           "titulo": "Counter-Strike Major Championships",
@@ -116,6 +116,30 @@
             }
           ],
           "nota": "Time de maioria brasileira: quatro das cinco titulares."
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Mundial da IESF · CS2 feminino",
+          "campeao": "Seleção Brasileira",
+          "local": "Banten, Indonésia",
+          "detalhe": "IESF World Esports Championship. Final em 19 de dezembro: Brasil 2–1 Polônia (Nuke 13–6, Ancient 6–13, Anubis 13–10). Equipe: Dani, yungher, Olga, poppins e GaBi; técnico: naxx.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Brazil Are CS2 Women World Champions",
+              "url": "https://wec.iesf.org/editions/wec-2026/news/brazil-cs2-women-champs"
+            },
+            {
+              "titulo": "Brasil vence Polônia e conquista Mundial feminino de CS2",
+              "url": "https://www.metropoles.com/colunas/metropoles-games/brasil-vence-polonia-e-conquista-mundial-feminino-de-cs2"
+            },
+            {
+              "titulo": "Com jogadora de São Bernardo, Brasil conquista Mundial inédito de CS2",
+              "url": "https://www.dgabc.com.br/Noticia/4375421/com-jogadora-de-sao-bernardo-brasil-conquista-mundial-inedito-de-cs2"
+            }
+          ],
+          "nota": "A seleção foi representada pelo time feminino do MIBR."
         }
       ]
     },
@@ -1376,6 +1400,10 @@
     {
       "nome": "Imperial Female, ESL Impact League 2024 (temporadas 5 e 6)",
       "motivo": "Organização brasileira sem nenhuma jogadora brasileira: o time era da Romênia, da Rússia, da Eslováquia e do Líbano/Suécia."
+    },
+    {
+      "nome": "MIBR, Rainhas do Clutch 2026 (Counter-Strike feminino)",
+      "motivo": "Torneio internacional de clubes no Rio de Janeiro, organizado pela federação estadual de esports. Desde o fim da Impact League, o título feminino que conta aqui é o Mundial da IESF, a federação internacional."
     },
     {
       "nome": "Esports World Cup (Riade)",

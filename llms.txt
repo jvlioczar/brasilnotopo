@@ -1,8 +1,8 @@
 # Brasil no Topo do Mundo
 
-> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1229 conquistas em 169 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
+> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1230 conquistas em 169 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
 
-Atualizado em 18 de dezembro de 2026. Critérios: https://brasilnotopodomundo.biblioverse.org/sobre.html
+Atualizado em 23 de dezembro de 2026. Critérios: https://brasilnotopodomundo.biblioverse.org/sobre.html
 
 - [Lista completa em texto](https://brasilnotopodomundo.biblioverse.org/llms-full.txt)
 
@@ -123,7 +123,7 @@ Atualizado em 18 de dezembro de 2026. Critérios: https://brasilnotopodomundo.bi
 - [Breaking: Red Bull BC One (até 2018) e Mundial de Breaking da WDSF (desde 2019)](https://brasilnotopodomundo.biblioverse.org/m/breaking.html): 1 título
 - [Bridge: Bermuda Bowl (Campeonato Mundial de Equipes da WBF)](https://brasilnotopodomundo.biblioverse.org/m/bridge.html): 1 título
 - [Tiro prático (IPSC): World Shoot de espingarda da IPSC](https://brasilnotopodomundo.biblioverse.org/m/tiro-pratico.html): 1 título
-- [Counter-Strike: Majors da Valve, ESWC (era do 1.6) e ESL Impact League (feminino)](https://brasilnotopodomundo.biblioverse.org/m/counter-strike.html): 5 títulos
+- [Counter-Strike: Majors da Valve, ESWC (era do 1.6), ESL Impact League e Mundial da IESF (feminino)](https://brasilnotopodomundo.biblioverse.org/m/counter-strike.html): 6 títulos
 - [Valorant: Valorant Champions (Riot Games)](https://brasilnotopodomundo.biblioverse.org/m/valorant.html): 2 títulos
 - [Valorant feminino: Valorant Game Changers Championship (Riot Games)](https://brasilnotopodomundo.biblioverse.org/m/valorant-game-changers.html): 1 título
 - [Free Fire: Free Fire World Series (Garena)](https://brasilnotopodomundo.biblioverse.org/m/free-fire.html): 4 títulos

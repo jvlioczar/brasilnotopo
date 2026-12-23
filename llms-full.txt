@@ -1,6 +1,6 @@
 # Brasil no Topo do Mundo: todos os títulos mundiais do Brasil
 
-Fonte: https://brasilnotopodomundo.biblioverse.org/ · atualizado em 18 de dezembro de 2026 · critérios em https://brasilnotopodomundo.biblioverse.org/sobre.html
+Fonte: https://brasilnotopodomundo.biblioverse.org/ · atualizado em 23 de dezembro de 2026 · critérios em https://brasilnotopodomundo.biblioverse.org/sobre.html
 
 ## Copas do Mundo
 
@@ -1105,7 +1105,7 @@ Página: https://brasilnotopodomundo.biblioverse.org/m/wushu.html
 O sumô profissional do Japão é uma liga nacional e não tem campeonato mundial. O Mundial da Federação Internacional de Sumô (IFS), disputado desde 1992 por categoria de peso, é a competição entre países de maior nível; o feminino começou em 2001.
 
 - 2002 · Peso leve · Cláudio Ikemori · Wrocław, Polônia
-- 2004 · Peso pesado · Fernanda da Costa Pereira · Riesa, Alemanha
+- 2004 · Peso pesado · Fernanda Pereira da Costa · Riesa, Alemanha
 
 Página: https://brasilnotopodomundo.biblioverse.org/m/sumo.html
 
@@ -1858,17 +1858,16 @@ Página: https://brasilnotopodomundo.biblioverse.org/m/tiro-pratico.html
 
 ## Esports
 
-### Counter-Strike: Majors da Valve, ESWC (era do 1.6) e ESL Impact League (feminino) (5 títulos)
+### Counter-Strike: Majors da Valve, ESWC (era do 1.6), ESL Impact League e Mundial da IESF (feminino) (6 títulos)
 
-Desde 2013 o nível máximo do Counter-Strike são os Majors patrocinados pela Valve, produtora do jogo: no CS:GO até 2023 e no CS2 desde 2024. Na era do Counter-Strike 1.6, sem mundial da Valve, o topo era dividido entre o World Cyber Games, as CPL de inverno e de verão e a Electronic Sports World Cup (ESWC). No feminino, de 2022 a 2025, o principal torneio foi a ESL Impact League, com final presencial que reunia as melhores da Europa e das Américas.
-
-Lista parcial. Só o feminino está incompleto: a Impact League terminou depois da temporada 8 (2025) e não foi conferido qual torneio feminino ocupa o topo em 2026. No CS 1.6, o MIBR nunca venceu o WCG nem as CPL; etapas do CPL World Tour não entram. Em 2016 o mesmo time todo brasileiro venceu dois Majors, pela Luminosity (organização americana) e pela SK Gaming (sueca). A FURIA de 2026 tinha três brasileiros entre os cinco titulares. O Imperial Female, campeão da Impact League nas temporadas 5 e 6, era organização brasileira sem jogadoras brasileiras (ver 'fora').
+Desde 2013 o nível máximo do Counter-Strike são os Majors patrocinados pela Valve, produtora do jogo: no CS:GO até 2023 e no CS2 desde 2024. Na era do Counter-Strike 1.6, sem mundial da Valve, o topo era dividido entre o World Cyber Games, as CPL de inverno e de verão e a Electronic Sports World Cup (ESWC). No feminino, de 2022 a 2025, o principal torneio foi a ESL Impact League, com final presencial que reunia as melhores da Europa e das Américas. Com o fim da liga, o topo passou a ser o Mundial da IESF, a federação internacional de esports, disputado por seleções.
 
 - 2006 · ESWC · CS 1.6 · MIBR (Made in Brazil) · Paris, França (ESWC 2006. Final em 2 de julho: MIBR 16–6 fnatic, em de_inferno. Equipe: bruno, fnx, nak, cogu e KIKO.)
 - 2016 · Major · CS:GO · Luminosity Gaming · Columbus, Estados Unidos (MLG Major Championship: Columbus. Final em 3 de abril: Luminosity 2–0 Natus Vincere (Mirage 19–17, Overpass 16–2). Equipe: FalleN, fer, coldzera, fnx e TACO; técnico: zews.)
 - 2016 · Major · CS:GO · SK Gaming · Colônia, Alemanha (ESL One Cologne 2016. Final em 10 de julho: SK Gaming 2–0 Team Liquid (Train 16–7, Cobblestone 16–6). Equipe: FalleN, fer, coldzera, fnx e TACO; técnico: zews.)
 - 2025 · ESL Impact League · feminino · FURIA Female · Dallas, Estados Unidos (Temporada 7. Final em 25 de maio: FURIA 2–1 Supernova Comets (Ancient 9–13, Dust II 13–7, Inferno 13–8). Equipe: kaahSENSEI, izaa, gabs e bizinha (Brasil) e lulitenz (Argentina); técnico: msr.)
 - 2026 · Major · CS2 · FURIA · Singapura (PGL Major Singapore. Final em 13 de dezembro: FURIA 3–1 Natus Vincere (Dust2 13–5, Ancient 13–7, Inferno 8–13, Cache 13–4). Equipe: yuurih, KSCERATO e FalleN (Brasil), molodoy (Cazaquistão, MVP) e YEKINDAR (Letônia); técnico: sidde.)
+- 2026 · Mundial da IESF · CS2 feminino · Seleção Brasileira · Banten, Indonésia (IESF World Esports Championship. Final em 19 de dezembro: Brasil 2–1 Polônia (Nuke 13–6, Ancient 6–13, Anubis 13–10). Equipe: Dani, yungher, Olga, poppins e GaBi; técnico: naxx.)
 
 Página: https://brasilnotopodomundo.biblioverse.org/m/counter-strike.html
 

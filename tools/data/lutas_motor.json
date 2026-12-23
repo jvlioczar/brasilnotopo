@@ -701,6 +701,14 @@
         {
           "titulo": "Here Are The All-Time Ultimate Heavyweight Champions At IBJJF Worlds",
           "url": "https://www.flograppling.com/articles/12591655-here-are-the-all-time-ultimate-heavyweight-champions-at-ibjjf-worlds"
+        },
+        {
+          "titulo": "4º Mundial de Jiu-Jitsu – Kime",
+          "url": "https://kime.com.br/4o-mundial-de-jiu-jitsu-comprido-e-leo-leite-dao-titulo-a-alliance/"
+        },
+        {
+          "titulo": "Marcelo Pereira – BJJ Heroes",
+          "url": "https://www.bjjheroes.com/bjj-fighters/marcelo-pereira"
         }
       ],
       "titulos": [
@@ -953,14 +961,18 @@
           "campeao": "Marcelo Pereira",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "Here Are The All-Time Roosterweight Champions At IBJJF Worlds",
               "url": "https://www.flograppling.com/articles/12556997-here-are-the-all-time-roosterweight-champions-at-ibjjf-worlds"
+            },
+            {
+              "titulo": "Marcelo Pereira – BJJ Heroes",
+              "url": "https://www.bjjheroes.com/bjj-fighters/marcelo-pereira"
             }
           ],
-          "nota": "A IBJJF e a Wikipédia registram Marcelo Pereira; o FloGrappling registra Marcelo Ferreira."
+          "nota": "O FloGrappling registra Marcelo Ferreira; a IBJJF e o BJJ Heroes, Marcelo Pereira."
         },
         {
           "ano": 1998,
@@ -1091,8 +1103,13 @@
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
           "checagem": "a conferir",
-          "fontes": [],
-          "nota": "A IBJJF registra a categoria como pesado; a Wikipédia a põe na coluna do meio-pesado. Nenhuma fonte aberta informa a nacionalidade."
+          "fontes": [
+            {
+              "titulo": "4º Mundial de Jiu-Jitsu – Kime",
+              "url": "https://kime.com.br/4o-mundial-de-jiu-jitsu-comprido-e-leo-leite-dao-titulo-a-alliance/"
+            }
+          ],
+          "nota": "A imprensa da época confirma a categoria e grafa Cristiane; a IBJJF grafa Cristina. Nenhuma fonte aberta informa a nacionalidade."
         },
         {
           "ano": 1999,

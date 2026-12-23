@@ -1,8 +1,8 @@
 # Brasil no Topo do Mundo
 
-> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1784 conquistas em 170 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
+> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1791 conquistas em 170 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
 
-Atualizado em 23 de dezembro de 2026. Critérios: https://brasilnotopodomundo.biblioverse.org/sobre.html
+Atualizado em 24 de dezembro de 2026. Critérios: https://brasilnotopodomundo.biblioverse.org/sobre.html
 
 - [Lista completa em texto](https://brasilnotopodomundo.biblioverse.org/llms-full.txt)
 
@@ -51,9 +51,9 @@ Atualizado em 23 de dezembro de 2026. Critérios: https://brasilnotopodomundo.bi
 - [Vôlei: Campeonato Mundial de Vôlei (FIVB)](https://brasilnotopodomundo.biblioverse.org/m/volei.html): 3 títulos
 - [Handebol: Campeonato Mundial de Handebol (IHF)](https://brasilnotopodomundo.biblioverse.org/m/handebol.html): 1 título
 - [Bodyboard: Circuito Mundial de Bodyboard (Morey Boogie, GOB, IBA, APB, IBC)](https://brasilnotopodomundo.biblioverse.org/m/bodyboard.html): 37 títulos
-- [Kitesurfe: Circuito mundial profissional (WKL, depois GKA Kite World Tour)](https://brasilnotopodomundo.biblioverse.org/m/kitesurfe.html): 20 títulos
+- [Kitesurfe: Circuito mundial profissional (WKL, depois GKA Kite World Tour)](https://brasilnotopodomundo.biblioverse.org/m/kitesurfe.html): 22 títulos
 - [Vela: Campeonatos Mundiais das classes olímpicas](https://brasilnotopodomundo.biblioverse.org/m/vela.html): 20 títulos
-- [Rafting: Campeonato Mundial de Rafting (IRF)](https://brasilnotopodomundo.biblioverse.org/m/rafting.html): 10 títulos
+- [Rafting: Campeonato Mundial de Rafting (IRF)](https://brasilnotopodomundo.biblioverse.org/m/rafting.html): 11 títulos
 - [Windsurfe: Mundial da classe olímpica de prancha (regata) e circuito mundial da PWA (ondas e freestyle)](https://brasilnotopodomundo.biblioverse.org/m/windsurfe.html): 10 títulos
 - [Natação: Campeonato Mundial de Esportes Aquáticos (World Aquatics, ex-FINA), piscina longa](https://brasilnotopodomundo.biblioverse.org/m/natacao.html): 9 títulos
 - [Surfe: Championship Tour da World Surf League (WSL)](https://brasilnotopodomundo.biblioverse.org/m/surfe.html): 9 títulos
@@ -93,7 +93,7 @@ Atualizado em 23 de dezembro de 2026. Critérios: https://brasilnotopodomundo.bi
 - [Automobilismo (endurance): Mundial de Esporte-Protótipos e Mundial de Endurance da FIA (WEC)](https://brasilnotopodomundo.biblioverse.org/m/endurance.html): 1 título
 - [Rali cross-country (rally-raid): Campeonato Mundial de Rally-Raid (W2RC) da FIA](https://brasilnotopodomundo.biblioverse.org/m/rali-raid.html): 1 título
 - [Natação paralímpica: Campeonato Mundial de Natação Paralímpica (World Para Swimming, IPC)](https://brasilnotopodomundo.biblioverse.org/m/natacao-paralimpica.html): 126 títulos
-- [Atletismo paralímpico: Campeonato Mundial de Atletismo Paralímpico (World Para Athletics)](https://brasilnotopodomundo.biblioverse.org/m/atletismo-paralimpico.html): 122 títulos
+- [Atletismo paralímpico: Campeonato Mundial de Atletismo Paralímpico (World Para Athletics)](https://brasilnotopodomundo.biblioverse.org/m/atletismo-paralimpico.html): 124 títulos
 - [Surfe adaptado (parasurfe): Campeonato Mundial de Para Surfe da ISA (ISA World Para Surfing Championship)](https://brasilnotopodomundo.biblioverse.org/m/surfe-adaptado.html): 33 títulos
 - [Paracanoagem: Campeonato Mundial de Paracanoagem (ICF)](https://brasilnotopodomundo.biblioverse.org/m/canoagem-paralimpica.html): 22 títulos
 - [Judô paralímpico: Campeonato Mundial de Judô da IBSA](https://brasilnotopodomundo.biblioverse.org/m/judo-paralimpico.html): 13 títulos
@@ -113,7 +113,7 @@ Atualizado em 23 de dezembro de 2026. Critérios: https://brasilnotopodomundo.bi
 - [Robótica: FIRST LEGO League Challenge (Festival Mundial)](https://brasilnotopodomundo.biblioverse.org/m/first-lego-league.html): 3 títulos
 - [Matemática: Olimpíada Internacional de Matemática (IMO)](https://brasilnotopodomundo.biblioverse.org/m/matematica-imo.html): 2 títulos
 - [Robótica: RoboCup](https://brasilnotopodomundo.biblioverse.org/m/robocup.html): 1 título
-- [Queda de braço: Campeonato Mundial de Queda de Braço (WAF)](https://brasilnotopodomundo.biblioverse.org/m/queda-de-braco.html): 64 títulos
+- [Queda de braço: Campeonato Mundial de Queda de Braço (WAF)](https://brasilnotopodomundo.biblioverse.org/m/queda-de-braco.html): 66 títulos
 - [Fisiculturismo: Olympia (IFBB Pro League)](https://brasilnotopodomundo.biblioverse.org/m/fisiculturismo.html): 12 títulos
 - [Futebol de mesa (futebol de botão): Mundial de Futebol de Mesa, regra 12 toques (ITFC)](https://brasilnotopodomundo.biblioverse.org/m/futebol-de-mesa.html): 12 títulos
 - [Beach tennis: Campeonato Mundial de Beach Tennis (ITF)](https://brasilnotopodomundo.biblioverse.org/m/beach-tennis.html): 9 títulos

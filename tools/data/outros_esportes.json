@@ -12,7 +12,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "A Federação Internacional de Rafting (IRF) organiza o Campeonato Mundial, a competição de maior nível do esporte. Desde 2010 as edições alternam botes de seis remadores (R6) e de quatro (R4). O título de cada categoria é o da classificação geral, que soma as provas de sprint, confronto direto, slalom e descida.",
-      "nota": "Só entra a categoria adulta (open); sub-19, sub-23 e master ficam fora. Lucas Paulino da Silva, o Core, esteve nos nove títulos masculinos. Os campeões gerais de 2024 (Banja Luka, Bósnia e Herzegovina) e 2025 (Rio Kampar, Malásia) não foram encontrados: a federação não publicou os resultados no site.",
+      "nota": "Só entra a categoria adulta (open); sub-19, sub-23 e master ficam fora. Lucas Paulino da Silva, o Core, esteve nos dez títulos masculinos. O campeão masculino de 2025 (Rio Kampar, Malásia) não foi encontrado: a federação não publicou os resultados no site. No feminino, o título de 2025 foi da Nova Zelândia. Não foi achado mundial adulto em 2026.",
       "fontes": [
         {
           "titulo": "medals top 3 as on website 2022",
@@ -25,6 +25,14 @@
         {
           "titulo": "World Rafting Championship History",
           "url": "https://internationalrafting.com/?p=632"
+        },
+        {
+          "titulo": "Na Bósnia, piracicabano é campeão mundial de rafting – Sampi Piracicaba",
+          "url": "https://sampi.net.br/piracicaba/noticias/2838463/esportes/2024/06/na-bosnia-piracicabano-e-campeao-mundial-de-rafting"
+        },
+        {
+          "titulo": "Česi znovu dominovali na Mistrovství světa v raftingu – SVoČR",
+          "url": "https://www.svocr.cz/clanky/cesi-znovu-dominovali-na-mistrovstvi-sveta-v-raftingu-domu-vezou-50-medaili/"
         }
       ],
       "titulos": [
@@ -147,6 +155,26 @@
           "checagem": "conferido",
           "fontes": [],
           "nota": ""
+        },
+        {
+          "ano": 2024,
+          "genero": "M",
+          "prova": "Adulto (R4)",
+          "campeao": "Seleção Brasileira",
+          "local": "Rio Vrbas, Banja Luka, Bósnia e Herzegovina",
+          "detalhe": "Equipe: Thiago Diniz, Lucas Paulino, Paulo Righeto, Eduardo Degrandi e Saulo Queiroz. Dois botes tchecos completaram o pódio.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Na Bósnia, piracicabano é campeão mundial de rafting – Sampi Piracicaba",
+              "url": "https://sampi.net.br/piracicaba/noticias/2838463/esportes/2024/06/na-bosnia-piracicabano-e-campeao-mundial-de-rafting"
+            },
+            {
+              "titulo": "Česi znovu dominovali na Mistrovství světa v raftingu – SVoČR",
+              "url": "https://www.svocr.cz/clanky/cesi-znovu-dominovali-na-mistrovstvi-sveta-v-raftingu-domu-vezou-50-medaili/"
+            }
+          ],
+          "nota": "A imprensa local conta este como o décimo título masculino."
         }
       ]
     },
@@ -494,7 +522,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "A Federação Mundial de Queda de Braço (WAF) organiza o Campeonato Mundial, disputado por categoria de peso e, em cada uma, com a mão direita e com a esquerda: cada mão dá um título.",
-      "nota": "Vencedores adultos conferidos nas listas de resultados de 1979 a 2026, por peso e por mão. A federação se chamava WAWF antes de adotar o nome WAF, e até o começo dos anos 1980 só se disputava a mão direita. Sem ouro brasileiro adulto nas listas de 1979, 1986 a 1989, 1992, 1994, 1996, 1999 a 2001, 2003 a 2005, 2011, 2012 e 2023 a 2026. De 1983 há só resultados parciais, e 1984 e 2020 não tiveram disputa. Várias listas dos anos 2000 não informam o país, e nelas os brasileiros foram reconhecidos pelo nome. Ficam fora as categorias master, júnior e para atletas com deficiência, em que brasileiros também venceram, e os mundiais da World Armsport Federation, entidade rival entre 1998 e 2005.",
+      "nota": "Vencedores adultos conferidos nas listas de resultados de 1979 a 2026, por peso e por mão, e na lista da confederação brasileira, que vai até 2012. A federação se chamava WAWF antes de adotar o nome WAF, e até o começo dos anos 1980 só se disputava a mão direita. Sem ouro brasileiro adulto nas listas de 1979, 1986 a 1989, 1992, 1994, 1996, 1999 a 2001, 2003 a 2005, 2011, 2012 e 2023 a 2026. De 1983 há só resultados parciais, e a confederação registra um único brasileiro no pódio, campeão. Não houve disputa em 1984 e 2020. Várias listas dos anos 2000 não informam o país, e nelas os brasileiros foram reconhecidos pelo nome. Ficam fora as categorias master, júnior e para atletas com deficiência, em que brasileiros também venceram, e os mundiais da World Armsport Federation, entidade rival entre 1998 e 2005.",
       "fontes": [
         {
           "titulo": "World Armwrestling Championship",
@@ -527,6 +555,14 @@
         {
           "titulo": "WAF World Championships Results 2020-Present – The Armwrestling Archives",
           "url": "https://www.thearmwrestlingarchives.com/waf-world-championships-results-2020-present.html"
+        },
+        {
+          "titulo": "Campeões Mundiais – Confederação Brasileira de Luta de Braço e Halterofilismo (arquivo)",
+          "url": "http://web.archive.org/web/2018/http://www.cblbh.com.br/campeoes-mundiais/"
+        },
+        {
+          "titulo": "Marcio Barboza – Coffman Sports Management",
+          "url": "http://www.coffmansportsmanagement.com/MBarbosa.html"
         }
       ],
       "titulos": [
@@ -561,6 +597,26 @@
             }
           ],
           "nota": "Edição da WAWF, nome anterior da WAF. Categoria registrada como 200 lb (90,9 kg)."
+        },
+        {
+          "ano": 1980,
+          "genero": "F",
+          "prova": "Mão direita até 68 kg",
+          "campeao": "Maria Aparecida Martinez",
+          "local": "Calcutá, Índia",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Campeões Mundiais – Confederação Brasileira de Luta de Braço e Halterofilismo (arquivo)",
+              "url": "http://web.archive.org/web/2018/http://www.cblbh.com.br/campeoes-mundiais/"
+            },
+            {
+              "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
+              "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. O arquivo de resultados não informa o país; a confederação brasileira a registra como campeã."
         },
         {
           "ano": 1981,
@@ -729,14 +785,18 @@
           "campeao": "Fausto Aparecido Simplicio",
           "local": "Syracuse, Estados Unidos",
           "detalhe": "",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
               "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            },
+            {
+              "titulo": "Campeões Mundiais – Confederação Brasileira de Luta de Braço e Halterofilismo (arquivo)",
+              "url": "http://web.archive.org/web/2018/http://www.cblbh.com.br/campeoes-mundiais/"
             }
           ],
-          "nota": "Edição da WAWF, nome anterior da WAF. A lista de 1982 não informa países. O resultado traz Fauste Simplico, identificado aqui pelo bronze de 1981, em que aparece como brasileiro."
+          "nota": "Edição da WAWF, nome anterior da WAF. A lista de resultados de 1982 não informa países; a confederação brasileira o registra como campeão."
         },
         {
           "ano": 1982,
@@ -745,14 +805,18 @@
           "campeao": "José Cândido Pereira Lima Jr.",
           "local": "Syracuse, Estados Unidos",
           "detalhe": "",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
               "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            },
+            {
+              "titulo": "Campeões Mundiais – Confederação Brasileira de Luta de Braço e Halterofilismo (arquivo)",
+              "url": "http://web.archive.org/web/2018/http://www.cblbh.com.br/campeoes-mundiais/"
             }
           ],
-          "nota": "Edição da WAWF, nome anterior da WAF. A lista de 1982 não informa países. O resultado traz Jose Lima, identificado aqui pelo título de 1981; a identificação não tem segunda fonte."
+          "nota": "Edição da WAWF, nome anterior da WAF. A lista de resultados de 1982 não informa países; a confederação brasileira o registra como campeão."
         },
         {
           "ano": 1982,
@@ -761,14 +825,34 @@
           "campeao": "Maria Colis Jorge",
           "local": "Syracuse, Estados Unidos",
           "detalhe": "",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "WAWF World Results 1980-1989 – The Armwrestling Archives",
               "url": "https://www.thearmwrestlingarchives.com/wawf-world-results-1980-1989.html"
+            },
+            {
+              "titulo": "Campeões Mundiais – Confederação Brasileira de Luta de Braço e Halterofilismo (arquivo)",
+              "url": "http://web.archive.org/web/2018/http://www.cblbh.com.br/campeoes-mundiais/"
             }
           ],
-          "nota": "Edição da WAWF, nome anterior da WAF. A lista de 1982 não informa países. O resultado traz Maria Calis, identificada aqui pelo título de 1981 na mesma categoria."
+          "nota": "Edição da WAWF, nome anterior da WAF. A lista de resultados de 1982 não informa países; a confederação brasileira a registra como campeã."
+        },
+        {
+          "ano": 1983,
+          "genero": "M",
+          "prova": "Mão direita até 55 kg",
+          "campeao": "José Cândido Pereira Lima Jr.",
+          "local": "San José, Costa Rica",
+          "detalhe": "",
+          "checagem": "a conferir",
+          "fontes": [
+            {
+              "titulo": "Campeões Mundiais – Confederação Brasileira de Luta de Braço e Halterofilismo (arquivo)",
+              "url": "http://web.archive.org/web/2018/http://www.cblbh.com.br/campeoes-mundiais/"
+            }
+          ],
+          "nota": "Edição da WAWF, nome anterior da WAF. Registrado como José Lima pela confederação brasileira. O outro arquivo de 1983 é parcial e não traz esta categoria."
         },
         {
           "ano": 1985,
@@ -877,14 +961,18 @@
           "campeao": "Roberto Pareja",
           "local": "Netanya, Israel",
           "detalhe": "",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "WAF World Results 1990-1999 – The Armwrestling Archives",
               "url": "https://www.thearmwrestlingarchives.com/waf-world-results-1990-1999.html"
+            },
+            {
+              "titulo": "Campeões Mundiais – Confederação Brasileira de Luta de Braço e Halterofilismo (arquivo)",
+              "url": "http://web.archive.org/web/2018/http://www.cblbh.com.br/campeoes-mundiais/"
             }
           ],
-          "nota": "A lista de 1991 o registra pelo Brasil, como as de 1981 e 1993; as de 1985, 1986, 1988 e 1990 o registram pela Bolívia. Falta segunda fonte para a representação em 1991."
+          "nota": "Competiu pela Bolívia em 1985, 1986, 1987, 1988 e 1990. Em 1991 a lista de resultados o registra pelo Brasil, e a confederação brasileira também o conta."
         },
         {
           "ano": 1993,
@@ -1064,14 +1152,18 @@
           "campeao": "Márcio Barbosa",
           "local": "Springfield, Estados Unidos",
           "detalhe": "",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "World Armwrestling Federation Results 2000-2009 – The Armwrestling Archives",
               "url": "https://www.thearmwrestlingarchives.com/world-armwrestling-federation-results-2000-2009.html"
+            },
+            {
+              "titulo": "Marcio Barboza – Coffman Sports Management",
+              "url": "http://www.coffmansportsmanagement.com/MBarbosa.html"
             }
           ],
-          "nota": "A lista de 2002 traz o nome sem país; a identificação com o campeão de 1995, 1997 e 1998 não tem segunda fonte."
+          "nota": "A lista de 2002 traz o nome sem país; a biografia do atleta confirma o título."
         },
         {
           "ano": 2006,
@@ -1728,7 +1820,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "A Confederação Internacional de Tiro Prático (IPSC) organiza os World Shoots, campeonatos mundiais de cada arma (pistola, espingarda, carabina e Action Air). Cada divisão de equipamento dá um título, e a categoria geral é aberta a homens e mulheres.",
-      "nota": "Na pistola, o melhor brasileiro na categoria geral foi Augusto Ribas, prata na divisão Modified em 2005. Brasileiros venceram nas categorias júnior e sênior, que não contam aqui. No World Shoot de espingarda de 2026, em Corinto, na Grécia, a divisão Open foi do americano Jon Wiedell; os campeões gerais das outras divisões não foram encontrados.",
+      "nota": "Na pistola, o melhor brasileiro na categoria geral foi Augusto Ribas, prata na divisão Modified em 2005. Brasileiros venceram nas categorias júnior e sênior, que não contam aqui; em 2026, Lucas Schmitz Vargas foi campeão júnior da divisão Standard Manual na espingarda. As tabelas de carabina de 2017, 2019 e 2024 e a de Action Air de 2018 não trazem campeão geral brasileiro. No World Shoot de espingarda de 2026, em Corinto, na Grécia, a divisão Open foi do americano Jon Wiedell; os campeões gerais das outras divisões não foram encontrados.",
       "fontes": [
         {
           "titulo": "IPSC Shotgun World Shoots",
@@ -1741,6 +1833,18 @@
         {
           "titulo": "2026 IPSC Shotgun World Shoot: U.S. Women's Results",
           "url": "https://www.ssusa.org/content/2026-ipsc-shotgun-world-shoot-u-s-women-s-results/"
+        },
+        {
+          "titulo": "V IPSC Shotgun World Shoot 2026: the podiums – Benelli",
+          "url": "https://benelli.it/en/news/v-ipsc-shotgun-world-shoot-2026-the-podiums"
+        },
+        {
+          "titulo": "IPSC Rifle World Shoots",
+          "url": "https://en.wikipedia.org/wiki/IPSC_Rifle_World_Shoots"
+        },
+        {
+          "titulo": "IPSC Action Air World Shoots",
+          "url": "https://en.wikipedia.org/wiki/IPSC_Action_Air_World_Shoots"
         }
       ],
       "titulos": [
@@ -2049,6 +2153,10 @@
     {
       "nome": "Surdolimpíadas e mundiais para surdos (ICSD)",
       "motivo": "Esporte para surdos, fora do movimento paralímpico, como o futsal de surdos. O primeiro ouro do Brasil nas Surdolimpíadas foi o de Guilherme Maia nos 200 m livre, em Samsun, na Turquia, em 2017."
+    },
+    {
+      "nome": "Mundial de rafting da World Rafting Federation (WRF, 2025)",
+      "motivo": "Entidade rival da Federação Internacional de Rafting, que organiza o campeonato usado aqui. O Brasil 2 foi campeão geral masculino em Aluminé, na Argentina, e o Brasil 1 venceu o para-rafting. As duas entidades se uniram em 2026."
     }
   ]
 }

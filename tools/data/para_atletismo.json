@@ -9,7 +9,7 @@
       "paralimpico": true,
       "status": "parcial",
       "porque": "É o campeonato de maior nível do atletismo paralímpico fora dos Jogos Paralímpicos, organizado pelo Comitê Paralímpico Internacional (IPC) por meio do World Para Athletics. Existe desde 1994 (Berlim); chamou-se IPC Athletics World Championships até 2015 e World Para Athletics Championships a partir de 2017.",
-      "nota": "Ouros por edição, conferidos com o quadro de medalhas oficial: 2006, 4; 2011, 12; 2013, 16; 2015, 8; 2017, 8; 2019, 14; 2023, 14; 2024, 19; 2025, 15 (todas as contagens batem). Para 1994 (Berlim) e 2002 (Villeneuve-d'Ascq) não há quadro de medalhas disponível, e os títulos vêm dos resultados oficiais, 6 em cada edição; os de 1994 foram lidos por OCR e o livro de 2002 não traz os revezamentos. O Comitê Paralímpico Brasileiro contava 74 ouros antes do Mundial de 2023, sem incluir 1998, o mesmo número desta lista até 2019. De 1998 (Birmingham) não foi encontrada fonte com os resultados completos, e a edição não está listada. Em 2024 e 2025, as listas de medalhistas e os resultados vêm dos livros oficiais. Até 2011 os guias de atletas T11/T12 não recebiam medalha; nas edições antigas o guia só aparece quando a súmula o registra.",
+      "nota": "Ouros por edição, conferidos com o quadro de medalhas oficial: 2006, 4; 2011, 12; 2013, 16; 2015, 8 em Doha, mais 1 na maratona, disputada em Londres e fora daquele quadro; 2017, 8; 2019, 14; 2023, 14; 2024, 19; 2025, 15. Para 1994 (Berlim) e 2002 (Villeneuve-d'Ascq) não há quadro de medalhas disponível, e os títulos vêm dos resultados oficiais, 6 em cada edição. O Comitê Paralímpico Brasileiro contava 74 ouros antes do Mundial de 2023, sem incluir 1998. É a mesma soma desta lista até 2019 sem a edição de 1998 e sem a maratona de Londres, o que sustenta os 6 ouros de 1994 e os 6 de 2002. De 1998 (Birmingham) não foi encontrada fonte com os resultados completos: o único ouro listado vem do perfil da atleta no Comitê Paralímpico Internacional, e pode haver outros. Não houve Mundial em 2026. Até 2011 os guias de atletas T11/T12 não recebiam medalha; nas edições antigas o guia só aparece quando a súmula o registra.",
       "fontes": [
         {
           "titulo": "Medal Standings – IPC Athletics World Championships Christchurch 2011",
@@ -114,6 +114,22 @@
         {
           "titulo": "Guia de Imprensa – Mundial de Atletismo Paralímpico Paris 2023 – CPB",
           "url": "https://cpb.org.br/wp-content/uploads/2023/11/Guia_Imprensa_Mundial_Atletismo_2023.pdf"
+        },
+        {
+          "titulo": "Three world records set at marathon World Championships – IPC",
+          "url": "https://www.paralympic.org/news/three-world-records-set-marathon-world-championships"
+        },
+        {
+          "titulo": "IPC Athletics Marathon World Championships 2015 – Resultados",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Leichtathletik_2015_London_GBR_(Marathon).pdf"
+        },
+        {
+          "titulo": "Chentouf sets visually impaired marathon world record at WPA Marathon Championships",
+          "url": "https://runningmagazine.ca/?p=61648"
+        },
+        {
+          "titulo": "Sonia Gouveia – perfil no Comitê Paralímpico Internacional",
+          "url": "https://web.archive.org/web/20240416020739/https://www.paralympic.org/sonia-gouveia"
         }
       ],
       "titulos": [
@@ -124,9 +140,9 @@
           "campeao": "Miracema Ferraz",
           "local": "Berlim, Alemanha",
           "detalhe": "35,80 s",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [],
-          "nota": "Só duas atletas na final; não foi possível confirmar se houve entrega de medalha."
+          "nota": "Só duas atletas na final. A súmula oficial traz o 1º lugar, e a soma de ouros do Comitê Paralímpico Brasileiro só fecha com ele."
         },
         {
           "ano": 1994,
@@ -135,9 +151,9 @@
           "campeao": "Miracema Ferraz",
           "local": "Berlim, Alemanha",
           "detalhe": "2:17,23",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [],
-          "nota": "Só duas atletas na final; não foi possível confirmar se houve entrega de medalha."
+          "nota": "Só duas atletas na final. A súmula oficial traz o 1º lugar, e a soma de ouros do Comitê Paralímpico Brasileiro só fecha com ele."
         },
         {
           "ano": 1994,
@@ -182,6 +198,22 @@
           "checagem": "conferido",
           "fontes": [],
           "nota": "Final com três atletas."
+        },
+        {
+          "ano": 1998,
+          "genero": "F",
+          "prova": "Lançamento de disco F53",
+          "campeao": "Sônia Gouveia",
+          "local": "Birmingham, Reino Unido",
+          "detalhe": "",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Sonia Gouveia – perfil no Comitê Paralímpico Internacional",
+              "url": "https://web.archive.org/web/20240416020739/https://www.paralympic.org/sonia-gouveia"
+            }
+          ],
+          "nota": "1º lugar na final, no registro de resultados do Comitê Paralímpico Internacional, que não mostra a marca."
         },
         {
           "ano": 2002,
@@ -752,6 +784,30 @@
           "checagem": "conferido",
           "fontes": [],
           "nota": "Nenhum guia listado nos resultados oficiais."
+        },
+        {
+          "ano": 2015,
+          "genero": "M",
+          "prova": "Maratona T13",
+          "campeao": "Aniceto Antônio dos Santos",
+          "local": "Londres, Reino Unido",
+          "detalhe": "2:35:42",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Three world records set at marathon World Championships – IPC",
+              "url": "https://www.paralympic.org/news/three-world-records-set-marathon-world-championships"
+            },
+            {
+              "titulo": "IPC Athletics Marathon World Championships 2015 – Resultados",
+              "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Leichtathletik_2015_London_GBR_(Marathon).pdf"
+            },
+            {
+              "titulo": "2015 IPC Athletics World Championships – Men's marathon",
+              "url": "https://en.wikipedia.org/wiki/2015_IPC_Athletics_World_Championships_%E2%80%93_Men%27s_marathon"
+            }
+          ],
+          "nota": "As maratonas do Mundial de 2015 foram disputadas em 26 de abril, junto com a Maratona de Londres, e não entram no quadro de medalhas de Doha."
         },
         {
           "ano": 2017,

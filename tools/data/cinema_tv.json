@@ -385,6 +385,10 @@
         {
           "titulo": "Morte e Vida Severina – Memória Globo",
           "url": "https://memoriaglobo.globo.com/entretenimento/especiais/morte-e-vida-severina/"
+        },
+        {
+          "titulo": "International Emmy to 'Alice' – The New York Times, 26/11/1981 (arquivo)",
+          "url": "http://web.archive.org/web/20160304112839/http://www.nytimes.com/1981/11/26/arts/international-emmy-to-alice.html"
         }
       ],
       "titulos": [
@@ -395,14 +399,18 @@
           "campeao": "Vinicius para Crianças – Arca de Noé",
           "local": "Nova York, Estados Unidos",
           "detalhe": "9ª edição, em 23 de novembro de 1981. Especial musical da TV Globo, exibido em 1980, com base nos poemas infantis de Vinicius de Moraes.",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "9th International Emmy Awards – Wikipedia",
               "url": "https://en.wikipedia.org/wiki/9th_International_Emmy_Awards"
+            },
+            {
+              "titulo": "International Emmy to 'Alice' – The New York Times, 26/11/1981 (arquivo)",
+              "url": "http://web.archive.org/web/20160304112839/http://www.nytimes.com/1981/11/26/arts/international-emmy-to-alice.html"
             }
           ],
-          "nota": "A vitória aparece na Wikipédia e na imprensa brasileira, mas o arquivo oficial da Academia Internacional não lista as categorias de artes daquela época, e o comunicado da Academia de 2009 trata Caminho das Índias como o primeiro Emmy Internacional do Brasil."
+          "nota": "Noticiado na época pelo The New York Times. O arquivo atual da Academia não lista as categorias de artes daqueles anos."
         },
         {
           "ano": 1982,

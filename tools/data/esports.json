@@ -498,13 +498,21 @@
       "competicao": "Point Blank International Championship (PBIC)",
       "tipo": "time",
       "paralimpico": false,
-      "status": "parcial",
+      "status": "completo",
       "porque": "O PBIC é o campeonato mundial do Point Blank, disputado desde 2011 entre os times classificados nas ligas nacionais. O Point Blank World Challenge (PBWC) era um torneio paralelo, menor.",
-      "nota": "Não foram achadas páginas abertas com os campeões do PBIC de 2024 a 2026. As notícias vistas em busca não apontam brasileiros entre os campeões.",
+      "nota": "Conferidos os campeões do PBIC de 2011 a 2026. O histórico oficial da Zepetto não traz edição entre 2019 e 2023. O título de 2019 é o único do Brasil: os campeões seguintes foram da Indonésia (2023), do Azerbaijão (2024 e 2025) e da Rússia (2026).",
       "fontes": [
         {
           "titulo": "Point Blank International Championship – Esports Earnings",
           "url": "https://www.esportsearnings.com/leagues/558-point-blank-international-championship/events"
+        },
+        {
+          "titulo": "Point Blank World Championship: resultados – Zepetto",
+          "url": "https://fps-pb.zepetto.com/result/list"
+        },
+        {
+          "titulo": "Notícia oficial sobre o título brasileiro de 2019 – Zepetto",
+          "url": "https://fps-pb.zepetto.com/news/view?idx=952"
         }
       ],
       "titulos": [

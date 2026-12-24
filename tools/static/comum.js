@@ -21,26 +21,44 @@
   function pageTitle() { var d = document.title; return !SITE || d.indexOf(SITE) >= 0 ? d : d + " · " + SITE; }
 
   var menu = null, opener = null;
-  function closeMenu() { if (menu) { menu.remove(); menu = null; if (opener) opener.setAttribute("aria-expanded", "false"); } }
+  // celular: a folha de compartilhamento do sistema; computador: o menu
+  function nativo() { return !!navigator.share && matchMedia("(pointer: coarse)").matches; }
+  function marcar(btn, aberto) { btn.setAttribute("aria-haspopup", "menu"); btn.setAttribute("aria-expanded", aberto ? "true" : "false"); }
+  function closeMenu() { if (menu) { var m = menu; menu = null; m.remove(); if (opener) marcar(opener, false); } }
+  function itens() { return [].slice.call(menu.querySelectorAll("a, button")); }
+  if (!nativo()) [].forEach.call(document.querySelectorAll("[data-share]"), function (x) { marcar(x, false); });
   function openMenu(btn) {
-    closeMenu(); opener = btn; btn.setAttribute("aria-expanded", "true");
+    closeMenu(); opener = btn; marcar(btn, true);
     var u = encodeURIComponent(pageUrl()), t = encodeURIComponent(pageTitle());
     menu = document.createElement("div");
-    menu.className = "share-menu"; menu.setAttribute("role", "menu");
+    menu.className = "share-menu"; menu.setAttribute("role", "menu"); menu.setAttribute("aria-label", T("Compartilhar", "Share"));
     menu.innerHTML =
       '<a role="menuitem" href="https://wa.me/?text=' + t + "%20" + u + '" target="_blank" rel="noopener">WhatsApp</a>' +
       '<a role="menuitem" href="https://x.com/intent/post?text=' + t + "&url=" + u + '" target="_blank" rel="noopener">X (Twitter)</a>' +
       '<a role="menuitem" href="https://www.facebook.com/sharer/sharer.php?u=' + u + '" target="_blank" rel="noopener">Facebook</a>' +
       '<a role="menuitem" href="https://t.me/share/url?url=' + u + "&text=" + t + '" target="_blank" rel="noopener">Telegram</a>' +
       '<button role="menuitem" type="button" data-copy>' + T("Copiar link", "Copy link") + '</button>';
+    itens().forEach(function (x) { x.tabIndex = -1; });
+    menu.addEventListener("keydown", teclas);
+    menu.addEventListener("focusout", function (e) { if (menu && e.relatedTarget && e.relatedTarget !== opener && !menu.contains(e.relatedTarget)) closeMenu(); });
     document.body.appendChild(menu);
     var r = btn.getBoundingClientRect(), w = menu.offsetWidth;
     menu.style.top = (r.bottom + scrollY + 8) + "px";
     menu.style.left = Math.max(12, Math.min(r.right + scrollX - w, document.documentElement.clientWidth - w - 12)) + "px";
     menu.querySelector("a, button").focus();
   }
+  // setas, Home e End andam pelos itens; Tab fecha e segue a partir do botão
+  function teclas(e) {
+    var l = itens(), i = l.indexOf(document.activeElement), n = -1;
+    if (e.key === "ArrowDown") n = (i + 1) % l.length;
+    else if (e.key === "ArrowUp") n = (i - 1 + l.length) % l.length;
+    else if (e.key === "Home") n = 0;
+    else if (e.key === "End") n = l.length - 1;
+    else if (e.key === "Tab") { var o = opener; closeMenu(); if (o) o.focus(); return; }
+    if (n >= 0) { e.preventDefault(); l[n].focus(); }
+  }
   function copy(btn) {
-    var url = pageUrl(), done = function () { btn.textContent = T("Link copiado!", "Link copied!"); setTimeout(closeMenu, 1200); };
+    var url = pageUrl(), done = function () { btn.textContent = T("Link copiado!", "Link copied!"); setTimeout(function () { var dentro = menu && menu.contains(document.activeElement); closeMenu(); if (dentro && opener) opener.focus(); }, 1200); };
     if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () { prompt(T("Copie o link:", "Copy the link:"), url); });
     else { prompt(T("Copie o link:", "Copy the link:"), url); }
   }
@@ -49,8 +67,7 @@
     if (b) {
       e.preventDefault();
       if (menu && opener === b) { closeMenu(); return; }
-      // celular: a folha de compartilhamento do sistema; computador: o menu
-      if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+      if (nativo()) {
         navigator.share({ title: pageTitle(), url: pageUrl() }).catch(function () {});
       } else openMenu(b);
       return;

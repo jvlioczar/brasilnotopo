@@ -26,7 +26,7 @@ STATIC = TOOLS / 'static'
 NOME = 'Brasil no Topo do Mundo'
 SITE = 'https://brasilnotopodomundo.biblioverse.org'
 ATUALIZADO = datetime.date(2026, 12, 24)
-VERSAO = '2026-12-24-r24'          # muda o ?v= dos arquivos (cache)
+VERSAO = '2026-12-24-r25'          # muda o ?v= dos arquivos (cache)
 CF_TOKEN = ''                     # Cloudflare Web Analytics; vazio = sem beacon
 LINKEDIN = 'https://www.linkedin.com/company/biblioverse.org'
 BAR_KEY = 'brasilnotopodomundo'   # chave na superbar (catalog.json do hub)
@@ -566,7 +566,7 @@ def pagina_inicial(mods, total, n_campeoes):
       <h1><span class="linha">Tudo que o Brasil já foi</span> <span class="hl">campeão mundial</span></h1>
       <p class="lead">Seleções, atletas, clubes e times campeões mundiais, no campeonato de maior nível de cada modalidade e olimpíadas. Da primeira estrela, em 1958, ao título mais recente, com fonte para cada conquista.</p>
       <div class="hero-busca">
-        <label class="search big" for="q">{ICO['search']}<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Busque um atleta, esporte, time ou ano…" aria-label="Buscar" aria-controls="sug" aria-expanded="false"><kbd>/</kbd></label>
+        <label class="search big" for="q">{ICO['search']}<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Busque um atleta, esporte, time ou ano…" aria-label="Buscar" aria-controls="sug"><kbd>/</kbd></label>
         <div id="sug" class="sug" role="region" aria-label="Resultados da busca" aria-live="polite" hidden></div>
       </div>
       <div class="quick" id="quick"><span>Experimente:</span>{''.join(atalhos)}</div>
@@ -647,9 +647,16 @@ def pagina_modalidade(m, ant, prox):
         titulo_pag = f'{m["esporte"]} nos {m["competicao"]}: os ouros do Brasil · {NOME}'
     elif m['secao'] == 'premios':
         titulo_pag = f'{m["esporte"]}: as vitórias do Brasil · {NOME}'
+    elif m.get('titulo_repete'):   # duas competições do mesmo esporte: o nome da competição diferencia
+        titulo_pag = f'{m["competicao"]}: os títulos do Brasil · {NOME}'
     else:
         titulo_pag = f'{m["esporte"]}: os títulos mundiais do Brasil · {NOME}'
-    if m['secao'] == 'premios':
+    if m['secao'] == 'olimpiadas':
+        periodo = f'de {min(anos)} a {max(anos)}' if min(anos) != max(anos) else f'em {anos[0]}'
+        desc = (f'{m["esporte"]} nos {m["competicao"]}: os {m["n"]} ouros do Brasil, {periodo}, com campeões, detalhes e fontes.'
+                if m['n'] > 1 else
+                f'{m["esporte"]} nos {m["competicao"]}: o ouro do Brasil em {anos[0]}, com campeões, detalhes e fontes.')
+    elif m['secao'] == 'premios':
         desc = (f'As {m["n"]} vitórias do Brasil no {m["esporte"]}, de {min(anos)} a {max(anos)}, com detalhes e fontes.'
                 if m['n'] > 1 else f'A vitória do Brasil no {m["esporte"]} ({anos[0]}), com detalhes e fontes.')
     else:
@@ -829,7 +836,7 @@ def pagina_sobre(mods, fora, total):
 
 
 def pagina_fontes(mods):
-    desc = f'As fontes usadas para conferir cada título mundial do Brasil no {NOME}.'
+    desc = 'As fontes usadas para conferir cada título mundial do Brasil, competição por competição.'
     h = head(f'Fontes · {NOME}', desc, 'fontes.html', '')
     h += topo('', 'fontes.html')
     blocos = []
@@ -941,6 +948,9 @@ def main():
     if mdir.exists():
         for p in mdir.glob('*.html'):
             p.unlink()
+    repete = Counter(m['esporte'] for m in mods if m['secao'] not in ('olimpiadas', 'premios'))
+    for m in mods:
+        m['titulo_repete'] = m['secao'] not in ('olimpiadas', 'premios') and repete[m['esporte']] > 1
     escrever(ROOT / 'index.html', pagina_inicial(mods, total, len(campeoes)))
     for i, m in enumerate(mods):
         ant = mods[i - 1] if i > 0 else None

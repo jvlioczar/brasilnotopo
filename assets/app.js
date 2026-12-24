@@ -129,11 +129,9 @@
     }
     sug.innerHTML = html;
     sug.hidden = false;
-    q.setAttribute('aria-expanded', 'true');
   }
   function fecharSug() {
     sug.hidden = true;
-    q.setAttribute('aria-expanded', 'false');
   }
 
   function seg(id, key) {
@@ -194,7 +192,7 @@
     var itens = $$('a, button', sug), i = itens.indexOf(document.activeElement);
     if (e.key === 'ArrowDown' && i < itens.length - 1) { e.preventDefault(); itens[i + 1].focus(); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); (i > 0 ? itens[i - 1] : q).focus(); }
-    else if (e.key === 'Escape') { sugAberta = false; fecharSug(); q.focus(); }
+    else if (e.key === 'Escape') { q.focus(); sugAberta = false; fecharSug(); }   // o foco no campo reabre a lista; por isso fecha depois
   });
   sug.addEventListener('click', function (e) {
     var b = e.target.closest('[data-acao]');

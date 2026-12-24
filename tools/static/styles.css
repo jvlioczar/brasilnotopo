@@ -8,7 +8,7 @@
   --muted: #5F6B82;
   --line: #E0E6DB;
   --primary: var(--green); --primary-soft: var(--green-soft); --gold: var(--yellow);   /* nomes usados por comum.css */
-  --green: #00843D;
+  --green: #007A38;
   --green-2: #009C3B;
   --green-soft: #DCF1E2;
   --yellow: #FFD21F;
@@ -369,4 +369,9 @@ table.tit { width: 100%; border-collapse: collapse; font-size: 15px; }
 @media (max-width: 420px) {
   .logo span { font-size: 16px; }
   .seg button { padding: 8px 7px; }
+}
+@media (max-width: 359px) {   /* 320 px: o topo cabe sem rolagem lateral */
+  .logo, .foot-logo { gap: 7px; }
+  .logo span { font-size: 14px; }
+  .logo svg { width: 32px; height: 32px; }
 }

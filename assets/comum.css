@@ -44,4 +44,12 @@
 .share-menu a, .share-menu button { display: block; width: 100%; padding: 9px 12px; border: 0; border-radius: 8px; background: none; color: var(--ink); font: 600 14px var(--body); text-align: left; text-decoration: none; cursor: pointer; }
 .share-menu a:hover, .share-menu button:hover, .share-menu a:focus-visible, .share-menu button:focus-visible { background: var(--primary-soft); color: var(--primary); outline: none; }
 
-@media print { .to-top, .share-menu, .foot-rec { display: none !important; } .footer { margin-top: 24px; } }
+/* barra da BiblioVerse: contraste mínimo de 4,5 (o CSS da barra chega depois; por isso o seletor mais forte) */
+.bvbar .bvbar-count { background: var(--bvbar-accent, #F5B700); color: #17151F; }
+.bvbar .bvbar-pill { background: color-mix(in srgb, currentColor 8%, transparent); }
+.bvbar .bvbar-pill:hover { background: color-mix(in srgb, currentColor 8%, transparent); box-shadow: inset 0 0 0 1.5px currentColor; }
+
+@media print {
+  .bvbar, .skip, .topnav, .mnav, .topbar button, .topbar .lang, .search, .toolbar, .quick, .tabs, .squad-switch, .more-wrap, .pager, [data-share], .to-top, .share-menu, .foot-rec { display: none !important; }
+  .footer { margin-top: 24px; }
+}

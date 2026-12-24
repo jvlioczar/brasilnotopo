@@ -2050,10 +2050,15 @@
           "genero": "X",
           "prova": "Duplas mistas",
           "campeao": "Fabrício Neis e Ninny Valentini (Itália)",
-          "local": "",
-          "detalhe": "Final contra os brasileiros Vitória Marchezini e Leonardo Garrosino.",
+          "local": "Cesenatico, Itália",
+          "detalhe": "Final contra os brasileiros Vitória Marchezini e Leonardo Garrosino: 4–1, 2–4 e 12–10.",
           "checagem": "conferido",
-          "fontes": [],
+          "fontes": [
+            {
+              "titulo": "Beach Tennis World Championships, Cesenatico, 2025: chave oficial de duplas masculinas (ITF)",
+              "url": "https://www.supertennis.tv/media/FIT/Federtennis/News/Allegati_Pdf/Beach_Tennis/20250907_M_MDD.pdf"
+            }
+          ],
           "nota": "Dupla com atleta de outro país; conta como título do atleta brasileiro."
         },
         {
@@ -2061,10 +2066,15 @@
           "genero": "X",
           "prova": "Duplas mistas",
           "campeao": "André Baran e Ninny Valentini (Itália)",
-          "local": "",
-          "detalhe": "Final contra os brasileiros Vitória Marchezini e Fabrício Neis.",
+          "local": "Matosinhos, Portugal",
+          "detalhe": "Final contra os brasileiros Vitória Marchezini e Fabrício Neis: 6–3, 1–6 e 10–7.",
           "checagem": "conferido",
-          "fontes": [],
+          "fontes": [
+            {
+              "titulo": "World Championships 2026 (Câmara Municipal de Matosinhos)",
+              "url": "https://www.cm-matosinhos.pt/evento/world-championships-2026"
+            }
+          ],
           "nota": "Dupla com atleta de outro país; conta como título do atleta brasileiro."
         }
       ]

@@ -25,11 +25,11 @@ Prévia local: configuração `brasilnotopodomundo` (porta 8880) em `Documents\b
 | Visual e interação | `tools/static/styles.css`, `app.js`, `theme.js` (copiados para `assets/`) |
 | Cloudflare Web Analytics | `CF_TOKEN` em `build.py` (vazio = sem beacon; a página Sobre muda o texto de privacidade sozinha) |
 
-Cada arquivo de `tools/data/` cobre uma área: `futebol.json`, `coletivos.json`, `olimpicos1.json`, `olimpicos2.json`, `lutas_motor.json`, `para_atletismo.json`, `para_outros.json`, `esports.json`. Arquivos que começam com `_` são ignorados.
+Cada arquivo de `tools/data/` cobre uma área: `animacao_ilustracao.json`, `cinema_tv.json`, `coletivos.json`, `concursos_beleza.json`, `conhecimento.json`, `esports.json`, `fisiculturismo_geo.json`, `futebol.json`, `jogos.json`, `lutas_motor.json`, `musica.json`, `novos_esportes.json`, `olimpiadas.json`, `olimpicos1.json`, `olimpicos2.json`, `outras_areas.json`, `outros_esportes.json`, `para_atletismo.json`, `para_outros.json`, `paralimpiadas.json`, `premios.json`, `robotica.json`. Arquivos que começam com `_` são ignorados.
 
 ## Regras editoriais
 
-- Só o campeonato de maior nível de cada modalidade; Olimpíadas não contam (ver `CRITERIOS.md`).
+- Só o campeonato de maior nível de cada modalidade, mais o ouro nos Jogos Olímpicos e Paralímpicos, que também conta (ver `CRITERIOS.md`).
 - Nenhum esporte com animais.
 - Todo título com fonte; o que não foi confirmado fica marcado como `a conferir`.
 - Nunca citar assuperlistas. Fontes mostram só o título da página, sem autor.
@@ -37,4 +37,4 @@ Cada arquivo de `tools/data/` cobre uma área: `futebol.json`, `coletivos.json`,
 
 ## Publicar
 
-Ainda não publicado. Repositório: `jvlioczar/brasilnotopo` (GitHub Pages, branch `main`, raiz). Domínio: `brasilnotopodomundo.biblioverse.org` (o `CNAME` já é gerado). Faltam o primeiro envio ao repositório, o DNS, o site no Cloudflare Web Analytics e a entrada `brasilnotopodomundo` no `_tools/catalog.json` do hub (grupo `sports`), para aparecer na superbar e no hub.
+No ar em https://brasilnotopodomundo.biblioverse.org desde 18/12/2026. A pasta do projeto é o clone de `jvlioczar/brasilnotopo` (GitHub Pages, branch `main`, raiz): gere o site, faça o commit e o push para `main`, e o Pages publica. O `CNAME` é gerado pelo build. Antes do push, rode `git pull`, porque o GitHub pode ter criado um commit no `CNAME`. Falta o Cloudflare Web Analytics (`CF_TOKEN` está vazio).

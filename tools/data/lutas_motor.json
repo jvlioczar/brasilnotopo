@@ -7031,7 +7031,12 @@
           "local": "",
           "detalhe": "Toyota Gazoo Racing (Hilux), com o navegador Armand Monleón; título decidido no Rali do Marrocos, última etapa",
           "checagem": "conferido",
-          "fontes": [],
+          "fontes": [
+            {
+              "titulo": "Lucas Moraes takes W2RC Drivers' Championship title after Nasser Saleh Al-Attiyah incurs late time penalty in Morocco",
+              "url": "https://api.fia.com/news/lucas-moraes-takes-w2rc-drivers-championship-title-after-nasser-saleh-al-attiyah-incurs-late"
+            }
+          ],
           "nota": "Primeiro título mundial da FIA para um brasileiro desde Ayrton Senna."
         }
       ]
@@ -7385,6 +7390,10 @@
     {
       "nome": "ADCC: Mackenzie Dern, até 60 kg (2015)",
       "motivo": "Nascida nos EUA e com dupla nacionalidade; é registrada pelos EUA nas listas de campeões."
+    },
+    {
+      "nome": "Jet ski (World Finals da IJSBA)",
+      "motivo": "Lucas Faria foi bicampeão da Ski GP Pro nas World Finals de outubro de 2026, em Lake Havasu City, nos Estados Unidos, segundo a imprensa especializada. A IJSBA é separada da federação internacional de motonáutica (UIM), que tem o próprio campeonato mundial da modalidade, o Aquabike."
     }
   ]
 }

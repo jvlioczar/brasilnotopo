@@ -1,6 +1,6 @@
 # Brasil no Topo do Mundo
 
-> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1791 conquistas em 170 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
+> Todos os títulos mundiais do Brasil no campeonato de maior nível de cada modalidade: 1793 conquistas em 170 competições, de seleções, atletas, clubes e times de esports, com fontes. Em português.
 
 Atualizado em 24 de dezembro de 2026. Critérios: https://brasilnotopodomundo.biblioverse.org/sobre.html
 
@@ -51,7 +51,7 @@ Atualizado em 24 de dezembro de 2026. Critérios: https://brasilnotopodomundo.bi
 - [Vôlei: Campeonato Mundial de Vôlei (FIVB)](https://brasilnotopodomundo.biblioverse.org/m/volei.html): 3 títulos
 - [Handebol: Campeonato Mundial de Handebol (IHF)](https://brasilnotopodomundo.biblioverse.org/m/handebol.html): 1 título
 - [Bodyboard: Circuito Mundial de Bodyboard (Morey Boogie, GOB, IBA, APB, IBC)](https://brasilnotopodomundo.biblioverse.org/m/bodyboard.html): 37 títulos
-- [Kitesurfe: Circuito mundial profissional (WKL, depois GKA Kite World Tour)](https://brasilnotopodomundo.biblioverse.org/m/kitesurfe.html): 22 títulos
+- [Kitesurfe: Circuito mundial profissional (WKL, depois GKA Kite World Tour)](https://brasilnotopodomundo.biblioverse.org/m/kitesurfe.html): 24 títulos
 - [Vela: Campeonatos Mundiais das classes olímpicas](https://brasilnotopodomundo.biblioverse.org/m/vela.html): 20 títulos
 - [Rafting: Campeonato Mundial de Rafting (IRF)](https://brasilnotopodomundo.biblioverse.org/m/rafting.html): 11 títulos
 - [Windsurfe: Mundial da classe olímpica de prancha (regata) e circuito mundial da PWA (ondas e freestyle)](https://brasilnotopodomundo.biblioverse.org/m/windsurfe.html): 10 títulos

@@ -1102,14 +1102,22 @@
           "campeao": "Cristina Pereira",
           "local": "Rio de Janeiro, Brasil",
           "detalhe": "Categoria disputada por faixas-roxas, marrons e pretas juntas",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "4º Mundial de Jiu-Jitsu – Kime",
               "url": "https://kime.com.br/4o-mundial-de-jiu-jitsu-comprido-e-leo-leite-dao-titulo-a-alliance/"
+            },
+            {
+              "titulo": "1999 World Jiu-Jitsu IBJJF Championship: resultados",
+              "url": "https://ibjjf.com/events/results/1999-world-jiu-jitsu-ibjjf-championship"
+            },
+            {
+              "titulo": "IBJJF World Jiu-Jitsu Championship",
+              "url": "https://en.wikipedia.org/wiki/IBJJF_World_Jiu-Jitsu_Championship"
             }
           ],
-          "nota": "A imprensa da época confirma a categoria e grafa Cristiane; a IBJJF grafa Cristina. Nenhuma fonte aberta informa a nacionalidade."
+          "nota": "A IBJJF a registra como Cristina, da Nova União; a imprensa da época grafa Cristiane. A lista de campeões da Wikipédia em inglês informa o país, Brasil."
         },
         {
           "ano": 1999,

@@ -1479,7 +1479,7 @@
       "paralimpico": false,
       "status": "parcial",
       "porque": "Freestyle, ondas (kite-surf) e big air não são olímpicos; nelas o título mundial é o do circuito profissional: o PKRA, até 2015, a World Kiteboarding League, criada em 2016, e, desde 2018, o GKA Kite World Tour, com aval da World Sailing. A Fórmula Kite, classe olímpica, não teve campeão brasileiro nos resultados consultados.",
-      "nota": "Os títulos de 2008, 2009 e 2010 são do PKRA, circuito mundial anterior à WKL; a tabela de campeões de freestyle desde 2001 não traz outro brasileiro antes de 2016. Guilly Brandão é citado como tricampeão mundial de ondas: o título de 2005 aparece na imprensa, mas sem o nome do circuito, e por isso não entrou. Mikaili Sol competiu pelos EUA em 2023; esse título está na lista de fora.",
+      "nota": "Os títulos de 2008, 2009 e 2010 são do PKRA, circuito mundial anterior à WKL; a tabela de campeões de freestyle desde 2001 não traz outro brasileiro antes de 2016. Guilly Brandão é citado como tricampeão mundial de ondas: o título de 2005 aparece na imprensa, mas sem o nome do circuito, e por isso não entrou. O circuito conta nove títulos mundiais de Mikaili Sol até 2026; aqui são oito, porque em 2023 ela competiu pelos EUA, e esse título está na lista de fora.",
       "fontes": [
         {
           "titulo": "Bruna Kajiya",
@@ -1518,11 +1518,15 @@
           "campeao": "Guilly Brandão",
           "local": "Matanzas, Chile",
           "detalhe": "Circuito PKRA; venceu a etapa que valia o mundial de ondas, à frente do holandês Kevin Langeree.",
-          "checagem": "a conferir",
+          "checagem": "conferido",
           "fontes": [
             {
               "titulo": "Kiteboarding World, outubro de 2008",
               "url": "https://kiteboardingworld.blogspot.com/2008/10/"
+            },
+            {
+              "titulo": "PKRA: ranking final de 2008 (arquivo)",
+              "url": "http://web.archive.org/web/20090330032825/http://www.prokitetour.com:80/"
             }
           ],
           "nota": "O KPWT, circuito concorrente, teve outro campeão em 2008: o cabo-verdiano Mitu Monteiro."
@@ -1817,6 +1821,22 @@
         {
           "ano": 2025,
           "genero": "F",
+          "prova": "Big air",
+          "campeao": "Mikaili Sol",
+          "local": "Le Barcarès, França",
+          "detalhe": "Circuito GKA; título garantido na vitória no Lords of Tram.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "New Big Air World Champions crowned at Lords of Tram",
+              "url": "https://www.gkakiteworldtour.com/new-big-air-world-champions-crowned-at-lords-of-tram/"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2025,
+          "genero": "F",
           "prova": "Freestyle",
           "campeao": "Bruna Kajiya",
           "local": "Taíba, Brasil",
@@ -1842,6 +1862,22 @@
             {
               "titulo": "Taíba Triumph: Local Heroes and New Champions Shine at the GKA Kite-Surf World Cup Finale",
               "url": "https://www.gkakiteworldtour.com/?p=87584"
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "ano": 2026,
+          "genero": "F",
+          "prova": "Big air",
+          "campeao": "Mikaili Sol",
+          "local": "Mykonos, Grécia",
+          "detalhe": "Circuito GKA; venceu a etapa final e o ranking da temporada.",
+          "checagem": "conferido",
+          "fontes": [
+            {
+              "titulo": "Mykonos Delivers: A Record Prize Purse, World Titles, and a Final to Remember",
+              "url": "https://www.gkakiteworldtour.com/?p=88860"
             }
           ],
           "nota": ""

@@ -26,7 +26,7 @@ STATIC = TOOLS / 'static'
 NOME = 'Brasil no Topo do Mundo'
 SITE = 'https://brasilnotopodomundo.biblioverse.org'
 ATUALIZADO = datetime.date(2026, 12, 24)
-VERSAO = '2026-12-24-r23'          # muda o ?v= dos arquivos (cache)
+VERSAO = '2026-12-24-r24'          # muda o ?v= dos arquivos (cache)
 CF_TOKEN = ''                     # Cloudflare Web Analytics; vazio = sem beacon
 LINKEDIN = 'https://www.linkedin.com/company/biblioverse.org'
 BAR_KEY = 'brasilnotopodomundo'   # chave na superbar (catalog.json do hub)
@@ -814,7 +814,7 @@ def pagina_sobre(mods, fora, total):
 {(f'<details class="fora-box"><summary>Ver os {len(itens)} casos que ficaram de fora, com o motivo</summary><ul class="fora">' + ''.join(itens) + '</ul></details>') if itens else ''}
 
 <h2>Como conferimos</h2>
-<p>Cada título tem pelo menos uma fonte: a página oficial da federação, os resultados da competição ou levantamentos de referência. As fontes estão no pé de cada modalidade e reunidas na página <a href="fontes.html">Fontes</a>.{f" Os {a_conferir} títulos ainda sem confirmação completa aparecem marcados como <em>a conferir</em>." if a_conferir else ""}</p>
+<p>Cada título tem pelo menos uma fonte: a página oficial da federação, os resultados da competição ou levantamentos de referência. As fontes estão no pé de cada modalidade e reunidas na página <a href="fontes.html">Fontes</a>.{(" O único título ainda sem confirmação completa aparece marcado como <em>a conferir</em>." if a_conferir == 1 else f" Os {a_conferir} títulos ainda sem confirmação completa aparecem marcados como <em>a conferir</em>.") if a_conferir else ""}</p>
 {parc}
 <p>Encontrou um erro ou um título faltando? <a href="{LINKEDIN}" target="_blank" rel="noopener">Mande uma mensagem para a BiblioVerse no LinkedIn</a>.</p>
 

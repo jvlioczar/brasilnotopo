@@ -130,6 +130,10 @@
         {
           "titulo": "Sonia Gouveia – perfil no Comitê Paralímpico Internacional",
           "url": "https://web.archive.org/web/20240416020739/https://www.paralympic.org/sonia-gouveia"
+        },
+        {
+          "titulo": "Jogos Mundiais da IBSA, São Paulo 2007: resultados do atletismo",
+          "url": "https://oepc.at/downloads/Ergebnislisten_Weltmeisterschaften/WM-Leichtathletik_2007_Sao_Paulo_BRA_(IBSA).pdf"
         }
       ],
       "titulos": [
@@ -1586,6 +1590,10 @@
     {
       "nome": "Grand Prix de Atletismo Paralímpico (World Para Athletics Grand Prix)",
       "motivo": "Circuito de etapas abaixo do Campeonato Mundial."
+    },
+    {
+      "nome": "Jogos Mundiais da IBSA (atletismo e natação)",
+      "motivo": "Evento multiesportivo da federação internacional de esportes para cegos, só para atletas cegos e com baixa visão. Nas duas modalidades, a competição de maior nível é o Mundial do Comitê Paralímpico Internacional, e é ele que conta aqui. Em São Paulo, em 2007, o Brasil teve pelo menos sete ouros no atletismo: Terezinha Guilhermina e Lucas Prado, cada um nos 100 m, 200 m e 400 m da classe B1, e Pedro César da Silva Moraes, nos 100 m da B2. O mesmo critério vale para o judô: contam os Mundiais da IBSA, e não os Jogos Mundiais."
     }
   ]
 }
